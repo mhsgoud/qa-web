@@ -65,5 +65,14 @@
     "Guide to AirPods Pro Audio Settings"
   ],
   "status": "published",
-  "updatedAt": "2026-08-23"
+  "updatedAt": "2026-08-23",
+  "images": [
+    {
+      "id": "hero-illustration",
+      "src": "/answers/how-do-i-reset-airpods-pro/hero-illustration.png",
+      "alt": "Illustration for: How do I reset AirPods Pro?",
+      "caption": "How do I reset AirPods Pro",
+      "attachTo": "hero"
+    }
+  ]
 }

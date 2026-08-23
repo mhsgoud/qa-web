@@ -70,5 +70,14 @@
     "Audio settings manager"
   ],
   "status": "published",
-  "updatedAt": "2026-08-23"
+  "updatedAt": "2026-08-23",
+  "images": [
+    {
+      "id": "hero-illustration",
+      "src": "/answers/how-do-i-fix-bluetooth-connected-but-no-sound-windows-11/hero-illustration.png",
+      "alt": "Illustration for: How do I fix Bluetooth connected but no sound on Windows 11?",
+      "caption": "How do I fix Bluetooth connected but no sound on Windows 11",
+      "attachTo": "hero"
+    }
+  ]
 }
