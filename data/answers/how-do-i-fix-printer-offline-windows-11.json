@@ -1,0 +1,75 @@
+{
+  "slug": "how-do-i-fix-printer-offline-windows-11",
+  "directAnswer": "Ensure your printer is connected to the same network as your computer and set as the default printer in Windows 11 settings.",
+  "summary": "Troubleshoot printer offline issues on Windows 11 by checking network connections, setting the printer as default, updating drivers, and using built-in troubleshooters.",
+  "sections": [
+    {
+      "id": "check-network-connection",
+      "heading": "Check Network Connection",
+      "body": "Verify that your printer is connected to the same Wi-Fi network as your computer. For wired connections, ensure the USB cable is securely connected."
+    },
+    {
+      "id": "set-default-printer",
+      "heading": "Set Default Printer",
+      "body": "Navigate to 'Settings' > 'Bluetooth & devices' > 'Printers & scanners'. Select your printer and click 'Set as default'."
+    },
+    {
+      "id": "update-drivers",
+      "heading": "Update Drivers",
+      "body": "Visit the printer manufacturer's website to download and install the latest drivers compatible with Windows 11."
+    },
+    {
+      "id": "use-troubleshooter",
+      "heading": "Use the Printer Troubleshooter",
+      "body": "Go to 'Settings' > 'System' > 'Troubleshoot' > 'Other troubleshooters' and run the 'Printer' troubleshooter to identify and fix issues."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Restart Printer and Computer",
+      "detail": "Power off your printer and computer, wait a few seconds, and then turn them back on to refresh the connection."
+    },
+    {
+      "title": "Check Printer Status",
+      "detail": "In 'Settings' > 'Bluetooth & devices' > 'Printers & scanners', ensure your printer is not set to 'Offline'."
+    },
+    {
+      "title": "Set Printer as Default",
+      "detail": "Select your printer in 'Printers & scanners' and click 'Set as default' to ensure it receives print jobs."
+    },
+    {
+      "title": "Update Printer Driver",
+      "detail": "Download and install the latest driver from the manufacturer's website to ensure compatibility with Windows 11."
+    },
+    {
+      "title": "Run Printer Troubleshooter",
+      "detail": "Navigate to 'Settings' > 'System' > 'Troubleshoot' > 'Other troubleshooters' and run the 'Printer' troubleshooter."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does my printer keep going offline?",
+      "answer": "This can be due to network issues, outdated drivers, or incorrect settings. Ensure all connections are secure and drivers are updated."
+    },
+    {
+      "question": "How do I reconnect my printer to Wi-Fi?",
+      "answer": "Refer to your printer's manual for specific instructions, usually involving accessing the printer's control panel and selecting the Wi-Fi setup option."
+    },
+    {
+      "question": "Can a VPN affect my printer connection?",
+      "answer": "Yes, a VPN can interfere with network connections. Disconnect from the VPN and try printing again."
+    }
+  ],
+  "caveats": [
+    "Printer settings and options may vary depending on the manufacturer and model.",
+    "Ensure your Windows 11 is updated to the latest version for optimal compatibility.",
+    "Some printers may require specific software from the manufacturer for full functionality."
+  ],
+  "relatedToolIdeas": [
+    "Printer management software",
+    "Network diagnostic tools",
+    "Driver update utilities"
+  ],
+  "status": "published",
+  "updatedAt": "2026-08-23"
+}

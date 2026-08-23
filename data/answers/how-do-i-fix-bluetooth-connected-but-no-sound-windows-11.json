@@ -1,0 +1,74 @@
+{
+  "slug": "how-do-i-fix-bluetooth-connected-but-no-sound-windows-11",
+  "directAnswer": "Ensure your Bluetooth device is set as the default playback device in Windows 11's sound settings and update your Bluetooth drivers.",
+  "summary": "If your Bluetooth device is connected but there's no sound on Windows 11, it may be due to incorrect audio settings or outdated drivers. Follow these steps to troubleshoot and resolve the issue.",
+  "sections": [
+    {
+      "id": "check-sound-settings",
+      "heading": "Check Sound Settings",
+      "body": "Verify that your Bluetooth device is selected as the default playback device in the sound settings."
+    },
+    {
+      "id": "update-drivers",
+      "heading": "Update Bluetooth Drivers",
+      "body": "Outdated drivers can cause connectivity issues. Update your Bluetooth drivers using the Device Manager."
+    },
+    {
+      "id": "restart-services",
+      "heading": "Restart Bluetooth Services",
+      "body": "Restarting Bluetooth services can resolve connectivity issues. Use the Services app to restart these services."
+    },
+    {
+      "id": "re-pair-device",
+      "heading": "Re-pair the Bluetooth Device",
+      "body": "Removing and re-pairing the device can often resolve sound issues."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Sound Settings",
+      "detail": "Right-click the speaker icon in the taskbar, select 'Sound settings', and ensure your Bluetooth device is selected as the output device."
+    },
+    {
+      "title": "Set as Default Device",
+      "detail": "In the Sound settings, click on 'Manage sound devices' and set your Bluetooth device as the default output device."
+    },
+    {
+      "title": "Update Bluetooth Drivers",
+      "detail": "Press Win + X, select 'Device Manager', expand 'Bluetooth', right-click your device, and choose 'Update driver'."
+    },
+    {
+      "title": "Restart Bluetooth Services",
+      "detail": "Press Win + R, type 'services.msc', find 'Bluetooth Support Service', right-click and select 'Restart'."
+    },
+    {
+      "title": "Re-pair the Device",
+      "detail": "Go to 'Settings' > 'Bluetooth & devices', remove the device, and pair it again."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why is my Bluetooth device connected but not playing sound?",
+      "answer": "This can be due to incorrect sound settings or outdated drivers. Ensure your device is set as the default playback device."
+    },
+    {
+      "question": "How do I update Bluetooth drivers on Windows 11?",
+      "answer": "Use Device Manager to update drivers by right-clicking your Bluetooth device and selecting 'Update driver'."
+    },
+    {
+      "question": "What if restarting services doesn't work?",
+      "answer": "Try re-pairing the device or checking for Windows updates that might resolve the issue."
+    }
+  ],
+  "caveats": [
+    "Some Bluetooth devices may not support all audio profiles.",
+    "Driver updates might vary based on your device manufacturer."
+  ],
+  "relatedToolIdeas": [
+    "Bluetooth troubleshooting tool",
+    "Driver update software",
+    "Audio settings manager"
+  ],
+  "status": "published",
+  "updatedAt": "2026-08-23"
+}

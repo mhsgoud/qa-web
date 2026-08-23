@@ -10012,3 +10012,13 @@ id,category,question,intent,slug,suggested_content_type
 10011,Audio,How do I fix AirPods connected but no sound?,How-to,how-do-i-fix-airpods-connected-but-no-sound,How-to guide
 10012,Windows,How do I clear DNS cache on Windows 11?,How-to,how-do-i-clear-dns-cache-on-windows-11,How-to guide
 10013,Software,How do I fix Steam download stuck at 0%?,How-to,how-do-i-fix-steam-download-stuck-at-0-percent,How-to guide
+10014,Web,How do I stop Chrome from asking to save passwords?,How-to,how-do-i-stop-chrome-from-asking-to-save-passwords,How-to guide
+10015,WiFi,How do I find my Wi-Fi password on Windows 11?,How-to,how-do-i-find-my-wifi-password-on-windows-11,How-to guide
+10016,Smartphones,How do I stop iPhone from backing up to iCloud automatically?,How-to,how-do-i-stop-iphone-from-backing-up-to-icloud-automatically,How-to guide
+10017,Software,How do I stop Teams from opening on startup?,How-to,how-do-i-stop-teams-from-opening-on-startup,How-to guide
+10018,WiFi,How do I fix Wi-Fi connected but no internet on Windows 11?,How-to,how-do-i-fix-wifi-connected-but-no-internet-windows-11,How-to guide
+10019,Audio,How do I reset AirPods Pro?,How-to,how-do-i-reset-airpods-pro,How-to guide
+10020,Printers,How do I fix printer offline on Windows 11?,How-to,how-do-i-fix-printer-offline-windows-11,How-to guide
+10021,Windows,How do I change the default browser on Windows 11?,How-to,how-do-i-change-default-browser-on-windows-11,How-to guide
+10022,Cloud,How do I stop OneDrive from syncing Desktop?,How-to,how-do-i-stop-onedrive-from-syncing-desktop,How-to guide
+10023,Bluetooth,How do I fix Bluetooth connected but no sound on Windows 11?,How-to,how-do-i-fix-bluetooth-connected-but-no-sound-windows-11,How-to guide

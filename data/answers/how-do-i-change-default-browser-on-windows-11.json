@@ -1,0 +1,68 @@
+{
+  "slug": "how-do-i-change-default-browser-on-windows-11",
+  "directAnswer": "Open Settings, go to Apps > Default apps, select your preferred browser, and set it as default for web-related file types and protocols.",
+  "summary": "Follow these steps to change your default web browser on Windows 11 and customize your browsing experience.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "body": "Changing the default browser on Windows 11 allows you to open web links in your preferred application, enhancing your browsing experience and productivity."
+    },
+    {
+      "id": "why-change-default-browser",
+      "heading": "Why Change the Default Browser?",
+      "body": "Switching your default browser can offer better performance, enhanced security features, or a more intuitive user interface tailored to your needs."
+    },
+    {
+      "id": "troubleshooting",
+      "heading": "Troubleshooting",
+      "body": "If you encounter issues, ensure your browser is up to date and check for any pending Windows 11 updates."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Settings",
+      "detail": "Click on the Start menu and select 'Settings' or press Windows + I to open the Settings app."
+    },
+    {
+      "title": "Navigate to Apps",
+      "detail": "In the Settings window, click on 'Apps' from the sidebar."
+    },
+    {
+      "title": "Access Default Apps",
+      "detail": "Select 'Default apps' from the Apps menu."
+    },
+    {
+      "title": "Choose Your Browser",
+      "detail": "Scroll down to find your preferred browser and click on it."
+    },
+    {
+      "title": "Set as Default",
+      "detail": "Click on 'Set default' to make it the default browser for web-related file types and protocols. Ensure you manually set it for each file type and protocol if needed."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I set different browsers for different tasks?",
+      "answer": "Yes, you can set different browsers for specific file types and protocols in the Default apps settings."
+    },
+    {
+      "question": "What if my browser is not listed?",
+      "answer": "Ensure the browser is installed correctly. If it's still not listed, try reinstalling it or updating Windows."
+    },
+    {
+      "question": "Does changing the default browser affect all user accounts?",
+      "answer": "No, changing the default browser only affects the current user account."
+    }
+  ],
+  "caveats": [
+    "Some apps may still open links in their default browser regardless of system settings.",
+    "Changes might not apply if there are pending Windows updates."
+  ],
+  "relatedToolIdeas": [
+    "Browser extension manager",
+    "Default app switcher"
+  ],
+  "status": "published",
+  "updatedAt": "2026-08-23"
+}

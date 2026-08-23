@@ -1,0 +1,70 @@
+{
+  "slug": "how-do-i-fix-wifi-connected-but-no-internet-windows-11",
+  "directAnswer": "Restart your router and use the Windows Network Troubleshooter to diagnose and fix the issue. If the problem persists, consider resetting your network settings.",
+  "summary": "If your Windows 11 device is connected to Wi-Fi but lacks internet access, try restarting your router, running the Network Troubleshooter, and resetting network settings if necessary.",
+  "sections": [
+    {
+      "id": "check-router-and-modem",
+      "heading": "Check Router and Modem",
+      "body": "Restart your router and modem by unplugging them, waiting 10 seconds, and plugging them back in to ensure they are functioning correctly."
+    },
+    {
+      "id": "use-network-troubleshooter",
+      "heading": "Use Network Troubleshooter",
+      "body": "Utilize the Windows 11 Network Troubleshooter to identify and resolve connectivity issues. Access it via Settings > System > Troubleshoot > Other troubleshooters."
+    },
+    {
+      "id": "reset-network-settings",
+      "heading": "Reset Network Settings",
+      "body": "If connectivity issues persist, reset your network settings. Navigate to Settings > Network & internet > Advanced network settings > Network reset."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Restart Your Router",
+      "detail": "Unplug your router and modem, wait 10 seconds, then plug them back in to refresh the connection."
+    },
+    {
+      "title": "Run the Network Troubleshooter",
+      "detail": "Go to Settings > System > Troubleshoot > Other troubleshooters and select 'Internet Connections'."
+    },
+    {
+      "title": "Check Wi-Fi Network",
+      "detail": "Ensure you are connected to the correct Wi-Fi network and verify that the network is not experiencing outages."
+    },
+    {
+      "title": "Reset Network Settings",
+      "detail": "Navigate to Settings > Network & internet > Advanced network settings > Network reset, then restart your computer."
+    },
+    {
+      "title": "Update Network Drivers",
+      "detail": "Open Device Manager, expand 'Network adapters', right-click your network device, and select 'Update driver'."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does my Wi-Fi say connected but no internet?",
+      "answer": "This can be due to router issues, incorrect network settings, or ISP outages."
+    },
+    {
+      "question": "How can I check if my ISP is down?",
+      "answer": "Visit your ISP's website or use a service like DownDetector to check for outages."
+    },
+    {
+      "question": "Will resetting network settings delete my saved Wi-Fi networks?",
+      "answer": "Yes, resetting network settings will remove all saved networks and passwords."
+    }
+  ],
+  "caveats": [
+    "Network settings reset will remove all saved Wi-Fi networks.",
+    "Menus may vary slightly with updates to Windows 11.",
+    "Ensure your device is not in airplane mode."
+  ],
+  "relatedToolIdeas": [
+    "Wi-Fi signal strength analyzer",
+    "Network speed test tool",
+    "ISP outage monitoring app"
+  ],
+  "status": "published",
+  "updatedAt": "2026-08-23"
+}
