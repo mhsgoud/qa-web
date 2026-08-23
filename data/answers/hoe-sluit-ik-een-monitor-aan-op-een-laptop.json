@@ -1,0 +1,57 @@
+{
+  "slug": "hoe-sluit-ik-een-monitor-aan-op-een-laptop",
+  "directAnswer": "Sluit een monitor aan op je laptop met een geschikte kabel (HDMI, DisplayPort, VGA of USB-C) tussen de videopoort van de laptop en de monitor.",
+  "summary": "Een externe monitor vergroot je werkruimte. Kies de juiste kabel, zet de monitor aan op de juiste bron en pas daarna de beeldscherminstellingen aan.",
+  "sections": [
+    {
+      "id": "types-of-cables",
+      "heading": "Soorten kabels",
+      "body": "Veelgebruikte kabels zijn HDMI, DisplayPort, VGA en USB-C. Zorg dat laptop en monitor hetzelfde type aansluiting ondersteunen, of gebruik een adapter (bijvoorbeeld USB-C naar HDMI)."
+    },
+    {
+      "id": "display-settings",
+      "heading": "Beeldscherminstellingen aanpassen",
+      "body": "Na het aansluiten kun je het scherm spiegelen of uitbreiden. Op Windows doe je dat via Beeldscherminstellingen; op macOS via Systeeminstellingen > Beeldschermen."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Controleer de poorten",
+      "detail": "Bekijk welke poorten je laptop en monitor hebben om te bepalen welke kabel of adapter je nodig hebt."
+    },
+    {
+      "title": "Sluit de kabel aan",
+      "detail": "Steek het ene uiteinde in de laptop en het andere in de monitor."
+    },
+    {
+      "title": "Zet de monitor aan",
+      "detail": "Schakel de monitor in en kies de juiste invoerbron (HDMI, DisplayPort, enzovoort)."
+    },
+    {
+      "title": "Pas de weergave aan",
+      "detail": "Op Windows: rechtsklik op het bureaublad > Beeldscherminstellingen. Op macOS: Systeeminstellingen > Beeldschermen. Of druk op Windows + P om te kiezen tussen Spiegelen, Uitbreiden of Alleen tweede scherm."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Wat als mijn laptop geen HDMI-poort heeft?",
+      "answer": "Gebruik een adapter, zoals USB-C naar HDMI, of een andere kabel die beide apparaten ondersteunen."
+    },
+    {
+      "question": "Hoe wissel ik tussen weergavemodi?",
+      "answer": "Op Windows: Windows + P. Op macOS: via Beeldschermen in Systeeminstellingen."
+    },
+    {
+      "question": "Kan ik meerdere monitoren aansluiten?",
+      "answer": "Ja, als je laptop meerdere uitgangen ondersteunt. Check de specificaties en beschikbare poorten."
+    }
+  ],
+  "caveats": [
+    "Controleer of de grafische chip van je laptop de resolutie van de externe monitor aankan."
+  ],
+  "relatedToolIdeas": ["Monitor + GPU match advisor"],
+  "status": "published",
+  "updatedAt": "2026-08-23",
+  "language": "nl",
+  "translationOf": "how-do-i-connect-a-monitor-to-a-laptop"
+}

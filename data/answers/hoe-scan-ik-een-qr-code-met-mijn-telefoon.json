@@ -1,0 +1,66 @@
+{
+  "slug": "hoe-scan-ik-een-qr-code-met-mijn-telefoon",
+  "directAnswer": "Open de Camera-app, richt op de QR-code en tik op de melding of link die verschijnt.",
+  "summary": "De meeste iPhones en Android-telefoons scannen QR-codes met de ingebouwde Camera. Op sommige Android-toestellen gebruik je Google Lens of een QR-scanner in de camera-tools.",
+  "sections": [
+    {
+      "id": "camera-app",
+      "heading": "Met de Camera-app",
+      "body": "Open Camera, houd de QR-code in beeld en wacht op de linkmelding. Tik erop om de website of app te openen. Op iPhone werkt dit in Camera. Op Android meestal ook in Camera, of via Google Lens / QR-codescanner."
+    },
+    {
+      "id": "dedicated-apps",
+      "heading": "Als de camera niet scant",
+      "body": "Probeer betere verlichting, kom dichterbij of verderaf, maak de lens schoon, of open Google Lens / een QR-scanner-app."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Camera",
+      "detail": "Start de Camera-app. De fotomodus is op de meeste toestellen voldoende."
+    },
+    {
+      "title": "Richt op de QR-code",
+      "detail": "Houd de telefoon stil zodat de code scherp in beeld staat tot hij wordt herkend."
+    },
+    {
+      "title": "Tik op de melding of link",
+      "detail": "Als er een banner of link verschijnt (bijvoorbeeld “Open example.com”), tik erop."
+    },
+    {
+      "title": "De link opent in browser of app",
+      "detail": "Je telefoon opent de website of bijbehorende app die aan de QR-code hangt."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Wat als mijn camera geen QR-codes scant?",
+      "answer": "Op Android: open Google Lens of QR-codescanner. Op iPhone: gebruik Camera en zorg voor voldoende licht."
+    },
+    {
+      "question": "Zijn er veiligheidsrisico’s?",
+      "answer": "Ja. Scan alleen codes van bronnen die je vertrouwt. Een QR-code kan een schadelijke site openen."
+    },
+    {
+      "question": "Werkt iPhone en Android hetzelfde?",
+      "answer": "iPhone gebruikt Camera. Android meestal Camera, soms Google Lens of een aparte scanner."
+    }
+  ],
+  "caveats": [
+    "Je hebt een werkende camera en voldoende licht nodig.",
+    "Wees voorzichtig met QR-codes van onbekende bronnen."
+  ],
+  "images": [
+    {
+      "id": "qr-scan-guide",
+      "src": "/answers/how-do-i-scan-a-qr-code-with-my-phone/qr-scan-guide.png",
+      "alt": "Stappengids: QR-code scannen met de telefooncamera.",
+      "caption": "Visuele walkthrough van de stappen",
+      "attachTo": "steps"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-08-23",
+  "language": "nl",
+  "translationOf": "how-do-i-scan-a-qr-code-with-my-phone"
+}

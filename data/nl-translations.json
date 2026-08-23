@@ -1,0 +1,62 @@
+[
+  {
+    "enSlug": "how-do-i-connect-a-monitor-to-a-laptop",
+    "nlSlug": "hoe-sluit-ik-een-monitor-aan-op-een-laptop",
+    "nlQuestion": "Hoe sluit ik een monitor aan op een laptop?",
+    "category": "Monitors"
+  },
+  {
+    "enSlug": "how-do-i-scan-a-qr-code-with-my-phone",
+    "nlSlug": "hoe-scan-ik-een-qr-code-met-mijn-telefoon",
+    "nlQuestion": "Hoe scan ik een QR-code met mijn telefoon?",
+    "category": "Smartphones"
+  },
+  {
+    "enSlug": "how-do-i-free-up-storage-on-my-phone",
+    "nlSlug": "hoe-maak-ik-opslagruimte-vrij-op-mijn-telefoon",
+    "nlQuestion": "Hoe maak ik opslagruimte vrij op mijn telefoon?",
+    "category": "Smartphones"
+  },
+  {
+    "enSlug": "how-do-i-reset-airpods-pro",
+    "nlSlug": "hoe-reset-ik-airpods-pro",
+    "nlQuestion": "Hoe reset ik AirPods Pro?",
+    "category": "Audio"
+  },
+  {
+    "enSlug": "how-do-i-find-my-wifi-password-on-windows-11",
+    "nlSlug": "hoe-vind-ik-mijn-wifi-wachtwoord-op-windows-11",
+    "nlQuestion": "Hoe vind ik mijn wifi-wachtwoord op Windows 11?",
+    "category": "WiFi"
+  },
+  {
+    "enSlug": "how-do-i-clear-dns-cache-on-windows-11",
+    "nlSlug": "hoe-wis-ik-de-dns-cache-op-windows-11",
+    "nlQuestion": "Hoe wis ik de DNS-cache op Windows 11?",
+    "category": "Windows"
+  },
+  {
+    "enSlug": "how-do-i-fix-wifi-connected-but-no-internet-windows-11",
+    "nlSlug": "hoe-los-ik-wifi-verbonden-maar-geen-internet-op-windows-11",
+    "nlQuestion": "Hoe los ik wifi verbonden maar geen internet op Windows 11 op?",
+    "category": "WiFi"
+  },
+  {
+    "enSlug": "how-do-i-print-from-an-iphone",
+    "nlSlug": "hoe-print-ik-vanaf-een-iphone",
+    "nlQuestion": "Hoe print ik vanaf een iPhone?",
+    "category": "Printers"
+  },
+  {
+    "enSlug": "how-do-i-change-default-browser-on-windows-11",
+    "nlSlug": "hoe-wijzig-ik-de-standaardbrowser-op-windows-11",
+    "nlQuestion": "Hoe wijzig ik de standaardbrowser op Windows 11?",
+    "category": "Windows"
+  },
+  {
+    "enSlug": "how-do-i-stop-chrome-from-asking-to-save-passwords",
+    "nlSlug": "hoe-stop-ik-chrome-met-vragen-om-wachtwoorden-op-te-slaan",
+    "nlQuestion": "Hoe stop ik Chrome met vragen om wachtwoorden op te slaan?",
+    "category": "Web"
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "slug": "hoe-stop-ik-chrome-met-vragen-om-wachtwoorden-op-te-slaan",
+  "directAnswer": "Open Chrome-instellingen > Automatisch invullen > Wachtwoordbeheerder en zet ‘Vragen om wachtwoorden op te slaan’ uit.",
+  "summary": "Zo schakel je de pop-ups van Chrome uit die vragen of je een wachtwoord wilt opslaan. Bestaande opgeslagen wachtwoorden blijven staan.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Inleiding",
+      "body": "Chrome kan wachtwoorden opslaan voor gemak. Op een gedeelde pc of als je een andere password manager gebruikt, wil je die vraag vaak uitzetten."
+    },
+    {
+      "id": "why-disable-password-saving",
+      "heading": "Waarom uitzetten?",
+      "body": "Minder pop-ups en minder risico dat wachtwoorden in de browser belanden op een apparaat dat anderen ook gebruiken."
+    },
+    {
+      "id": "alternative-password-managers",
+      "heading": "Alternatieven",
+      "body": "Dedicated managers zoals 1Password of Bitwarden zijn vaak veiliger en werken over browsers heen."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Chrome-instellingen",
+      "detail": "Klik op de drie puntjes rechtsboven en kies Instellingen."
+    },
+    {
+      "title": "Ga naar Automatisch invullen",
+      "detail": "Klik in de linker zijbalk op Automatisch invullen (of ‘Automatisch aanvullen en wachtwoorden’)."
+    },
+    {
+      "title": "Open Wachtwoordbeheerder",
+      "detail": "Kies Wachtwoordbeheerder / Google Wachtwoordbeheerder."
+    },
+    {
+      "title": "Zet de vraag uit",
+      "detail": "Zet de schakelaar bij ‘Vragen om wachtwoorden op te slaan’ (Offer to save passwords) uit."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Verwijder ik hiermee opgeslagen wachtwoorden?",
+      "answer": "Nee. Alleen de vraag om nieuwe wachtwoorden op te slaan gaat uit."
+    },
+    {
+      "question": "Kan ik dit later weer aanzetten?",
+      "answer": "Ja, zet dezelfde schakelaar weer aan."
+    },
+    {
+      "question": "Synchroniseert deze instelling?",
+      "answer": "Ja, als je bent ingelogd in Chrome kan de instelling over apparaten synchroniseren."
+    }
+  ],
+  "caveats": [
+    "Menu’s kunnen licht afwijken per Chrome-versie.",
+    "Al opgeslagen wachtwoorden blijven bewaard tot je ze zelf verwijdert."
+  ],
+  "relatedToolIdeas": ["Password manager checklist"],
+  "status": "published",
+  "updatedAt": "2026-08-23",
+  "language": "nl",
+  "translationOf": "how-do-i-stop-chrome-from-asking-to-save-passwords"
+}

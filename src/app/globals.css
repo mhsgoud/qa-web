@@ -1553,6 +1553,25 @@ summary:focus-visible {
   padding: 1.25rem 0 3.5rem;
 }
 
+.answer-lang-switch {
+  margin: 0 auto 0.75rem;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+.answer-lang-switch a {
+  color: var(--accent-deep);
+  font-weight: 650;
+}
+
+.answer-lang-switch a:hover {
+  text-decoration: underline;
+}
+
+.answer-lang-site {
+  font-weight: 600;
+}
+
 .answer-layout {
   display: grid;
   grid-template-columns: 1fr;

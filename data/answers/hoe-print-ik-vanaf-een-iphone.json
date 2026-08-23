@@ -1,0 +1,70 @@
+{
+  "slug": "hoe-print-ik-vanaf-een-iphone",
+  "directAnswer": "Zorg dat je printer AirPrint ondersteunt en op hetzelfde wifi-netwerk zit als je iPhone. Open een document of foto, tik op Delen (vierkant met pijl) en kies Afdrukken.",
+  "summary": "Met AirPrint print je draadloos vanaf een iPhone. Zonder AirPrint gebruik je vaak de app van de printerfabrikant.",
+  "sections": [
+    {
+      "id": "getting-started",
+      "heading": "Aan de slag met AirPrint",
+      "body": "AirPrint is Apples ingebouwde printoplossing. Printer en iPhone moeten op hetzelfde wifi-netwerk staan; de printer moet AirPrint ondersteunen."
+    },
+    {
+      "id": "printing-steps",
+      "heading": "Afdrukken vanaf je iPhone",
+      "body": "Via het Deel-menu in vrijwel elke app met documenten of foto’s kom je bij Afdrukken."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open het document of de foto",
+      "detail": "Open de app met wat je wilt printen."
+    },
+    {
+      "title": "Open het Deel-menu",
+      "detail": "Tik op het Deel-icoon (vierkant met pijl omhoog), meestal onderaan of rechtsboven."
+    },
+    {
+      "title": "Kies Afdrukken",
+      "detail": "Scroll omlaag en tik op Afdrukken."
+    },
+    {
+      "title": "Selecteer je printer",
+      "detail": "Tik op Printer selecteren en kies je AirPrint-printer."
+    },
+    {
+      "title": "Stel opties in en print",
+      "detail": "Kies aantal exemplaren en bereik, tik rechtsboven op Afdrukken."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Wat als mijn printer niet verschijnt?",
+      "answer": "Controleer of de printer aan staat, op hetzelfde wifi-netwerk zit en AirPrint ondersteunt."
+    },
+    {
+      "question": "Kan ik vanuit elke app printen?",
+      "answer": "De meeste apps met delen ondersteunen Afdrukken, maar niet allemaal."
+    },
+    {
+      "question": "Wat als mijn printer geen AirPrint heeft?",
+      "answer": "Installeer de app van de fabrikant; die biedt vaak printen voor niet-AirPrint-printers."
+    }
+  ],
+  "caveats": [
+    "Niet elke printer ondersteunt AirPrint — check de specificaties."
+  ],
+  "relatedToolIdeas": ["AirPrint checklist"],
+  "status": "published",
+  "updatedAt": "2026-08-23",
+  "language": "nl",
+  "translationOf": "how-do-i-print-from-an-iphone",
+  "images": [
+    {
+      "id": "airprint-introduction",
+      "src": "/answers/how-do-i-print-from-an-iphone/airprint-introduction.png",
+      "alt": "iPhone en draadloze printer voor AirPrint.",
+      "caption": "Printen vanaf een iPhone met AirPrint",
+      "attachTo": "hero"
+    }
+  ]
+}

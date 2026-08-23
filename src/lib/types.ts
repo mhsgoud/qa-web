@@ -49,4 +49,8 @@ export type AnswerContent = {
   relatedToolIdeas?: string[];
   status: "draft" | "reviewed" | "published";
   updatedAt: string;
+  /** Content language; omit for English */
+  language?: "en" | "nl";
+  /** English source slug when this is a translation */
+  translationOf?: string;
 };

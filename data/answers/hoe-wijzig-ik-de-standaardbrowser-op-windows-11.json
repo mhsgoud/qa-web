@@ -1,0 +1,67 @@
+{
+  "slug": "hoe-wijzig-ik-de-standaardbrowser-op-windows-11",
+  "directAnswer": "Open Instellingen > Apps > Standaard-apps, kies je browser en tik op Als standaard instellen (stel zo nodig ook .html, .htm, HTTP en HTTPS handmatig in).",
+  "summary": "Zo stel je op Windows 11 een andere browser in als standaard voor links en webbestanden.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Inleiding",
+      "body": "Met een standaardbrowser openen webkoppelingen in de browser die jij wilt, in plaats van Edge."
+    },
+    {
+      "id": "why-change-default-browser",
+      "heading": "Waarom wijzigen?",
+      "body": "Vaak voor voorkeur, extensies, privacy of prestaties. Sommige apps openen links nog steeds in hun eigen browser."
+    },
+    {
+      "id": "troubleshooting",
+      "heading": "Problemen oplossen",
+      "body": "Update je browser en Windows. Ontbreekt de browser in de lijst: herinstalleer hem."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Instellingen",
+      "detail": "Startmenu > Instellingen, of Windows + I."
+    },
+    {
+      "title": "Ga naar Apps",
+      "detail": "Klik in de zijbalk op Apps."
+    },
+    {
+      "title": "Open Standaard-apps",
+      "detail": "Kies Standaard-apps."
+    },
+    {
+      "title": "Selecteer je browser",
+      "detail": "Zoek Chrome, Firefox, Brave of een andere geïnstalleerde browser en open die."
+    },
+    {
+      "title": "Stel als standaard in",
+      "detail": "Klik op Als standaard instellen. Controleer of HTTP, HTTPS, .htm en .html ook op die browser staan."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Kan ik per bestandstype een andere browser kiezen?",
+      "answer": "Ja, in Standaard-apps kun je per type/protocol een andere app kiezen."
+    },
+    {
+      "question": "Wat als mijn browser niet in de lijst staat?",
+      "answer": "Controleer of hij goed is geïnstalleerd. Herinstalleer anders of update Windows."
+    },
+    {
+      "question": "Geldt dit voor alle Windows-gebruikersaccounts?",
+      "answer": "Nee, alleen voor het huidige account."
+    }
+  ],
+  "caveats": [
+    "Sommige apps openen links nog in hun eigen browser.",
+    "Wijzigingen kunnen wachten tot Windows-updates klaar zijn."
+  ],
+  "relatedToolIdeas": ["Standaard-apps checklist"],
+  "status": "published",
+  "updatedAt": "2026-08-23",
+  "language": "nl",
+  "translationOf": "how-do-i-change-default-browser-on-windows-11"
+}

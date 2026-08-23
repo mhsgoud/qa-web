@@ -1,0 +1,64 @@
+{
+  "slug": "hoe-wis-ik-de-dns-cache-op-windows-11",
+  "directAnswer": "Open de opdrachtprompt of Windows Terminal als administrator en voer uit: ipconfig /flushdns.",
+  "summary": "De DNS-cache legen verwijdert verouderde of beschadigde DNS-gegevens en helpt bij verbindingsproblemen.",
+  "sections": [
+    {
+      "id": "why-clear-dns-cache",
+      "heading": "Waarom de DNS-cache wissen?",
+      "body": "Een flush kan sites die niet laden of verkeerd doorverwijzen weer bereikbaar maken door oude DNS-records te verwijderen."
+    },
+    {
+      "id": "how-dns-cache-works",
+      "heading": "Hoe werkt de DNS-cache?",
+      "body": "Windows bewaart IP-adressen van recent bezochte sites lokaal, zodat volgende bezoeken sneller gaan."
+    },
+    {
+      "id": "troubleshooting-dns-issues",
+      "heading": "Problemen oplossen",
+      "body": "Bij trage of mislukte websites is flushdns vaak de eerste snelle stap, naast router herstarten en DNS-server controleren."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Terminal als administrator",
+      "detail": "Druk op Win + X en kies Windows Terminal (Admin) of Opdrachtprompt (Admin)."
+    },
+    {
+      "title": "Bevestig Gebruikersaccountbeheer",
+      "detail": "Klik op Ja als Windows om toestemming vraagt."
+    },
+    {
+      "title": "Voer het flush-commando uit",
+      "detail": "Typ ipconfig /flushdns en druk op Enter."
+    },
+    {
+      "title": "Controleer de bevestiging",
+      "detail": "Je zou een melding moeten zien dat de DNS Resolver Cache succesvol is geleegd."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Wat is de DNS-cache?",
+      "answer": "Een tijdelijke lijst op je pc met recente website-naar-IP-koppelingen."
+    },
+    {
+      "question": "Hoe vaak moet ik dit doen?",
+      "answer": "Niet standaard. Alleen bij verbindingsproblemen of na DNS-wijzigingen."
+    },
+    {
+      "question": "Wist dit mijn browsegeschiedenis?",
+      "answer": "Nee. Alleen DNS-records verdwijnen, niet je geschiedenis."
+    }
+  ],
+  "caveats": [
+    "Sommige netwerksetups vragen extra stappen.",
+    "Flushdns maakt internet niet automatisch sneller.",
+    "De cache vult zich opnieuw tijdens het browsen."
+  ],
+  "relatedToolIdeas": ["Netwerk troubleshoot checklist"],
+  "status": "published",
+  "updatedAt": "2026-08-23",
+  "language": "nl",
+  "translationOf": "how-do-i-clear-dns-cache-on-windows-11"
+}

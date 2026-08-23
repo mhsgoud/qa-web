@@ -1,0 +1,77 @@
+{
+  "slug": "hoe-los-ik-wifi-verbonden-maar-geen-internet-op-windows-11",
+  "directAnswer": "Herstart router en modem, voer de Windows Netwerkprobleemoplosser uit, en reset zo nodig de netwerkinstellingen. Controleer ook of je provider een storing heeft.",
+  "summary": "Als Windows 11 ‘verbonden’ toont maar sites niet laden, ligt het vaak aan de router, DNS/netwerkstack of een ISP-storing.",
+  "sections": [
+    {
+      "id": "check-router-and-modem",
+      "heading": "Router en modem controleren",
+      "body": "Haal de stekker uit router en modem, wacht 10 seconden en steek ze weer in. Wacht tot alle lampjes stabiel zijn."
+    },
+    {
+      "id": "use-network-troubleshooter",
+      "heading": "Netwerkprobleemoplosser",
+      "body": "Gebruik Instellingen > Systeem > Probleemoplossing > Andere probleemoplossers > Internetverbindingen."
+    },
+    {
+      "id": "reset-network-settings",
+      "heading": "Netwerk resetten",
+      "body": "Blijft het probleem: Instellingen > Netwerk en internet > Geavanceerde netwerkinstellingen > Netwerk resetten. Je moet daarna opnieuw wifi-wachtwoorden invoeren."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Herstart de router",
+      "detail": "Haal stekkers eruit, wacht 10 seconden, steek weer in."
+    },
+    {
+      "title": "Voer de probleemoplosser uit",
+      "detail": "Ga naar Instellingen > Systeem > Probleemoplossing > Andere probleemoplossers > Internetverbindingen."
+    },
+    {
+      "title": "Controleer het juiste netwerk",
+      "detail": "Zorg dat je op het juiste wifi-netwerk zit en dat vliegtuigmodus uit staat."
+    },
+    {
+      "title": "Reset netwerkinstellingen",
+      "detail": "Instellingen > Netwerk en internet > Geavanceerde netwerkinstellingen > Netwerk resetten, herstart daarna de pc."
+    },
+    {
+      "title": "Werk netwerkstuurprogramma’s bij",
+      "detail": "Apparaatbeheer > Netwerkadapters > rechtsklik je adapter > Stuurprogramma bijwerken."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Waarom zegt wifi ‘verbonden’ zonder internet?",
+      "answer": "Vaak door routerproblemen, verkeerde DNS/netwerkinstellingen of een storing bij de provider."
+    },
+    {
+      "question": "Hoe check ik of mijn provider platligt?",
+      "answer": "Kijk op de statuspagina van je provider of een storingssite zoals DownDetector."
+    },
+    {
+      "question": "Wist een netwerkreset mijn opgeslagen wifi?",
+      "answer": "Ja. Opgeslagen netwerken en wachtwoorden verdwijnen."
+    }
+  ],
+  "caveats": [
+    "Netwerk resetten wist opgeslagen wifi-netwerken.",
+    "Menu’s kunnen licht verschillen per Windows 11-update.",
+    "Zet vliegtuigmodus uit."
+  ],
+  "relatedToolIdeas": ["Wifi-signaal / netwerk checklist"],
+  "status": "published",
+  "updatedAt": "2026-08-23",
+  "language": "nl",
+  "translationOf": "how-do-i-fix-wifi-connected-but-no-internet-windows-11",
+  "images": [
+    {
+      "id": "hero-illustration",
+      "src": "/answers/how-do-i-fix-wifi-connected-but-no-internet-windows-11/hero-illustration.png",
+      "alt": "Illustratie: wifi verbonden maar geen internet op Windows 11.",
+      "caption": "Wifi verbonden maar geen internet",
+      "attachTo": "hero"
+    }
+  ]
+}

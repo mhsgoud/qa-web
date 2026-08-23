@@ -1,0 +1,76 @@
+{
+  "slug": "hoe-reset-ik-airpods-pro",
+  "directAnswer": "Doe beide AirPods Pro in de oplaadcase, sluit het deksel 30 seconden, open het deksel en houd de setupknop ingedrukt tot het statuslampje oranje en daarna wit knippert.",
+  "summary": "Een reset lost vaak verbindingsproblemen op en zet AirPods Pro terug naar fabrieksinstellingen, klaar om opnieuw te koppelen.",
+  "sections": [
+    {
+      "id": "why-reset-airpods-pro",
+      "heading": "Waarom resetten?",
+      "body": "Een reset helpt bij verbindingsproblemen, audiostoringen of als je ze aan een nieuw apparaat wilt koppelen."
+    },
+    {
+      "id": "preparation",
+      "heading": "Voorbereiding",
+      "body": "Zorg dat de AirPods Pro opgeladen zijn en in de case zitten. Houd je iPhone of ander apparaat bij de hand met Bluetooth aan."
+    },
+    {
+      "id": "post-reset-setup",
+      "heading": "Na de reset",
+      "body": "Open de case dicht bij je apparaat en volg de instructies op het scherm om opnieuw te koppelen."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Doe de AirPods in de case",
+      "detail": "Plaats beide oortjes in de oplaadcase en sluit het deksel."
+    },
+    {
+      "title": "Wacht 30 seconden",
+      "detail": "Laat het deksel minstens 30 seconden dicht."
+    },
+    {
+      "title": "Open het deksel",
+      "detail": "Open de case om klaar te zijn voor de reset."
+    },
+    {
+      "title": "Houd de setupknop ingedrukt",
+      "detail": "Houd de knop achterop de case vast tot het lampje oranje knippert en daarna wit. Dat duurt ongeveer 15 seconden."
+    },
+    {
+      "title": "Koppel opnieuw",
+      "detail": "Houd het deksel open, breng de case dicht bij je apparaat en volg de instructies op het scherm."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Wist een reset mijn instellingen?",
+      "answer": "Ja. AirPods Pro gaan terug naar fabrieksinstellingen; eigen instellingen verdwijnen."
+    },
+    {
+      "question": "Kan ik resetten zonder case?",
+      "answer": "Nee, je hebt de oplaadcase nodig."
+    },
+    {
+      "question": "Waarom knippert het lampje niet oranje?",
+      "answer": "Controleer of de oortjes geladen zijn en goed in de case zitten. Blijft het probleem: neem contact op met Apple Support."
+    }
+  ],
+  "caveats": [
+    "Na een reset zijn AirPods Pro losgekoppeld van alle apparaten.",
+    "Zorg dat ze genoeg lading hebben voordat je reset."
+  ],
+  "relatedToolIdeas": ["AirPods Pro verbindingsgids"],
+  "status": "published",
+  "updatedAt": "2026-08-23",
+  "language": "nl",
+  "translationOf": "how-do-i-reset-airpods-pro",
+  "images": [
+    {
+      "id": "hero-illustration",
+      "src": "/answers/how-do-i-reset-airpods-pro/hero-illustration.png",
+      "alt": "Illustratie: AirPods Pro resetten met de setupknop op de case.",
+      "caption": "Hoe reset ik AirPods Pro",
+      "attachTo": "hero"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "hoe-maak-ik-opslagruimte-vrij-op-mijn-telefoon",
+  "directAnswer": "Maak ruimte vrij door ongebruikte apps te verwijderen, cache te wissen en foto’s/video’s naar de cloud of een externe schijf te verplaatsen.",
+  "summary": "Opslag vrijmaken betekent apps, media en tijdelijke bestanden gericht opruimen — zonder meteen belangrijke data te verliezen.",
+  "sections": [
+    {
+      "id": "deleting-unused-apps",
+      "heading": "Ongebruikte apps verwijderen",
+      "body": "Verwijder apps die je niet meer gebruikt. Dat levert vaak meteen merkbaar ruimte op."
+    },
+    {
+      "id": "clearing-cache",
+      "heading": "Cache wissen",
+      "body": "Apps bewaren tijdelijke bestanden. Cache wissen kan ruimte teruggeven zonder je accountgegevens te wissen (opnieuw inloggen of downloaden kan nodig zijn)."
+    },
+    {
+      "id": "transferring-media",
+      "heading": "Media overzetten",
+      "body": "Verplaats foto’s, video’s en muziek naar iCloud, Google Drive of een externe schijf."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Apps verwijderen (Android)",
+      "detail": "Ga naar Instellingen > Apps > kies de app > Verwijderen."
+    },
+    {
+      "title": "Apps verwijderen (iOS)",
+      "detail": "Houd het app-icoon ingedrukt tot het wiebelt en tik op de X om te verwijderen."
+    },
+    {
+      "title": "Cache wissen (Android)",
+      "detail": "Ga naar Instellingen > Opslag > Cachegegevens > Cache wissen (paden kunnen per merk verschillen)."
+    },
+    {
+      "title": "Media overzetten",
+      "detail": "Upload bestanden naar Google Drive, iCloud of een andere cloudservice."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Verlies ik data als ik een app verwijder?",
+      "answer": "Lokale appgegevens kunnen weg zijn, tenzij ze in de cloud of een account zijn opgeslagen."
+    },
+    {
+      "question": "Hoe zie ik welke apps het meeste ruimte innemen?",
+      "answer": "Kijk in Instellingen > Opslag (of iPhone-opslag) naar het overzicht per app."
+    },
+    {
+      "question": "Is cache wissen veilig?",
+      "answer": "Ja, meestal wel. Je verliest geen account, maar sommige apps laden content opnieuw."
+    }
+  ],
+  "caveats": [
+    "Na cache wissen of herinstalleren moet je soms opnieuw inloggen of instellingen herstellen."
+  ],
+  "relatedToolIdeas": ["Opslag / upgrade checklist"],
+  "status": "published",
+  "updatedAt": "2026-08-23",
+  "language": "nl",
+  "translationOf": "how-do-i-free-up-storage-on-my-phone",
+  "images": [
+    {
+      "id": "hero-illustration",
+      "src": "/answers/how-do-i-free-up-storage-on-my-phone/hero-illustration.png",
+      "alt": "Illustratie van een telefoon met apps en cloudopslag.",
+      "caption": "Opslagruimte vrijmaken op je telefoon",
+      "attachTo": "hero"
+    }
+  ]
+}

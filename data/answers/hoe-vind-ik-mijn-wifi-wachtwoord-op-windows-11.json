@@ -1,0 +1,76 @@
+{
+  "slug": "hoe-vind-ik-mijn-wifi-wachtwoord-op-windows-11",
+  "directAnswer": "Open Instellingen > Netwerk en internet > Geavanceerde netwerkinstellingen > Netwerkcentrum. Klik op je wifi-netwerk, kies Draadloze eigenschappen, ga naar Beveiliging en vink ‘Tekens weergeven’ aan om het wachtwoord te zien.",
+  "summary": "Op Windows 11 kun je het wifi-wachtwoord van het netwerk waarmee je verbonden bent bekijken via het Netwerkcentrum (of via netsh in de opdrachtprompt).",
+  "sections": [
+    {
+      "id": "access-network-settings",
+      "heading": "Netwerkinstellingen openen",
+      "body": "Begin in de Windows-instellingen om bij je actieve wifi-verbinding te komen."
+    },
+    {
+      "id": "locate-network-and-sharing-center",
+      "heading": "Netwerkcentrum openen",
+      "body": "Via Geavanceerde netwerkinstellingen open je het klassieke Netwerkcentrum om eigenschappen van de verbinding te zien."
+    },
+    {
+      "id": "view-security-details",
+      "heading": "Beveiligingsgegevens bekijken",
+      "body": "Onder Beveiliging zie je de netwerksleutel als je ‘Tekens weergeven’ aanvinkt. Hiervoor heb je vaak beheerdersrechten nodig."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Instellingen",
+      "detail": "Druk op Windows + I."
+    },
+    {
+      "title": "Ga naar Netwerk en internet",
+      "detail": "Klik op Netwerk en internet."
+    },
+    {
+      "title": "Open Geavanceerde netwerkinstellingen",
+      "detail": "Scroll naar beneden en kies Geavanceerde netwerkinstellingen."
+    },
+    {
+      "title": "Open Netwerkcentrum",
+      "detail": "Klik onder Gerelateerde instellingen op Netwerkcentrum (of ‘Meer netwerkadapteropties’ afhankelijk van je build)."
+    },
+    {
+      "title": "Toon het wifi-wachtwoord",
+      "detail": "Klik op je wifi-naam > Draadloze eigenschappen > tabblad Beveiliging > vink Tekens weergeven aan."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Kan ik het wachtwoord zien van een netwerk waarmee ik niet verbonden ben?",
+      "answer": "Via deze route alleen van het netwerk waarmee je nu verbonden bent. Voor opgeslagen netwerken kun je netsh gebruiken."
+    },
+    {
+      "question": "Wat als Netwerkcentrum ontbreekt?",
+      "answer": "Update Windows of zoek naar ‘Netwerkverbindingen’. Menu’s verschillen per Windows 11-build."
+    },
+    {
+      "question": "Kan ik het via de opdrachtprompt vinden?",
+      "answer": "Ja: netsh wlan show profile name=\"Netwerknaam\" key=clear — zoek naar Key Content."
+    }
+  ],
+  "caveats": [
+    "Je hebt meestal beheerdersrechten nodig.",
+    "Menu’s kunnen licht afwijken per Windows 11-versie."
+  ],
+  "relatedToolIdeas": ["Wifi-wachtwoord checklist"],
+  "status": "published",
+  "updatedAt": "2026-08-23",
+  "language": "nl",
+  "translationOf": "how-do-i-find-my-wifi-password-on-windows-11",
+  "images": [
+    {
+      "id": "hero-illustration",
+      "src": "/answers/how-do-i-find-my-wifi-password-on-windows-11/hero-illustration.png",
+      "alt": "Illustratie: wifi-wachtwoord opzoeken op Windows 11.",
+      "caption": "Wifi-wachtwoord vinden op Windows 11",
+      "attachTo": "hero"
+    }
+  ]
+}
