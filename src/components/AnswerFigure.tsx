@@ -9,7 +9,7 @@ type Props = {
 };
 
 const SIZES = {
-  hero: "(max-width: 768px) 200px, 240px",
+  hero: "(max-width: 768px) 100vw, 720px",
   inline: "(max-width: 768px) 100vw, 680px",
   step: "(max-width: 768px) 200px, 240px",
 } as const;

@@ -1786,7 +1786,10 @@ summary:focus-visible {
 }
 
 .answer-figure-hero {
-  max-width: min(520px, 100%);
+  width: 100%;
+  max-width: min(720px, 100%);
+  margin: 0 0 1.35rem;
+  box-shadow: var(--shadow-md);
 }
 
 .answer-figure-inline {
