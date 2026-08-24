@@ -1,7 +1,7 @@
 {
   "slug": "how-do-i-change-default-browser-on-windows-11",
-  "directAnswer": "Open Settings, go to Apps > Default apps, select your preferred browser, and set it as default for web-related file types and protocols.",
-  "summary": "Follow these steps to change your default web browser on Windows 11 and customize your browsing experience.",
+  "directAnswer": "Open Settings, navigate to Apps > Default apps, find your preferred browser, and set it as the default for web-related file types and protocols.",
+  "summary": "Learn how to change your default web browser on Windows 11 to enhance your browsing experience.",
   "sections": [
     {
       "id": "introduction",
@@ -64,5 +64,14 @@
     "Default app switcher"
   ],
   "status": "published",
-  "updatedAt": "2026-08-23"
+  "updatedAt": "2026-08-24",
+  "images": [
+    {
+      "id": "hero-illustration",
+      "src": "/answers/how-do-i-change-default-browser-on-windows-11/hero-illustration.png",
+      "alt": "Illustration for: How do I change the default browser on Windows 11?",
+      "caption": "How do I change the default browser on Windows 11",
+      "attachTo": "hero"
+    }
+  ]
 }

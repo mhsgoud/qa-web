@@ -1,22 +1,22 @@
 {
   "slug": "how-do-i-stop-onedrive-from-syncing-desktop",
-  "directAnswer": "To stop OneDrive from syncing your Desktop on Windows, open OneDrive settings, navigate to the 'Backup' tab, and turn off the Desktop folder under 'Manage backup.'",
-  "summary": "Discover how to prevent OneDrive from syncing your Desktop folder by modifying settings within the OneDrive application on Windows.",
+  "directAnswer": "To stop OneDrive from syncing your Desktop on Windows, click the OneDrive cloud icon in the system tray, go to 'Settings,' select the 'Backup' tab, and turn off the Desktop folder under 'Manage backup.'",
+  "summary": "Learn how to prevent OneDrive from syncing your Desktop folder by adjusting settings within the OneDrive application on Windows.",
   "sections": [
     {
       "id": "introduction",
       "heading": "Introduction",
-      "body": "OneDrive is designed to sync key folders like Desktop, Documents, and Pictures to the cloud. If you prefer to manage your Desktop files locally, you can disable this feature through OneDrive settings."
+      "body": "OneDrive automatically syncs key folders like Desktop, Documents, and Pictures to the cloud. If you prefer to manage your Desktop files locally, you can disable this feature through OneDrive settings."
     },
     {
       "id": "why-stop-syncing",
       "heading": "Why Stop Syncing the Desktop?",
-      "body": "Disabling Desktop sync can help conserve OneDrive storage space and prevent large files from being uploaded automatically, which is beneficial if you have limited cloud storage or prefer local backups."
+      "body": "Stopping Desktop sync can help conserve OneDrive storage space and prevent large files from being uploaded automatically, which is useful if you have limited cloud storage or prefer local backups."
     },
     {
       "id": "troubleshooting",
       "heading": "Troubleshooting",
-      "body": "If you face difficulties stopping the sync, ensure your OneDrive app is up-to-date. Verify there are no sync errors or permission issues that could hinder changes."
+      "body": "If you encounter issues stopping the sync, ensure your OneDrive app is up-to-date. Check for any sync errors or permission issues that might prevent changes."
     }
   ],
   "steps": [
@@ -30,11 +30,11 @@
     },
     {
       "title": "Manage Backup",
-      "detail": "Select 'Manage backup' to see the list of folders currently being synced."
+      "detail": "Select 'Manage backup' to view the list of folders currently being synced."
     },
     {
       "title": "Turn Off Desktop Sync",
-      "detail": "Toggle off the Desktop folder to stop syncing it with OneDrive. Ensure you confirm the action if prompted."
+      "detail": "Toggle off the Desktop folder to stop syncing it with OneDrive. Confirm the action if prompted."
     },
     {
       "title": "Confirm Changes",
@@ -66,5 +66,14 @@
     "iCloud"
   ],
   "status": "published",
-  "updatedAt": "2026-08-23"
+  "updatedAt": "2026-08-24",
+  "images": [
+    {
+      "id": "hero-illustration",
+      "src": "/answers/how-do-i-stop-onedrive-from-syncing-desktop/hero-illustration.png",
+      "alt": "Illustration for: How do I stop OneDrive from syncing Desktop?",
+      "caption": "How do I stop OneDrive from syncing Desktop",
+      "attachTo": "hero"
+    }
+  ]
 }

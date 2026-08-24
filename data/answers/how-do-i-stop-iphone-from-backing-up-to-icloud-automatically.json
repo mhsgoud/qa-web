@@ -1,6 +1,6 @@
 {
   "slug": "how-do-i-stop-iphone-from-backing-up-to-icloud-automatically",
-  "directAnswer": "To stop your iPhone from backing up to iCloud automatically, go to Settings > [your name] > iCloud > iCloud Backup and toggle off 'iCloud Backup'. This will prevent automatic backups but allow manual ones.",
+  "directAnswer": "To stop your iPhone from backing up to iCloud automatically, go to Settings > [your name] > iCloud > iCloud Backup and toggle off 'iCloud Backup'. This will prevent automatic backups but still allow you to perform manual backups.",
   "summary": "Learn how to disable automatic iCloud backups on your iPhone to manage storage and maintain privacy.",
   "sections": [
     {
@@ -61,5 +61,14 @@
     "Backup Scheduling Tool"
   ],
   "status": "published",
-  "updatedAt": "2026-08-23"
+  "updatedAt": "2026-08-24",
+  "images": [
+    {
+      "id": "hero-illustration",
+      "src": "/answers/how-do-i-stop-iphone-from-backing-up-to-icloud-automatically/hero-illustration.png",
+      "alt": "Illustration for: How do I stop iPhone from backing up to iCloud automatically?",
+      "caption": "How do I stop iPhone from backing up to iCloud automatically",
+      "attachTo": "hero"
+    }
+  ]
 }

@@ -1,22 +1,22 @@
 {
   "slug": "how-do-i-stop-teams-from-opening-on-startup",
-  "directAnswer": "To stop Microsoft Teams from opening on startup, disable it in the Task Manager under the Startup tab or adjust the settings within the Teams app itself.",
-  "summary": "Prevent Microsoft Teams from launching automatically by managing startup settings through Windows or directly within the Teams application.",
+  "directAnswer": "To stop Microsoft Teams from opening on startup, disable it in the Task Manager under the Startup tab or adjust the auto-start settings within the Teams app.",
+  "summary": "Prevent Microsoft Teams from launching automatically by managing startup settings through Windows Task Manager or directly within the Teams application settings.",
   "sections": [
     {
       "id": "overview",
       "heading": "Overview",
-      "body": "Microsoft Teams is often set to launch automatically when your computer starts, which can slow down boot time. Disabling this feature can help improve startup performance."
+      "body": "Microsoft Teams is often configured to start automatically with Windows, which can slow down your computer's boot time. Disabling this feature can help improve startup performance."
     },
     {
       "id": "windows-settings",
-      "heading": "Using Windows Settings",
-      "body": "Manage startup programs through Windows Task Manager to prevent Teams from launching automatically."
+      "heading": "Using Windows Task Manager",
+      "body": "You can manage startup programs through Windows Task Manager to prevent Teams from launching automatically."
     },
     {
       "id": "teams-settings",
-      "heading": "Using Teams Settings",
-      "body": "Adjust settings within the Teams application to stop it from starting automatically with Windows."
+      "heading": "Using Microsoft Teams Settings",
+      "body": "Adjust the settings within the Teams application to stop it from starting automatically with Windows."
     }
   ],
   "steps": [
@@ -65,5 +65,14 @@
     "Managing app settings for better performance"
   ],
   "status": "published",
-  "updatedAt": "2026-08-23"
+  "updatedAt": "2026-08-24",
+  "images": [
+    {
+      "id": "hero-illustration",
+      "src": "/answers/how-do-i-stop-teams-from-opening-on-startup/hero-illustration.png",
+      "alt": "Illustration for: How do I stop Teams from opening on startup?",
+      "caption": "How do I stop Teams from opening on startup",
+      "attachTo": "hero"
+    }
+  ]
 }
