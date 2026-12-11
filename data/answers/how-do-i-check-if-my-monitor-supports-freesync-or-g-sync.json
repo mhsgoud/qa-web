@@ -1,0 +1,64 @@
+{
+  "slug": "how-do-i-check-if-my-monitor-supports-freesync-or-g-sync",
+  "directAnswer": "Check your monitor's specifications on the manufacturer's website or in the user manual. You can also look for FreeSync or G-Sync settings in the monitor's on-screen display (OSD) menu.",
+  "summary": "To find out if your monitor supports FreeSync or G-Sync, review the manufacturer's specifications or explore the monitor's OSD menu. Software tools from your graphics card can also provide this information.",
+  "sections": [
+    {
+      "id": "check-manufacturer-specifications",
+      "heading": "Check Manufacturer Specifications",
+      "body": "Visit the manufacturer's website or refer to the user manual to find detailed information about your monitor's capabilities, including support for FreeSync or G-Sync."
+    },
+    {
+      "id": "inspect-monitor-osd",
+      "heading": "Inspect Monitor OSD",
+      "body": "Access your monitor's on-screen display (OSD) menu to look for FreeSync or G-Sync settings. This can often be found under display or gaming settings."
+    },
+    {
+      "id": "use-software-tools",
+      "heading": "Use Software Tools",
+      "body": "Certain software tools or graphics card drivers may indicate whether your monitor supports FreeSync or G-Sync. Check your graphics card's control panel for this information."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Visit the Manufacturer's Website",
+      "detail": "Go to the official website of your monitor's manufacturer and search for your monitor model to find its specifications."
+    },
+    {
+      "title": "Refer to the User Manual",
+      "detail": "Check the user manual that came with your monitor for any mention of FreeSync or G-Sync support."
+    },
+    {
+      "title": "Access the Monitor's OSD Menu",
+      "detail": "Use the buttons on your monitor to navigate to the OSD menu and look for FreeSync or G-Sync settings."
+    },
+    {
+      "title": "Check NVIDIA Control Panel or AMD Radeon Software",
+      "detail": "Open your graphics card's control panel (e.g., NVIDIA Control Panel or AMD Radeon Software) to see if it lists your monitor as supporting FreeSync or G-Sync."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I enable FreeSync or G-Sync on any monitor?",
+      "answer": "No, your monitor must specifically support FreeSync or G-Sync technology to enable it."
+    },
+    {
+      "question": "Do I need a specific graphics card for FreeSync or G-Sync?",
+      "answer": "Yes, FreeSync requires an AMD graphics card, while G-Sync requires an NVIDIA graphics card."
+    },
+    {
+      "question": "Where can I find my monitor's model number?",
+      "answer": "The model number is usually located on the back of the monitor or in the original packaging."
+    }
+  ],
+  "caveats": [
+    "Monitor settings and menu options may vary by model and manufacturer.",
+    "Not all monitors with FreeSync support G-Sync, and vice versa."
+  ],
+  "relatedToolIdeas": [
+    "Monitor specification checker tool",
+    "Graphics card compatibility checker"
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-11"
+}

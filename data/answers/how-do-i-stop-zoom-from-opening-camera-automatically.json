@@ -1,0 +1,64 @@
+{
+  "slug": "how-do-i-stop-zoom-from-opening-camera-automatically",
+  "directAnswer": "To prevent Zoom from automatically turning on your camera, enable the 'Turn off my video when joining a meeting' option in the video settings.",
+  "summary": "Adjust your Zoom settings to stop the camera from activating automatically when joining meetings, ensuring greater privacy and control.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "body": "Zoom's default setting may activate your camera when joining a meeting. You can modify this to maintain privacy and decide when your camera is on."
+    },
+    {
+      "id": "adjusting-settings",
+      "heading": "Adjusting Zoom Video Settings",
+      "body": "Modify the video settings in the Zoom application to prevent automatic camera activation."
+    },
+    {
+      "id": "troubleshooting",
+      "heading": "Troubleshooting",
+      "body": "If issues persist after changing settings, ensure your Zoom app is updated and check for any conflicting software settings."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Zoom",
+      "detail": "Launch the Zoom application on your computer."
+    },
+    {
+      "title": "Access Settings",
+      "detail": "Click on your profile picture in the top right corner and select 'Settings' from the dropdown menu."
+    },
+    {
+      "title": "Navigate to Video Settings",
+      "detail": "In the settings menu, click on 'Video' in the left sidebar."
+    },
+    {
+      "title": "Disable Automatic Camera Activation",
+      "detail": "Check the box next to 'Turn off my video when joining a meeting' to prevent the camera from turning on automatically."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will this setting affect all my meetings?",
+      "answer": "Yes, this setting will apply to all meetings you join using your Zoom account."
+    },
+    {
+      "question": "Can I still turn on my camera during a meeting?",
+      "answer": "Yes, you can manually turn on your camera during a meeting by clicking the 'Start Video' button."
+    },
+    {
+      "question": "Does this setting apply to Zoom on mobile devices?",
+      "answer": "No, you need to adjust settings separately on mobile devices through the Zoom app."
+    }
+  ],
+  "caveats": [
+    "Settings may vary slightly depending on Zoom version.",
+    "Ensure the Zoom app is up to date for the latest features."
+  ],
+  "relatedToolIdeas": [
+    "How to manage camera permissions on Windows 11",
+    "Tips for optimizing video quality in Zoom"
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-11"
+}

@@ -1,72 +1,72 @@
 [
   {
     "rank": 1,
-    "slug": "how-do-i-stop-chrome-from-asking-to-save-passwords",
-    "question": "How do I stop Chrome from asking to save passwords?",
-    "category": "Web",
-    "suggestedTool": "Browser password settings checklist"
+    "slug": "how-do-i-turn-off-read-receipts-on-iphone",
+    "question": "How do I turn off read receipts on iPhone?",
+    "category": "Smartphones",
+    "suggestedTool": "iMessage privacy checklist"
   },
   {
     "rank": 2,
-    "slug": "how-do-i-find-my-wifi-password-on-windows-11",
-    "question": "How do I find my Wi-Fi password on Windows 11?",
-    "category": "WiFi",
-    "suggestedTool": "Network credentials finder"
+    "slug": "how-do-i-enable-night-light-on-windows-11",
+    "question": "How do I enable Night Light on Windows 11?",
+    "category": "Windows",
+    "suggestedTool": "Display comfort settings"
   },
   {
     "rank": 3,
-    "slug": "how-do-i-stop-iphone-from-backing-up-to-icloud-automatically",
-    "question": "How do I stop iPhone from backing up to iCloud automatically?",
+    "slug": "how-do-i-force-close-an-app-on-android",
+    "question": "How do I force close an app on Android?",
     "category": "Smartphones",
-    "suggestedTool": "iCloud storage saver"
+    "suggestedTool": "Android app troubleshooting"
   },
   {
     "rank": 4,
-    "slug": "how-do-i-stop-teams-from-opening-on-startup",
-    "question": "How do I stop Teams from opening on startup?",
-    "category": "Software",
-    "suggestedTool": "Startup apps cleaner"
+    "slug": "how-do-i-clear-cache-on-iphone-safari",
+    "question": "How do I clear Safari cache on iPhone?",
+    "category": "Smartphones",
+    "suggestedTool": "iPhone storage cleaner"
   },
   {
     "rank": 5,
-    "slug": "how-do-i-fix-wifi-connected-but-no-internet-windows-11",
-    "question": "How do I fix Wi-Fi connected but no internet on Windows 11?",
-    "category": "WiFi",
-    "suggestedTool": "Network reset checklist"
+    "slug": "how-do-i-disable-startup-apps-on-macos",
+    "question": "How do I disable startup apps on Mac?",
+    "category": "macOS",
+    "suggestedTool": "Mac login items checklist"
   },
   {
     "rank": 6,
-    "slug": "how-do-i-reset-airpods-pro",
-    "question": "How do I reset AirPods Pro?",
-    "category": "Audio",
-    "suggestedTool": "Bluetooth audio troubleshooting tree"
+    "slug": "how-do-i-show-file-extensions-in-windows-11",
+    "question": "How do I show file extensions in Windows 11?",
+    "category": "Windows",
+    "suggestedTool": "File Explorer settings"
   },
   {
     "rank": 7,
-    "slug": "how-do-i-fix-printer-offline-windows-11",
-    "question": "How do I fix printer offline on Windows 11?",
-    "category": "Printers",
-    "suggestedTool": "Printer status fixer"
+    "slug": "how-do-i-stop-zoom-from-opening-camera-automatically",
+    "question": "How do I stop Zoom from opening my camera automatically?",
+    "category": "Software",
+    "suggestedTool": "Zoom privacy settings"
   },
   {
     "rank": 8,
-    "slug": "how-do-i-change-default-browser-on-windows-11",
-    "question": "How do I change the default browser on Windows 11?",
-    "category": "Windows",
-    "suggestedTool": "Default apps guide"
+    "slug": "how-do-i-check-if-my-monitor-supports-freesync-or-g-sync",
+    "question": "How do I check if my monitor supports FreeSync or G-Sync?",
+    "category": "Monitors",
+    "suggestedTool": "Monitor + GPU match advisor"
   },
   {
     "rank": 9,
-    "slug": "how-do-i-stop-onedrive-from-syncing-desktop",
-    "question": "How do I stop OneDrive from syncing Desktop?",
-    "category": "Cloud",
-    "suggestedTool": "OneDrive folder picker"
+    "slug": "how-do-i-fix-bluetooth-headphones-cutting-out",
+    "question": "How do I fix Bluetooth headphones cutting out?",
+    "category": "Bluetooth",
+    "suggestedTool": "Bluetooth audio troubleshooting tree"
   },
   {
     "rank": 10,
-    "slug": "how-do-i-fix-bluetooth-connected-but-no-sound-windows-11",
-    "question": "How do I fix Bluetooth connected but no sound on Windows 11?",
-    "category": "Bluetooth",
-    "suggestedTool": "Bluetooth audio troubleshooting tree"
+    "slug": "how-do-i-stop-gmail-from-grouping-emails",
+    "question": "How do I stop Gmail from grouping emails into conversations?",
+    "category": "Web",
+    "suggestedTool": "Gmail inbox settings"
   }
 ]

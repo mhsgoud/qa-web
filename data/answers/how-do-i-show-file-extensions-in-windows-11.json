@@ -1,0 +1,64 @@
+{
+  "slug": "how-do-i-show-file-extensions-in-windows-11",
+  "directAnswer": "Open File Explorer, click on 'View' in the menu bar, select 'Show', and then check 'File name extensions'.",
+  "summary": "Learn how to display file extensions in Windows 11 to easily identify file types and enhance file management.",
+  "sections": [
+    {
+      "id": "why-show-file-extensions",
+      "heading": "Why Show File Extensions?",
+      "body": "Displaying file extensions helps you quickly identify file types, ensuring you open files with the correct application and enhancing security by preventing accidental execution of malicious files."
+    },
+    {
+      "id": "steps-to-enable",
+      "heading": "Steps to Enable File Extensions",
+      "body": "Follow these steps to enable file extensions in Windows 11, allowing you to see the full file name including its extension in File Explorer."
+    },
+    {
+      "id": "troubleshooting",
+      "heading": "Troubleshooting",
+      "body": "If you encounter issues, ensure your Windows 11 is up to date or restart File Explorer to apply changes."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open File Explorer",
+      "detail": "Click the folder icon in the taskbar or press Windows + E to open File Explorer."
+    },
+    {
+      "title": "Access the View Menu",
+      "detail": "In the File Explorer window, click on the 'View' tab at the top."
+    },
+    {
+      "title": "Select Show",
+      "detail": "Hover over or click 'Show' in the dropdown menu."
+    },
+    {
+      "title": "Enable File Name Extensions",
+      "detail": "Check the option 'File name extensions' to display extensions for all files."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I hide file extensions again?",
+      "answer": "Yes, simply uncheck 'File name extensions' in the 'Show' menu to hide them."
+    },
+    {
+      "question": "Why are file extensions hidden by default?",
+      "answer": "Windows hides file extensions by default to simplify the user interface for non-technical users."
+    },
+    {
+      "question": "Do file extensions affect file functionality?",
+      "answer": "No, file extensions do not affect functionality but help identify the file type and associated applications."
+    }
+  ],
+  "caveats": [
+    "Changes might not apply if File Explorer is not restarted.",
+    "Some system files may remain hidden despite showing extensions."
+  ],
+  "relatedToolIdeas": [
+    "File extension manager",
+    "File type converter"
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-11"
+}

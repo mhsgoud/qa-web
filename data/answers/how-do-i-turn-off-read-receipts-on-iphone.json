@@ -1,0 +1,69 @@
+{
+  "slug": "how-do-i-turn-off-read-receipts-on-iphone",
+  "directAnswer": "To turn off read receipts on your iPhone, go to Settings > Messages and toggle off 'Send Read Receipts'. This will disable read receipts for all contacts.",
+  "summary": "Disabling read receipts on your iPhone prevents others from knowing when you've read their messages. You can turn this feature off globally or for individual contacts.",
+  "sections": [
+    {
+      "id": "global-settings",
+      "heading": "Turn Off Read Receipts Globally",
+      "body": "Disable read receipts for all conversations through the Messages settings on your iPhone."
+    },
+    {
+      "id": "individual-settings",
+      "heading": "Turn Off Read Receipts for Individual Contacts",
+      "body": "You can choose to disable read receipts for specific contacts while keeping them enabled for others."
+    },
+    {
+      "id": "troubleshooting",
+      "heading": "Troubleshooting",
+      "body": "If read receipts are still being sent, ensure your iPhone is updated and restart the device."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Settings",
+      "detail": "Locate and tap the Settings app on your iPhone's home screen."
+    },
+    {
+      "title": "Access Messages",
+      "detail": "Scroll down and tap on 'Messages' to access message-related settings."
+    },
+    {
+      "title": "Disable Read Receipts Globally",
+      "detail": "Find the 'Send Read Receipts' option and toggle it off to disable for all contacts."
+    },
+    {
+      "title": "Disable for Individual Contacts",
+      "detail": "Open a conversation in Messages, tap the contact's name at the top, then tap 'Info' and toggle off 'Send Read Receipts' for that specific chat."
+    },
+    {
+      "title": "Verify Changes",
+      "detail": "Send a message to a contact to ensure the read receipts are no longer being sent."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will turning off read receipts affect all my devices?",
+      "answer": "Yes, turning off read receipts on your iPhone will apply to all devices using the same Apple ID."
+    },
+    {
+      "question": "Can I turn off read receipts for group messages?",
+      "answer": "No, read receipts settings apply only to individual conversations, not group messages."
+    },
+    {
+      "question": "Why can't I find the 'Send Read Receipts' option?",
+      "answer": "Ensure your iPhone is running the latest iOS version, as older versions may have different menu options."
+    }
+  ],
+  "caveats": [
+    "Read receipts settings may vary slightly depending on the iOS version.",
+    "Changes may take a few minutes to sync across all devices using the same Apple ID."
+  ],
+  "relatedToolIdeas": [
+    "How to manage notifications on iPhone",
+    "How to use Do Not Disturb on iPhone",
+    "How to customize message alerts on iPhone"
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-11"
+}
