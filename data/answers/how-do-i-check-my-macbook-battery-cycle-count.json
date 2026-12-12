@@ -27,7 +27,7 @@
   "images": [
     {
       "id": "cover",
-      "src": "/answers/how-do-i-check-my-macbook-battery-cycle-count/cover.jpg",
+      "src": "/answers/how-do-i-check-my-macbook-battery-cycle-count/cover.webp",
       "alt": "A silver laptop beside a battery symbol encircled by a metal ring.",
       "attachTo": "after-answer",
       "dimensions": {
@@ -38,8 +38,8 @@
   ],
   "sources": [
     {
-      "label": "Apple Support – Determine battery cycle count for Mac notebooks",
-      "url": "https://support.apple.com/en-us/102443"
+      "label": "Apple Support – Battery cycle counts by MacBook model",
+      "url": "https://support.apple.com/en-us/102888"
     }
   ],
   "status": "published",

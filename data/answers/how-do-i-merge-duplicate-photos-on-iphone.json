@@ -1,0 +1,55 @@
+{
+  "slug": "how-do-i-merge-duplicate-photos-on-iphone",
+  "directAnswer": "In Photos, open Duplicates under Utilities and tap Merge beside a set of photos you want to combine.",
+  "summary": "Your iPhone keeps one copy using the best available image quality and relevant information from the set. The extra copies go to Recently Deleted.",
+  "steps": [
+    {
+      "title": "Find Duplicates",
+      "detail": "Open Photos, tap Collections, then scroll to Utilities and open Duplicates. If your version of Photos has an Albums tab, look for Utilities in Albums."
+    },
+    {
+      "title": "Review a set before merging",
+      "detail": "Tap Merge next to a set, then confirm. Start with one pair if you'd like to see which version Photos keeps before working through the rest."
+    },
+    {
+      "title": "Select several sets at once",
+      "detail": "Tap Select, then choose the sets to merge. Select All is handy if you've already reviewed the list."
+    }
+  ],
+  "sections": [
+    {
+      "id": "when-duplicates-is-missing",
+      "heading": "When Duplicates doesn't appear",
+      "body": "Photos only shows Duplicates once it finds matches. If you have just moved a large library to your iPhone, leave the phone locked and connected to power. The scan can take a few days. Duplicate detection requires iOS 16 or later."
+    },
+    {
+      "id": "recover-a-copy",
+      "heading": "Recover a copy after merging",
+      "body": "Check Recently Deleted under Utilities if you need one of the removed versions. Photos generally keeps those items for 30 days unless you delete them permanently."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-merge-duplicate-photos-on-iphone/cover.webp",
+      "alt": "An iPhone photo library next to two identical printed sunset photos.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Delete or merge duplicate photos",
+      "url": "https://support.apple.com/en-ie/104967"
+    },
+    {
+      "label": "Apple Support – If the Duplicates album is missing",
+      "url": "https://support.apple.com/en-gb/102260"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

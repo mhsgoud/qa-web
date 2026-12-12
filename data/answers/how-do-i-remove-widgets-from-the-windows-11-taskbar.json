@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-remove-widgets-from-the-windows-11-taskbar",
+  "directAnswer": "Right-click an empty area of the taskbar, open Taskbar settings, and turn Widgets off under Taskbar items.",
+  "summary": "This hides the Widgets icon or weather display from the taskbar. You can still open the Widgets board with Windows + W.",
+  "steps": [
+    {
+      "title": "Open Taskbar settings",
+      "detail": "Right-click the taskbar itself. If you land on an app's menu, right-click an empty space, or open Settings → Personalization → Taskbar."
+    },
+    {
+      "title": "Switch Widgets off",
+      "detail": "Find Widgets under Taskbar items and turn it off. The taskbar updates as soon as you change the switch."
+    }
+  ],
+  "sections": [
+    {
+      "id": "keep-weather-without-hover",
+      "heading": "Keep the weather and stop the board opening on hover",
+      "body": "If it's the pop-up that bothers you, open the Widgets board and select its settings gear. Turn off Open Widgets board on hover. You can still click the taskbar icon to open the board."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-remove-widgets-from-the-windows-11-taskbar/cover.webp",
+      "alt": "A desktop monitor with a compact taskbar and a separate blue tile resting on the desk.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Widgets in Windows",
+      "url": "https://support.microsoft.com/en-us/windows/experience/personalization/stay-up-to-date-with-widgets-in-windows"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

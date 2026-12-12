@@ -1,0 +1,47 @@
+{
+  "slug": "how-do-i-turn-on-clipboard-history-in-windows-11",
+  "directAnswer": "Press Windows + V and choose Turn on to start keeping a clipboard history.",
+  "summary": "Copy a few items in a row, then use Windows + V to choose which one to paste. Ctrl + V still pastes the most recent item.",
+  "steps": [
+    {
+      "title": "Turn on clipboard history",
+      "detail": "Press Windows + V. If the panel doesn't offer a Turn on button, open Settings → System → Clipboard and check that Clipboard history is enabled."
+    },
+    {
+      "title": "Try it with two lines",
+      "detail": "Copy one line of text, then copy another. Click where you want the first line to go, press Windows + V, and select the older entry."
+    }
+  ],
+  "sections": [
+    {
+      "id": "keep-a-frequent-entry",
+      "heading": "Pin something you paste often",
+      "body": "In Windows + V, use Pin on an entry to keep it through a restart. Unpinned entries are cleared when you restart, and Windows keeps up to 25 entries in the history. You can use history on one PC with device sync turned off."
+    },
+    {
+      "id": "clear-history",
+      "heading": "Remove an entry or clear the list",
+      "body": "Open Windows + V. Use the entry's menu to delete it, or use Clear all to clear unpinned entries. Unpin items first if you also want to remove them in bulk."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-on-clipboard-history-in-windows-11/cover.webp",
+      "alt": "A computer keyboard next to a stack of clipped blue acrylic sheets.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Using the clipboard in Windows",
+      "url": "https://support.microsoft.com/en-gb/windows/apps/using-the-clipboard"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

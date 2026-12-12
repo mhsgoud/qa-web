@@ -1,0 +1,47 @@
+{
+  "slug": "how-do-i-turn-off-hot-corners-on-mac",
+  "directAnswer": "Go to Apple menu → System Settings → Desktop & Dock → Hot Corners and choose the dash for each corner you want to disable.",
+  "summary": "You can turn off just one corner. For example, clear the bottom-right corner if Quick Note opens whenever you move your pointer there.",
+  "steps": [
+    {
+      "title": "Open the Hot Corners controls",
+      "detail": "Choose System Settings from the Apple menu and open Desktop & Dock. Scroll to the bottom of that pane and click Hot Corners."
+    },
+    {
+      "title": "Clear the corner that keeps triggering",
+      "detail": "Open that corner's menu and select the dash. To disable all four corners, select the dash in each menu. Click Done to apply the change."
+    }
+  ],
+  "sections": [
+    {
+      "id": "require-a-key",
+      "heading": "Keep a corner and require a key press",
+      "body": "If you use the shortcut on purpose, open the corner's menu, hold a key such as Option, and select the action again. That corner will trigger only while the key is held."
+    },
+    {
+      "id": "older-macos",
+      "heading": "Find the setting on an older Mac",
+      "body": "If the Apple menu says System Preferences, look under Desktop & Screen Saver → Screen Saver → Hot Corners."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-off-hot-corners-on-mac/cover.webp",
+      "alt": "A MacBook display with a cursor near the lower-right corner.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Use Hot Corners on Mac",
+      "url": "https://support.apple.com/en-bw/guide/mac-help/mchlp3000/mac"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

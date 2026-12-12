@@ -41,7 +41,6 @@ export function AnswerArticle({ question, answer, related }: Props) {
     ...answer.sections.map((s) => ({ id: s.id, label: s.heading })),
     ...(answer.caveats?.length ? [{ id: "caveats", label: "Watch out for" }] : []),
     ...(answer.faqs?.length ? [{ id: "faq", label: "FAQ" }] : []),
-    ...(answer.sources?.length ? [{ id: "sources", label: "Sources" }] : []),
   ];
 
   return (
@@ -146,19 +145,19 @@ export function AnswerArticle({ question, answer, related }: Props) {
             </section>
           ) : null}
 
-          {answer.sources && answer.sources.length > 0 ? (
-            <section className="answer-section" id="sources">
+          {answer.sources?.length ? (
+            <footer className="answer-section card">
               <h2>Sources</h2>
               <ul>
-                {answer.sources.map((source) => (
-                  <li key={source.url}>
-                    <a href={source.url} rel="noopener noreferrer" target="_blank">
-                      {source.label}
+                {answer.sources.map(({ label, url }) => (
+                  <li key={url}>
+                    <a href={url} className="underline underline-offset-2">
+                      {label}
                     </a>
                   </li>
                 ))}
               </ul>
-            </section>
+            </footer>
           ) : null}
         </article>
       </div>

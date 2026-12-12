@@ -32,13 +32,9 @@ export type AnswerImage = {
   src: string;
   alt: string;
   caption?: string;
-  /** "hero", "step-0", "step-1", or a section id */
+  dimensions?: { width: number; height: number };
+  /** "hero", "after-answer", "steps", a step index like "step-0", or a section ID */
   attachTo?: string;
-};
-
-export type AnswerSource = {
-  label: string;
-  url: string;
 };
 
 export type AnswerContent = {
@@ -49,10 +45,10 @@ export type AnswerContent = {
   sections: AnswerSection[];
   steps?: AnswerStep[];
   faqs?: AnswerFaq[];
+  sources?: { label: string; url: string }[];
   images?: AnswerImage[];
   caveats?: string[];
   relatedToolIdeas?: string[];
-  sources?: AnswerSource[];
   status: "draft" | "reviewed" | "published";
   updatedAt: string;
   /** Content language; omit for English */

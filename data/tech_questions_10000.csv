@@ -1,4 +1,4 @@
-id,category,question,intent,slug,suggested_content_type
+﻿id,category,question,intent,slug,suggested_content_type
 1,Smartphones,How do I transfer photos from Android to iPhone?,Informational,how-do-i-transfer-photos-from-android-to-iphone,Explainer
 2,Smartphones,How do I transfer WhatsApp from Android to iPhone?,Informational,how-do-i-transfer-whatsapp-from-android-to-iphone,Explainer
 3,Smartphones,How do I move contacts to a new phone?,Informational,how-do-i-move-contacts-to-a-new-phone,Explainer
@@ -10052,5 +10052,13 @@ id,category,question,intent,slug,suggested_content_type
 10051,Windows,How do I disable Fast Startup on Windows 11?,How-to,how-do-i-disable-fast-startup-on-windows-11,How-to guide
 10052,macOS,How do I stop my Mac from going to sleep?,How-to,how-do-i-stop-mac-from-sleeping,How-to guide
 10053,Networking,How do I clear the DNS cache on Windows?,How-to,how-do-i-clear-dns-cache-on-windows,How-to guide
-10054,macOS,How do I change where screenshots save on a Mac?,How-to,how-do-i-change-where-screenshots-save-on-a-mac,How-to guide
-10055,macOS,How do I check my MacBook battery cycle count?,How-to,how-do-i-check-my-macbook-battery-cycle-count,How-to guide
+10054,Smartphones,How do I schedule a text message on iPhone?,How-to,how-do-i-schedule-a-text-message-on-iphone,How-to guide
+10055,Smartphones,How do I merge duplicate photos on iPhone?,How-to,how-do-i-merge-duplicate-photos-on-iphone,How-to guide
+10056,Smartphones,How do I stop my iPhone screen from rotating?,How-to,how-do-i-stop-my-iphone-screen-from-rotating,How-to guide
+10057,Smartphones,How do I set an 80% charge limit on iPhone?,How-to,how-do-i-set-an-80-percent-charge-limit-on-iphone,How-to guide
+10058,Windows,How do I turn on clipboard history in Windows 11?,How-to,how-do-i-turn-on-clipboard-history-in-windows-11,How-to guide
+10059,Windows,How do I remove Widgets from the Windows 11 taskbar?,How-to,how-do-i-remove-widgets-from-the-windows-11-taskbar,How-to guide
+10060,Windows,How do I set a data limit in Windows 11?,How-to,how-do-i-set-a-data-limit-in-windows-11,How-to guide
+10061,macOS,How do I change where screenshots save on a Mac?,How-to,how-do-i-change-where-screenshots-save-on-a-mac,How-to guide
+10062,macOS,How do I check my MacBook battery cycle count?,How-to,how-do-i-check-my-macbook-battery-cycle-count,How-to guide
+10063,macOS,How do I turn off Hot Corners on Mac?,How-to,how-do-i-turn-off-hot-corners-on-mac,How-to guide

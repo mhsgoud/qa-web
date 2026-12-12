@@ -1,0 +1,47 @@
+{
+  "slug": "how-do-i-set-an-80-percent-charge-limit-on-iphone",
+  "directAnswer": "On an iPhone 15 or later, open Settings → Battery → Charging and set Charge Limit to 80%.",
+  "summary": "An 80% limit can reduce the time your battery spends near full charge. It also leaves less charge available when you unplug.",
+  "steps": [
+    {
+      "title": "Open the charging settings",
+      "detail": "In Settings, tap Battery, then Charging on a supported iPhone."
+    },
+    {
+      "title": "Choose 80%",
+      "detail": "Move the charge-limit slider to 80%. If you need longer runtime for a trip, return to the same screen and choose a higher limit."
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-it-still-reaches-100",
+      "heading": "Why it sometimes charges to 100%",
+      "body": "Expect the phone to stop within a few percentage points of your chosen limit. An occasional full charge is normal. The phone uses it to keep its battery level estimates accurate."
+    },
+    {
+      "id": "older-iphone",
+      "heading": "If your iPhone has no charge limit",
+      "body": "An iPhone 14 or earlier can use Optimized Battery Charging under Settings → Battery → Battery Health & Charging. This delays charging past 80% when your phone expects to stay plugged in, then aims to finish before you unplug."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-set-an-80-percent-charge-limit-on-iphone/cover.webp",
+      "alt": "A charging smartphone beside five glass blocks, four of them illuminated.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Charge Limit and Optimized Battery Charging",
+      "url": "https://support.apple.com/en-us/108055"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

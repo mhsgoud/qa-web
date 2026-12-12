@@ -1,0 +1,51 @@
+{
+  "slug": "how-do-i-schedule-a-text-message-on-iphone",
+  "directAnswer": "In an iMessage conversation, tap +, choose Send Later, pick a date and time, then send your message.",
+  "summary": "Send Later is available on iOS 18 and later. You can schedule a message up to 14 days ahead.",
+  "steps": [
+    {
+      "title": "Open a conversation in Messages",
+      "detail": "Choose the person you want to text, then tap the + beside the message field. Look through the full list if Send Later isn't among the first options."
+    },
+    {
+      "title": "Set the delivery time",
+      "detail": "Tap Send Later, then tap the date and time above the message field. Check the day as well as the hour if you're writing the message after midnight."
+    },
+    {
+      "title": "Send the scheduled message",
+      "detail": "Type your message and tap the send arrow. A dashed outline around the bubble shows that it's queued. The time appears above it so you can double-check it."
+    }
+  ],
+  "sections": [
+    {
+      "id": "change-a-scheduled-message",
+      "heading": "Change the time or cancel the message",
+      "body": "Tap Edit next to the scheduled time to reschedule it or send it now. To cancel, touch and hold the scheduled bubble and choose Delete before the send time."
+    },
+    {
+      "id": "send-later-missing",
+      "heading": "If Send Later is missing",
+      "body": "Check that the iPhone is running iOS 18 or later and that the conversation uses iMessage. A conversation that only supports SMS or RCS has no Send Later option in Messages."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-schedule-a-text-message-on-iphone/cover.webp",
+      "alt": "An iPhone with two message bubbles beside an analog clock.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Schedule a text message on iPhone",
+      "url": "https://support.apple.com/en-az/guide/iphone/iph5ae9a7be6/ios"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

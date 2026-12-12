@@ -1,0 +1,47 @@
+{
+  "slug": "how-do-i-set-a-data-limit-in-windows-11",
+  "directAnswer": "Find Data usage in Windows Settings, select the network you want to track, and choose Enter limit.",
+  "summary": "A limit is handy when your laptop uses a phone hotspot. Windows alerts you near the limit and again if you go over.",
+  "steps": [
+    {
+      "title": "Open Data usage for your connection",
+      "detail": "Connect to the network you want to track. For Wi-Fi, go to Settings → Network & internet → Wi-Fi, open the connected network, and select Set a data limit to help control data usage on this network. You can also search Settings for Data usage."
+    },
+    {
+      "title": "Enter the allowance",
+      "detail": "Choose Enter limit and pick the period for your plan. For a monthly plan, use the day your provider resets the allowance. Enter the amount, check that the unit is GB or MB as intended, then save."
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-windows-counts",
+      "heading": "How to read the number",
+      "body": "The meter covers traffic from this PC over the selected connection. Check your provider's app for the plan total if your phone and other devices also use the allowance. Windows can warn you while the connection remains active."
+    },
+    {
+      "id": "use-less-data",
+      "heading": "Reduce background traffic on a hotspot",
+      "body": "In the connected Wi-Fi network's properties, you can also turn on Metered connection. That setting tells Windows and some apps to limit what they download in the background."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-set-a-data-limit-in-windows-11/cover.webp",
+      "alt": "A laptop, a portable Wi-Fi hotspot and a gauge showing a high reading.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Set a network data limit in Windows",
+      "url": "https://support.microsoft.com/en-gb/windows/experience/connectivity-networking/essential-network-settings-and-tasks-in-windows"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

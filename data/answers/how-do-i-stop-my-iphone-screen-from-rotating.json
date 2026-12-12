@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-stop-my-iphone-screen-from-rotating",
+  "directAnswer": "Open Control Center and tap the padlock with a circular arrow to turn on Portrait Orientation Lock.",
+  "summary": "Portrait Orientation Lock keeps the screen upright when you tilt your iPhone, which comes in handy when reading on your side.",
+  "steps": [
+    {
+      "title": "Open Control Center",
+      "detail": "On an iPhone with Face ID, swipe down from the top-right edge of the screen. On a model with a Home button, swipe up from the bottom edge."
+    },
+    {
+      "title": "Tap the rotation lock",
+      "detail": "Look for a padlock surrounded by a curved arrow. Tap it once. When the control lights up red, portrait orientation is locked."
+    }
+  ],
+  "sections": [
+    {
+      "id": "allow-rotation-again",
+      "heading": "Let the screen rotate again",
+      "body": "Open Control Center and tap the same button to unlock it. If you want to check whether rotation is working, open a page in Safari and turn the phone sideways. Some apps stay upright even when orientation lock is off."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-stop-my-iphone-screen-from-rotating/cover.webp",
+      "alt": "A smartphone in portrait orientation beside a small padlock and curved arrow.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Rotate the screen on your iPhone",
+      "url": "https://support.apple.com/en-ie/118226"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

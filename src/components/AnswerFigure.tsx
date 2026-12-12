@@ -11,7 +11,7 @@ type Props = {
 const SIZES = {
   hero: "(max-width: 768px) 100vw, 720px",
   inline: "(max-width: 768px) 100vw, 680px",
-  step: "(max-width: 768px) 200px, 240px",
+  step: "(max-width: 768px) 90vw, 320px",
 } as const;
 
 export function AnswerFigure({
@@ -24,8 +24,8 @@ export function AnswerFigure({
       <Image
         src={image.src}
         alt={image.alt}
-        width={1024}
-        height={1024}
+        width={image.dimensions?.width ?? 1024}
+        height={image.dimensions?.height ?? 1024}
         className="answer-figure-img"
         priority={priority}
         sizes={SIZES[variant]}
