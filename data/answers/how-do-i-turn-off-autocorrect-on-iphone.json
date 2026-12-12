@@ -1,59 +1,68 @@
 {
   "slug": "how-do-i-turn-off-autocorrect-on-iphone",
-  "directAnswer": "Go to Settings > General > Keyboard and toggle off 'Auto-Correction'.",
-  "summary": "Learn how to disable the autocorrect feature on your iPhone to have more control over your text input.",
+  "directAnswer": "Open Settings → General → Keyboard and turn off Auto-Correction.",
+  "summary": "Your iPhone will stop correcting words automatically. You can still keep word suggestions and spell check on.",
   "sections": [
     {
-      "id": "introduction",
-      "heading": "Introduction",
-      "body": "Autocorrect on iPhone can be helpful, but it might not always predict the words you intend to type. Disabling it can give you more control over your messages."
-    },
-    {
-      "id": "why-turn-off-autocorrect",
-      "heading": "Why Turn Off Autocorrect",
-      "body": "Some users find autocorrect more of a hindrance than a help, especially when typing in multiple languages or using slang and technical terms."
+      "id": "word-suggestions-and-spell-check",
+      "heading": "Keep word suggestions and spell check",
+      "body": "Both settings are on the same Keyboard screen. Leave Predictive Text on if you like tapping suggestions above the keyboard. Leave Check Spelling on to keep the red underlines for possible typos. Some iOS versions call it Check Spelling and Grammar."
     },
     {
       "id": "alternative-options",
-      "heading": "Alternative Options",
-      "body": "If you don't want to turn off autocorrect completely, consider adding words to your personal dictionary or using predictive text."
+      "heading": "If your iPhone keeps changing one word",
+      "body": "You can keep Auto-Correction on and teach your iPhone to leave a name or nickname alone. In Settings → General → Keyboard → Text Replacement, tap +. Enter the word in Phrase, leave Shortcut blank, then tap Save."
     }
   ],
   "steps": [
     {
-      "title": "Open Settings",
-      "detail": "Locate and tap the 'Settings' app on your iPhone home screen."
+      "title": "Go to General",
+      "detail": "Open the Settings app and tap General."
     },
     {
-      "title": "Navigate to General",
-      "detail": "Scroll down and select 'General' from the list of options."
+      "title": "Open Keyboard settings",
+      "detail": "Scroll down in General and tap Keyboard."
     },
     {
-      "title": "Access Keyboard Settings",
-      "detail": "Tap on 'Keyboard' to view keyboard-related settings."
+      "title": "Switch off Auto-Correction",
+      "detail": "Tap the switch next to Auto-Correction. It’s off when the switch turns gray."
+    }
+  ],
+  "images": [
+    {
+      "id": "iphone-keyboard-cover",
+      "src": "/answers/how-do-i-turn-off-autocorrect-on-iphone/iphone-keyboard-cover.jpg",
+      "alt": "A smartphone and an acrylic toggle in the off position on a blue desk.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
     },
     {
-      "title": "Disable Auto-Correction",
-      "detail": "Find 'Auto-Correction' and toggle it off to disable the feature."
+      "id": "auto-correction-switch",
+      "src": "/answers/how-do-i-turn-off-autocorrect-on-iphone/auto-correction-switch.jpg",
+      "alt": "Settings, then General, then Keyboard. Auto-Correction is off when the switch is gray and the knob is on the left.",
+      "attachTo": "steps",
+      "dimensions": {
+        "width": 1040,
+        "height": 410
+      }
     }
   ],
   "faqs": [
     {
-      "question": "Will turning off autocorrect affect spell check?",
-      "answer": "No, spell check is a separate feature and will still underline misspelled words."
+      "question": "Can I turn off autocorrect for just one app?",
+      "answer": "The Auto-Correction switch applies to Apple’s keyboard across apps. If you use a third-party keyboard, check its own settings."
     },
     {
-      "question": "Can I turn off autocorrect for specific apps?",
-      "answer": "No, autocorrect settings apply system-wide and cannot be adjusted for individual apps."
-    },
-    {
-      "question": "How do I add words to my personal dictionary?",
-      "answer": "You can add words by typing them repeatedly or by using the 'Text Replacement' feature under Keyboard settings."
+      "question": "Why does a word still get replaced with autocorrect off?",
+      "answer": "Check Settings → General → Keyboard → Text Replacement for a saved shortcut that matches what you typed. Shortcuts can still expand when Auto-Correction is off."
     }
   ],
   "caveats": [
-    "Disabling autocorrect may lead to more typos if you're not careful.",
-    "The menu options may vary slightly depending on your iOS version."
+    "Menu labels can vary slightly by iOS version.",
+    "Text Replacement shortcuts still expand even when Auto-Correction is off."
   ],
   "relatedToolIdeas": [
     "Text replacement shortcuts",

@@ -33,6 +33,7 @@ function Prose({ text }: { text: string }) {
 
 export function AnswerArticle({ question, answer, related }: Props) {
   const heroImages = imagesForAttach(answer.images, "hero");
+  const afterAnswerImages = imagesForAttach(answer.images, "after-answer");
   const stepsImages = imagesForAttach(answer.images, "steps");
 
   const toc = [
@@ -73,6 +74,10 @@ export function AnswerArticle({ question, answer, related }: Props) {
           </section>
 
           {answer.summary ? <p className="answer-summary">{answer.summary}</p> : null}
+
+          {afterAnswerImages.map((image) => (
+            <AnswerFigure key={image.id} image={image} variant="inline" />
+          ))}
 
           {answer.steps && answer.steps.length > 0 ? (
             <section className="answer-section card" id="steps">
