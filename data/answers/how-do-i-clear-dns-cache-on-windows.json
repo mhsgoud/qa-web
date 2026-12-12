@@ -1,0 +1,65 @@
+{
+  "slug": "how-do-i-clear-dns-cache-on-windows",
+  "directAnswer": "Open Command Prompt as an administrator and type 'ipconfig /flushdns' to clear the DNS cache.",
+  "summary": "Clearing the DNS cache on Windows can help resolve connectivity issues by removing outdated or corrupted DNS entries.",
+  "sections": [
+    {
+      "id": "why-clear-dns-cache",
+      "heading": "Why Clear DNS Cache?",
+      "body": "Clearing the DNS cache can resolve issues such as website loading errors, outdated IP addresses, and other connectivity problems by forcing the system to fetch new DNS information."
+    },
+    {
+      "id": "how-to-clear-dns-cache",
+      "heading": "How to Clear DNS Cache on Windows",
+      "body": "Windows allows you to clear the DNS cache using the Command Prompt. This process is quick and requires administrative privileges."
+    },
+    {
+      "id": "troubleshooting-dns-issues",
+      "heading": "Troubleshooting DNS Issues",
+      "body": "If clearing the DNS cache doesn't resolve your issue, consider restarting your router, checking your network settings, or contacting your ISP for further assistance."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Command Prompt",
+      "detail": "Press 'Win + S', type 'cmd', right-click on 'Command Prompt', and select 'Run as administrator'."
+    },
+    {
+      "title": "Confirm Administrator Access",
+      "detail": "If prompted, click 'Yes' to allow Command Prompt to make changes to your device."
+    },
+    {
+      "title": "Enter the Flush DNS Command",
+      "detail": "Type 'ipconfig /flushdns' and press 'Enter'."
+    },
+    {
+      "title": "Verify the Command Execution",
+      "detail": "Look for the message 'Successfully flushed the DNS Resolver Cache' to confirm the cache has been cleared."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does clearing DNS cache affect internet speed?",
+      "answer": "No, clearing the DNS cache does not affect internet speed. It only removes outdated DNS entries."
+    },
+    {
+      "question": "How often should I clear my DNS cache?",
+      "answer": "Clear your DNS cache when experiencing connectivity issues or after changing DNS settings."
+    },
+    {
+      "question": "Will clearing DNS cache log me out of websites?",
+      "answer": "No, clearing the DNS cache will not log you out of websites as it does not affect browser cookies or sessions."
+    }
+  ],
+  "caveats": [
+    "Ensure you have administrative privileges to run Command Prompt as an administrator.",
+    "The process may vary slightly depending on your Windows version."
+  ],
+  "relatedToolIdeas": [
+    "DNS cache viewer",
+    "Network diagnostic tool",
+    "DNS settings manager"
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

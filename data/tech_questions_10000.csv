@@ -10042,3 +10042,13 @@ id,category,question,intent,slug,suggested_content_type
 10041,Monitors,How do I check if my monitor supports FreeSync or G-Sync?,How-to,how-do-i-check-if-my-monitor-supports-freesync-or-g-sync,How-to guide
 10042,Bluetooth,How do I fix Bluetooth headphones cutting out?,How-to,how-do-i-fix-bluetooth-headphones-cutting-out,How-to guide
 10043,Web,How do I stop Gmail from grouping emails into conversations?,How-to,how-do-i-stop-gmail-from-grouping-emails,How-to guide
+10044,Smartphones,How do I turn off Autocorrect on iPhone?,How-to,how-do-i-turn-off-autocorrect-on-iphone,How-to guide
+10045,Windows,How do I stop Windows 11 from restarting for updates?,How-to,how-do-i-stop-windows-11-from-restarting-for-updates,How-to guide
+10046,Messaging,How do I hide my phone number on WhatsApp?,How-to,how-do-i-hide-my-phone-number-on-whatsapp,How-to guide
+10047,Smartphones,How do I disable lock screen notifications on Android?,How-to,how-do-i-disable-lock-screen-notifications-on-android,How-to guide
+10048,Networking,How do I change DNS servers on Windows 11?,How-to,how-do-i-change-dns-servers-on-windows-11,How-to guide
+10049,Smartphones,How do I turn off message previews on iPhone?,How-to,how-do-i-turn-off-message-previews-on-iphone,How-to guide
+10050,Smartphones,How do I reset network settings on iPhone?,How-to,how-do-i-reset-network-settings-on-iphone,How-to guide
+10051,Windows,How do I disable Fast Startup on Windows 11?,How-to,how-do-i-disable-fast-startup-on-windows-11,How-to guide
+10052,macOS,How do I stop my Mac from going to sleep?,How-to,how-do-i-stop-mac-from-sleeping,How-to guide
+10053,Networking,How do I clear the DNS cache on Windows?,How-to,how-do-i-clear-dns-cache-on-windows,How-to guide

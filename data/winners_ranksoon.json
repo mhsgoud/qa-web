@@ -1,72 +1,72 @@
 [
   {
     "rank": 1,
-    "slug": "how-do-i-turn-off-read-receipts-on-iphone",
-    "question": "How do I turn off read receipts on iPhone?",
+    "slug": "how-do-i-turn-off-autocorrect-on-iphone",
+    "question": "How do I turn off Autocorrect on iPhone?",
     "category": "Smartphones",
-    "suggestedTool": "iMessage privacy checklist"
+    "suggestedTool": "iPhone keyboard settings"
   },
   {
     "rank": 2,
-    "slug": "how-do-i-enable-night-light-on-windows-11",
-    "question": "How do I enable Night Light on Windows 11?",
+    "slug": "how-do-i-stop-windows-11-from-restarting-for-updates",
+    "question": "How do I stop Windows 11 from restarting for updates?",
     "category": "Windows",
-    "suggestedTool": "Display comfort settings"
+    "suggestedTool": "Windows Update active hours"
   },
   {
     "rank": 3,
-    "slug": "how-do-i-force-close-an-app-on-android",
-    "question": "How do I force close an app on Android?",
-    "category": "Smartphones",
-    "suggestedTool": "Android app troubleshooting"
+    "slug": "how-do-i-hide-my-phone-number-on-whatsapp",
+    "question": "How do I hide my phone number on WhatsApp?",
+    "category": "Messaging",
+    "suggestedTool": "WhatsApp privacy checklist"
   },
   {
     "rank": 4,
-    "slug": "how-do-i-clear-cache-on-iphone-safari",
-    "question": "How do I clear Safari cache on iPhone?",
+    "slug": "how-do-i-disable-lock-screen-notifications-on-android",
+    "question": "How do I disable lock screen notifications on Android?",
     "category": "Smartphones",
-    "suggestedTool": "iPhone storage cleaner"
+    "suggestedTool": "Android notification privacy"
   },
   {
     "rank": 5,
-    "slug": "how-do-i-disable-startup-apps-on-macos",
-    "question": "How do I disable startup apps on Mac?",
-    "category": "macOS",
-    "suggestedTool": "Mac login items checklist"
+    "slug": "how-do-i-change-dns-servers-on-windows-11",
+    "question": "How do I change DNS servers on Windows 11?",
+    "category": "Networking",
+    "suggestedTool": "DNS setup helper"
   },
   {
     "rank": 6,
-    "slug": "how-do-i-show-file-extensions-in-windows-11",
-    "question": "How do I show file extensions in Windows 11?",
-    "category": "Windows",
-    "suggestedTool": "File Explorer settings"
+    "slug": "how-do-i-turn-off-message-previews-on-iphone",
+    "question": "How do I turn off message previews on iPhone?",
+    "category": "Smartphones",
+    "suggestedTool": "iPhone lock screen privacy"
   },
   {
     "rank": 7,
-    "slug": "how-do-i-stop-zoom-from-opening-camera-automatically",
-    "question": "How do I stop Zoom from opening my camera automatically?",
-    "category": "Software",
-    "suggestedTool": "Zoom privacy settings"
+    "slug": "how-do-i-reset-network-settings-on-iphone",
+    "question": "How do I reset network settings on iPhone?",
+    "category": "Smartphones",
+    "suggestedTool": "iPhone Wi-Fi troubleshooting"
   },
   {
     "rank": 8,
-    "slug": "how-do-i-check-if-my-monitor-supports-freesync-or-g-sync",
-    "question": "How do I check if my monitor supports FreeSync or G-Sync?",
-    "category": "Monitors",
-    "suggestedTool": "Monitor + GPU match advisor"
+    "slug": "how-do-i-disable-fast-startup-on-windows-11",
+    "question": "How do I disable Fast Startup on Windows 11?",
+    "category": "Windows",
+    "suggestedTool": "Windows power options"
   },
   {
     "rank": 9,
-    "slug": "how-do-i-fix-bluetooth-headphones-cutting-out",
-    "question": "How do I fix Bluetooth headphones cutting out?",
-    "category": "Bluetooth",
-    "suggestedTool": "Bluetooth audio troubleshooting tree"
+    "slug": "how-do-i-stop-mac-from-sleeping",
+    "question": "How do I stop my Mac from going to sleep?",
+    "category": "macOS",
+    "suggestedTool": "Mac energy settings"
   },
   {
     "rank": 10,
-    "slug": "how-do-i-stop-gmail-from-grouping-emails",
-    "question": "How do I stop Gmail from grouping emails into conversations?",
-    "category": "Web",
-    "suggestedTool": "Gmail inbox settings"
+    "slug": "how-do-i-clear-dns-cache-on-windows",
+    "question": "How do I clear the DNS cache on Windows?",
+    "category": "Networking",
+    "suggestedTool": "DNS flush checklist"
   }
 ]

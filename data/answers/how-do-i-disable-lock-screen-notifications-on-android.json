@@ -1,0 +1,69 @@
+{
+  "slug": "how-do-i-disable-lock-screen-notifications-on-android",
+  "directAnswer": "Go to Settings > Notifications > Lock screen notifications and select 'Don't show notifications'.",
+  "summary": "Learn how to disable lock screen notifications on your Android device to enhance privacy and reduce distractions.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "body": "Lock screen notifications can be convenient but may also pose privacy concerns. Disabling them can help protect your information from prying eyes."
+    },
+    {
+      "id": "steps-to-disable",
+      "heading": "Steps to Disable Lock Screen Notifications",
+      "body": "Follow these steps to turn off lock screen notifications on your Android device. Note that the exact menu names may vary slightly depending on your Android version and device manufacturer."
+    },
+    {
+      "id": "additional-tips",
+      "heading": "Additional Tips",
+      "body": "Consider customizing which apps can send notifications to the lock screen if you want to allow some notifications while blocking others."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Settings",
+      "detail": "Swipe down from the top of your screen to access the quick settings panel and tap on the gear icon to open Settings."
+    },
+    {
+      "title": "Navigate to Notifications",
+      "detail": "Scroll down and select 'Notifications' from the list of options."
+    },
+    {
+      "title": "Access Lock Screen Notifications",
+      "detail": "Tap on 'Lock screen notifications' or 'Notifications on lock screen', depending on your device."
+    },
+    {
+      "title": "Select 'Don't show notifications'",
+      "detail": "Choose the option 'Don't show notifications' to disable all notifications on the lock screen."
+    },
+    {
+      "title": "Confirm Your Selection",
+      "detail": "Exit the settings to save your changes and ensure notifications no longer appear on the lock screen."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will this setting affect all apps?",
+      "answer": "Yes, selecting 'Don't show notifications' will prevent all apps from displaying notifications on the lock screen."
+    },
+    {
+      "question": "Can I allow some notifications while blocking others?",
+      "answer": "Yes, you can customize notifications for individual apps in the 'App notifications' section of your settings."
+    },
+    {
+      "question": "Do these steps apply to all Android devices?",
+      "answer": "The steps may vary slightly depending on the Android version and manufacturer, but the general process is similar."
+    }
+  ],
+  "caveats": [
+    "Menu names and options may vary slightly depending on the Android version and device manufacturer.",
+    "Disabling lock screen notifications will prevent all apps from showing notifications on the lock screen."
+  ],
+  "relatedToolIdeas": [
+    "Notification management apps",
+    "Privacy screen protectors",
+    "App-specific notification settings"
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

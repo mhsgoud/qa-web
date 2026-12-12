@@ -1,0 +1,70 @@
+{
+  "slug": "how-do-i-disable-fast-startup-on-windows-11",
+  "directAnswer": "To disable Fast Startup on Windows 11, go to Control Panel > Power Options > Choose what the power buttons do, then uncheck 'Turn on fast startup'.",
+  "summary": "Disabling Fast Startup on Windows 11 can help resolve boot-related issues and ensure a complete shutdown process.",
+  "sections": [
+    {
+      "id": "understanding-fast-startup",
+      "heading": "Understanding Fast Startup",
+      "body": "Fast Startup is a feature in Windows 11 designed to reduce the time it takes for your PC to boot up. It combines elements of a cold shutdown and the hibernation feature."
+    },
+    {
+      "id": "reasons-to-disable-fast-startup",
+      "heading": "Reasons to Disable Fast Startup",
+      "body": "Disabling Fast Startup can help if you're experiencing issues with dual boot setups, hardware not initializing properly, or if you need to access BIOS/UEFI settings."
+    },
+    {
+      "id": "impact-of-disabling-fast-startup",
+      "heading": "Impact of Disabling Fast Startup",
+      "body": "Turning off Fast Startup may slightly increase boot times, but it ensures a complete shutdown, which can be beneficial for system maintenance and troubleshooting."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Control Panel",
+      "detail": "Press Windows + R, type 'control', and press Enter to open the Control Panel."
+    },
+    {
+      "title": "Navigate to Power Options",
+      "detail": "In the Control Panel, click on 'Hardware and Sound', then select 'Power Options'."
+    },
+    {
+      "title": "Access System Settings",
+      "detail": "Click on 'Choose what the power buttons do' from the left-hand menu."
+    },
+    {
+      "title": "Change Settings",
+      "detail": "Click on 'Change settings that are currently unavailable' to unlock the shutdown settings."
+    },
+    {
+      "title": "Disable Fast Startup",
+      "detail": "Uncheck the box next to 'Turn on fast startup (recommended)' and click 'Save changes'."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will disabling Fast Startup affect my computer's performance?",
+      "answer": "Disabling Fast Startup may increase boot times slightly, but it does not affect overall system performance once the computer is running."
+    },
+    {
+      "question": "Can I re-enable Fast Startup later?",
+      "answer": "Yes, you can re-enable Fast Startup by following the same steps and checking the 'Turn on fast startup' box."
+    },
+    {
+      "question": "Why is 'Turn on fast startup' option greyed out?",
+      "answer": "If the option is greyed out, you may need to click 'Change settings that are currently unavailable' to make changes."
+    }
+  ],
+  "caveats": [
+    "Fast Startup may interfere with dual boot configurations.",
+    "Some hardware may not initialize correctly with Fast Startup enabled.",
+    "Accessing BIOS/UEFI settings may require a full shutdown."
+  ],
+  "relatedToolIdeas": [
+    "Power Management Software",
+    "System Optimization Tools",
+    "Boot Configuration Utilities"
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

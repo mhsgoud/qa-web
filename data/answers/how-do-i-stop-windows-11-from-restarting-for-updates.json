@@ -1,0 +1,68 @@
+{
+  "slug": "how-do-i-stop-windows-11-from-restarting-for-updates",
+  "directAnswer": "To stop Windows 11 from restarting for updates, adjust the active hours or disable automatic restarts in the Windows Update settings.",
+  "summary": "Learn how to prevent Windows 11 from automatically restarting after updates by configuring your update settings.",
+  "sections": [
+    {
+      "id": "adjust-active-hours",
+      "heading": "Adjust Active Hours",
+      "body": "Set active hours to let Windows know when you're typically using your device, preventing automatic restarts during those times."
+    },
+    {
+      "id": "disable-automatic-restarts",
+      "heading": "Disable Automatic Restarts",
+      "body": "Use Group Policy Editor or Registry Editor to disable automatic restarts for updates in Windows 11."
+    },
+    {
+      "id": "pause-updates",
+      "heading": "Pause Updates",
+      "body": "Temporarily pause updates to prevent restarts for a specified period."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Windows Update Settings",
+      "detail": "Go to Settings > Windows Update."
+    },
+    {
+      "title": "Adjust Active Hours",
+      "detail": "Click on 'Change active hours' and set your preferred start and end times."
+    },
+    {
+      "title": "Use Group Policy Editor",
+      "detail": "Press Win + R, type 'gpedit.msc', navigate to Computer Configuration > Administrative Templates > Windows Components > Windows Update, and enable 'No auto-restart with logged on users'."
+    },
+    {
+      "title": "Edit the Registry",
+      "detail": "Press Win + R, type 'regedit', navigate to HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU, and set the NoAutoRebootWithLoggedOnUsers DWORD to 1."
+    },
+    {
+      "title": "Pause Updates",
+      "detail": "In Windows Update settings, click 'Pause updates' and select the duration."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will disabling automatic restarts affect security?",
+      "answer": "Disabling restarts may delay updates, potentially leaving your system vulnerable. Ensure to manually restart after updates."
+    },
+    {
+      "question": "Can I permanently stop updates?",
+      "answer": "Windows 11 does not allow permanent disabling of updates, but you can manage when they occur."
+    },
+    {
+      "question": "How often should I check for updates manually?",
+      "answer": "It's recommended to check for updates at least once a month to ensure your system remains secure."
+    }
+  ],
+  "caveats": [
+    "Some settings might not be available in all Windows 11 editions.",
+    "Disabling restarts can lead to missed updates if not managed properly."
+  ],
+  "relatedToolIdeas": [
+    "Windows Update Manager",
+    "Third-party scheduling tools"
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

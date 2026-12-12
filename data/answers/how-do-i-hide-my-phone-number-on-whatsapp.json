@@ -1,0 +1,70 @@
+{
+  "slug": "how-do-i-hide-my-phone-number-on-whatsapp",
+  "directAnswer": "WhatsApp does not allow you to hide your phone number as it is required for account verification.",
+  "summary": "WhatsApp requires a phone number for account setup and verification, making it impossible to hide it completely. However, you can limit who sees it by adjusting your privacy settings.",
+  "sections": [
+    {
+      "id": "why-phone-number-is-required",
+      "heading": "Why is a Phone Number Required?",
+      "body": "WhatsApp uses your phone number as a unique identifier to create your account and ensure secure messaging. This number is necessary for verifying your identity and connecting with other users."
+    },
+    {
+      "id": "privacy-settings",
+      "heading": "Adjusting Privacy Settings",
+      "body": "While you can't hide your phone number, you can control who sees your profile information. Go to Settings > Account > Privacy to adjust who can see your profile photo, last seen, and about information."
+    },
+    {
+      "id": "alternative-communication-methods",
+      "heading": "Alternative Communication Methods",
+      "body": "Consider using email or other messaging apps that don't require phone numbers for more privacy. Apps like Telegram offer username-based communication."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open WhatsApp",
+      "detail": "Launch the WhatsApp app on your mobile device."
+    },
+    {
+      "title": "Access Settings",
+      "detail": "Tap on the three-dot menu icon in the top-right corner and select 'Settings'."
+    },
+    {
+      "title": "Navigate to Account",
+      "detail": "In the Settings menu, tap on 'Account' to access account-related options."
+    },
+    {
+      "title": "Select Privacy",
+      "detail": "Tap on 'Privacy' to view and adjust your privacy settings."
+    },
+    {
+      "title": "Adjust Visibility",
+      "detail": "Set 'Last Seen', 'Profile Photo', and 'About' to 'My Contacts' or 'Nobody' to limit visibility."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use WhatsApp without a phone number?",
+      "answer": "No, a phone number is required to create and verify a WhatsApp account."
+    },
+    {
+      "question": "Will my contacts see my phone number?",
+      "answer": "Yes, your contacts will see your phone number as it is used for identification on WhatsApp."
+    },
+    {
+      "question": "Can I use a virtual number for WhatsApp?",
+      "answer": "Yes, you can use a virtual number, but it must be able to receive SMS or calls for verification."
+    }
+  ],
+  "caveats": [
+    "WhatsApp's core functionality relies on phone numbers for user identification.",
+    "Privacy settings may vary slightly depending on the app version.",
+    "Using a virtual number may limit some features or cause verification issues."
+  ],
+  "relatedToolIdeas": [
+    "Telegram",
+    "Signal",
+    "Viber"
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

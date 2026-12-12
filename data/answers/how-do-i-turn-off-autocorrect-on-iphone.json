@@ -1,0 +1,64 @@
+{
+  "slug": "how-do-i-turn-off-autocorrect-on-iphone",
+  "directAnswer": "Go to Settings > General > Keyboard and toggle off 'Auto-Correction'.",
+  "summary": "Learn how to disable the autocorrect feature on your iPhone to have more control over your text input.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "body": "Autocorrect on iPhone can be helpful, but it might not always predict the words you intend to type. Disabling it can give you more control over your messages."
+    },
+    {
+      "id": "why-turn-off-autocorrect",
+      "heading": "Why Turn Off Autocorrect",
+      "body": "Some users find autocorrect more of a hindrance than a help, especially when typing in multiple languages or using slang and technical terms."
+    },
+    {
+      "id": "alternative-options",
+      "heading": "Alternative Options",
+      "body": "If you don't want to turn off autocorrect completely, consider adding words to your personal dictionary or using predictive text."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Settings",
+      "detail": "Locate and tap the 'Settings' app on your iPhone home screen."
+    },
+    {
+      "title": "Navigate to General",
+      "detail": "Scroll down and select 'General' from the list of options."
+    },
+    {
+      "title": "Access Keyboard Settings",
+      "detail": "Tap on 'Keyboard' to view keyboard-related settings."
+    },
+    {
+      "title": "Disable Auto-Correction",
+      "detail": "Find 'Auto-Correction' and toggle it off to disable the feature."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will turning off autocorrect affect spell check?",
+      "answer": "No, spell check is a separate feature and will still underline misspelled words."
+    },
+    {
+      "question": "Can I turn off autocorrect for specific apps?",
+      "answer": "No, autocorrect settings apply system-wide and cannot be adjusted for individual apps."
+    },
+    {
+      "question": "How do I add words to my personal dictionary?",
+      "answer": "You can add words by typing them repeatedly or by using the 'Text Replacement' feature under Keyboard settings."
+    }
+  ],
+  "caveats": [
+    "Disabling autocorrect may lead to more typos if you're not careful.",
+    "The menu options may vary slightly depending on your iOS version."
+  ],
+  "relatedToolIdeas": [
+    "Text replacement shortcuts",
+    "Third-party keyboard apps"
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

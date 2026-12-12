@@ -1,0 +1,67 @@
+{
+  "slug": "how-do-i-stop-mac-from-sleeping",
+  "directAnswer": "Go to System Preferences > Energy Saver and adjust the sleep settings to prevent your Mac from sleeping.",
+  "summary": "Learn how to adjust your Mac's settings to prevent it from automatically going to sleep.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "body": "If your Mac is going to sleep too often, you can adjust the settings to keep it awake. This is useful for tasks like downloading large files or running long processes."
+    },
+    {
+      "id": "adjusting-energy-saver-settings",
+      "heading": "Adjusting Energy Saver Settings",
+      "body": "The Energy Saver settings allow you to control when your Mac goes to sleep. You can set different preferences for when your Mac is on battery power or plugged in."
+    },
+    {
+      "id": "using-terminal-to-prevent-sleep",
+      "heading": "Using Terminal to Prevent Sleep",
+      "body": "For more control, you can use Terminal commands to prevent your Mac from sleeping temporarily. This is useful for specific tasks that require uninterrupted power."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open System Preferences",
+      "detail": "Click the Apple icon in the top-left corner and select 'System Preferences'."
+    },
+    {
+      "title": "Select Energy Saver",
+      "detail": "In the System Preferences window, click on 'Energy Saver'."
+    },
+    {
+      "title": "Adjust Sleep Settings",
+      "detail": "Drag the 'Turn display off after' slider to 'Never' to prevent the display from sleeping. Ensure 'Prevent computer from sleeping automatically when the display is off' is checked."
+    },
+    {
+      "title": "Using Terminal",
+      "detail": "Open Terminal and type 'caffeinate' to keep your Mac awake temporarily. Close the Terminal window to stop the command."
+    },
+    {
+      "title": "Save Changes",
+      "detail": "Close the System Preferences window to apply the changes."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will this affect battery life?",
+      "answer": "Yes, preventing your Mac from sleeping can reduce battery life when not plugged in."
+    },
+    {
+      "question": "Can I set different sleep settings for battery and power adapter?",
+      "answer": "Yes, macOS allows you to set different sleep preferences for when your Mac is on battery power versus when it's plugged in."
+    },
+    {
+      "question": "Is there a shortcut to prevent sleep temporarily?",
+      "answer": "Yes, using the Terminal command 'caffeinate' will keep your Mac awake until you close the Terminal."
+    }
+  ],
+  "caveats": [
+    "Settings may vary slightly depending on macOS version.",
+    "Using Terminal commands requires basic knowledge of command-line interfaces."
+  ],
+  "relatedToolIdeas": [
+    "Third-party apps like Amphetamine can provide more control over sleep settings."
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

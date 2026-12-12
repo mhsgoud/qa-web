@@ -1,0 +1,68 @@
+{
+  "slug": "how-do-i-change-dns-servers-on-windows-11",
+  "directAnswer": "To change DNS servers on Windows 11, go to Settings > Network & Internet > Ethernet or Wi-Fi > Edit IP assignment, and select 'Manual' to enter your preferred DNS addresses.",
+  "summary": "Changing DNS servers on Windows 11 can improve internet speed and security. Follow these steps to update your DNS settings.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "body": "DNS servers translate domain names into IP addresses, allowing you to access websites. Changing your DNS server can enhance speed and security."
+    },
+    {
+      "id": "why-change-dns",
+      "heading": "Why Change DNS Servers",
+      "body": "Switching DNS servers can lead to faster browsing speeds, improved privacy, and access to blocked content. It's a simple way to optimize your internet experience."
+    },
+    {
+      "id": "troubleshooting",
+      "heading": "Troubleshooting",
+      "body": "If you encounter issues after changing DNS servers, ensure that the addresses are correctly entered and try restarting your router or device."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Settings",
+      "detail": "Press Windows + I to open the Settings app."
+    },
+    {
+      "title": "Access Network & Internet",
+      "detail": "Click on 'Network & Internet' from the sidebar."
+    },
+    {
+      "title": "Select Your Network",
+      "detail": "Choose either 'Ethernet' or 'Wi-Fi', depending on your connection type."
+    },
+    {
+      "title": "Edit IP Assignment",
+      "detail": "Click on 'Edit' under IP assignment and select 'Manual'."
+    },
+    {
+      "title": "Enter DNS Addresses",
+      "detail": "Toggle on 'IPv4' or 'IPv6' and enter your preferred DNS server addresses, then click 'Save'."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What are some recommended DNS servers?",
+      "answer": "Google DNS (8.8.8.8, 8.8.4.4) and Cloudflare DNS (1.1.1.1, 1.0.0.1) are popular choices."
+    },
+    {
+      "question": "Can I revert to default DNS settings?",
+      "answer": "Yes, follow the same steps and select 'Automatic (DHCP)' under IP assignment."
+    },
+    {
+      "question": "Will changing DNS affect my internet speed?",
+      "answer": "It can potentially improve speed, but results vary based on your location and network."
+    }
+  ],
+  "caveats": [
+    "Ensure you enter DNS addresses correctly to avoid connectivity issues.",
+    "Some network settings might differ slightly based on Windows 11 updates."
+  ],
+  "relatedToolIdeas": [
+    "DNS Benchmarking Tools",
+    "Network Speed Test Apps"
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}
