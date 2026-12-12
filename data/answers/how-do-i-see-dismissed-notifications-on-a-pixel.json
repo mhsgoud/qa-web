@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-see-dismissed-notifications-on-a-pixel",
+  "directAnswer": "Open Settings → Notifications → Notification history and enable Use notification history.",
+  "summary": "Once enabled, your Pixel can keep recent notifications so you can find one you swiped away.",
+  "sections": [
+    {
+      "id": "if-an-older-alert-isn-t-there",
+      "heading": "If an older alert isn't there",
+      "body": "Alerts dismissed before the feature was enabled will not appear. Open the app to check its own messages or activity."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Turn history on",
+      "detail": "Open Notification history and switch it on. The list starts accumulating after you enable it."
+    },
+    {
+      "title": "Open the recent list",
+      "detail": "Return to the same setting to look for a notification. You may also have a History shortcut in the notification shade."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-see-dismissed-notifications-on-a-pixel/cover.webp",
+      "alt": "Find dismissed notifications. Settings → Notifications → Notification history → Use notification history.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Find missed or past notifications",
+      "url": "https://support.google.com/pixelphone/answer/16785488"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

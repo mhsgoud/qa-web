@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-disable-an-extension-in-chrome",
+  "directAnswer": "Open Extensions → Manage extensions and turn off the switch for the extension.",
+  "summary": "Disabling it is useful for testing whether an add-on changes how a site works.",
+  "sections": [
+    {
+      "id": "if-you-want-it-gone",
+      "heading": "If you want it gone",
+      "body": "Use Remove on its card. Some work or school extensions are managed by an organization."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the extension",
+      "detail": "Open the extensions manager from the menu or enter chrome://extensions in the address bar."
+    },
+    {
+      "title": "Turn it off and retest",
+      "detail": "Disable the extension, then reload the affected site. Turn it back on later if you still need it."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-disable-an-extension-in-chrome/cover.webp",
+      "alt": "Turn off an extension. Chrome menu → Extensions → Manage extensions → Switch it off.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Install and manage extensions",
+      "url": "https://support.google.com/chrome/answer/2664769"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

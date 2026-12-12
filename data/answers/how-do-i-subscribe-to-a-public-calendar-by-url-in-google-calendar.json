@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-subscribe-to-a-public-calendar-by-url-in-google-calendar",
+  "directAnswer": "Next to Other calendars, click plus, choose From URL, and paste the public calendar feed address.",
+  "summary": "A subscription is useful for an event schedule maintained by someone else.",
+  "sections": [
+    {
+      "id": "allow-for-refresh-delays",
+      "heading": "Allow for refresh delays",
+      "body": "Updates from the source may take time to appear. If the event is imminent, check the organizer's current schedule too."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Get the feed address",
+      "detail": "Use the published calendar URL supplied by the organizer. A regular web page with a calendar embedded in it may not be the feed address."
+    },
+    {
+      "title": "Add it in Calendar",
+      "detail": "Choose From URL and paste the link. Look for the new calendar under Other calendars."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-subscribe-to-a-public-calendar-by-url-in-google-calendar/cover.webp",
+      "alt": "Subscribe by calendar URL. Other calendars + → From URL → Add calendar.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Subscribe to a calendar",
+      "url": "https://support.google.com/calendar/answer/37100"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-accept-all-tracked-changes-in-word",
+  "directAnswer": "In desktop Word, open Review → Accept and choose Accept All Changes when the entire revision is approved.",
+  "summary": "Accepting changes makes them part of the current text. Review any disputed changes first.",
+  "sections": [
+    {
+      "id": "check-comments-separately",
+      "heading": "Check comments separately",
+      "body": "Accepting tracked text edits doesn't resolve or delete comments. Review them before sharing a final copy."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Review the markup",
+      "detail": "Use All Markup to inspect edits. Resolve anything you don't want to accept before using the bulk command."
+    },
+    {
+      "title": "Choose the acceptance action",
+      "detail": "Use the Accept menu. Select Accept All Changes, or use the option that also stops tracking if desired."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-accept-all-tracked-changes-in-word/cover.webp",
+      "alt": "Accept tracked edits. Review tab → Accept menu → Accept All Changes.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Accept or reject tracked changes",
+      "url": "https://support.microsoft.com/en-us/word/accept-or-reject-tracked-changes-in-word"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

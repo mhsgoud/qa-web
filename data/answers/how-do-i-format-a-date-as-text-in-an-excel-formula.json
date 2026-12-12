@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-format-a-date-as-text-in-an-excel-formula",
+  "directAnswer": "Use =TEXT(A2,\"yyyy-mm-dd\") to turn a date in A2 into text with a year-month-day pattern.",
+  "summary": "That is useful when adding a date to a title or building a readable export field.",
+  "sections": [
+    {
+      "id": "keep-the-original-date-for-calculations",
+      "heading": "Keep the original date for calculations",
+      "body": "TEXT returns text. Use the original date column for sorting by date or calculating the number of days between dates."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Check the input",
+      "detail": "Make sure A2 contains a date value, not an ambiguous string Excel hasn't converted."
+    },
+    {
+      "title": "Set the pattern",
+      "detail": "Enter TEXT with the date cell and the display pattern you need. Check the resulting characters in a few rows."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-format-a-date-as-text-in-an-excel-formula/cover.webp",
+      "alt": "Display a date inside text. Use a real date value → Enter TEXT → Choose a date pattern.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – TEXT function",
+      "url": "https://support.microsoft.com/en-us/excel/functions/text-function"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

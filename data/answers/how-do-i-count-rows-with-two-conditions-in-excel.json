@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-count-rows-with-two-conditions-in-excel",
+  "directAnswer": "Use =COUNTIFS(A2:A20,\"East\",B2:B20,\"Open\") to count rows where both criteria match.",
+  "summary": "This can count open tasks for one team without changing the table's filters.",
+  "sections": [
+    {
+      "id": "check-blanks-and-spaces",
+      "heading": "Check blanks and spaces",
+      "body": "If the count seems too low, look for a blank status or a text label with an extra space."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Check the matching columns",
+      "detail": "Choose two ranges with the same number of rows. A and B should line up record for record."
+    },
+    {
+      "title": "Enter the criteria pairs",
+      "detail": "Pass each range and its condition to COUNTIFS. Use a cell reference for a condition you want to change easily."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-count-rows-with-two-conditions-in-excel/cover.webp",
+      "alt": "Count rows with COUNTIFS. Choose the first range → Choose the second range → Add both criteria.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – COUNTIFS function",
+      "url": "https://support.microsoft.com/en-us/excel/functions/countifs-function"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

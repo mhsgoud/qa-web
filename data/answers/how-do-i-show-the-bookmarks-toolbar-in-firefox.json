@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-show-the-bookmarks-toolbar-in-firefox",
+  "directAnswer": "Right-click the Firefox toolbar area, open Bookmarks Toolbar, and select Always Show.",
+  "summary": "The toolbar gives bookmarks in its folder a permanent row under the address bar.",
+  "sections": [
+    {
+      "id": "if-a-bookmark-is-missing",
+      "heading": "If a bookmark is missing",
+      "body": "Move it to the Bookmarks Toolbar folder in the bookmarks library. Other folders don't automatically appear on the bar."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the toolbar menu",
+      "detail": "Right-click an empty area of the tab or navigation toolbar. Find Bookmarks Toolbar."
+    },
+    {
+      "title": "Choose when it appears",
+      "detail": "Select Always Show, or Only Show on New Tab if you prefer a less crowded window."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-show-the-bookmarks-toolbar-in-firefox/cover.webp",
+      "alt": "Show the Bookmarks Toolbar. Right-click the toolbar area → Bookmarks Toolbar → Always Show.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mozilla Support – Show the Bookmarks Toolbar",
+      "url": "https://support.mozilla.org/en-US/kb/bookmarks-toolbar-display-favorite-websites"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

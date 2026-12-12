@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-use-goal-seek-to-find-an-input-in-excel",
+  "directAnswer": "Open Data → What-If Analysis → Goal Seek, specify the formula cell and target result, then choose one input cell to change.",
+  "summary": "Use this when you know the target and want Excel to find the input that reaches it.",
+  "sections": [
+    {
+      "id": "when-several-inputs-can-change",
+      "heading": "When several inputs can change",
+      "body": "Goal Seek adjusts one cell. A multi-variable problem needs a different tool, such as Solver."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Check the link between the cells",
+      "detail": "The output must be a formula that depends on the input. Verify that changing the input changes the result."
+    },
+    {
+      "title": "Run Goal Seek",
+      "detail": "Choose Set cell, To value, and By changing cell, then run it. Check the proposed input before accepting."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-use-goal-seek-to-find-an-input-in-excel/cover.webp",
+      "alt": "Find one input with Goal Seek. Data → What-If Analysis → Goal Seek → Set result and input cell.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Use Goal Seek to adjust one input",
+      "url": "https://support.microsoft.com/en-us/excel/use-goal-seek-to-find-the-result-you-want-by-adjusting-an-input-value"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

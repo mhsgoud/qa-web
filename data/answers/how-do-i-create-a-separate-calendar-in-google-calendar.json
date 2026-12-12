@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-create-a-separate-calendar-in-google-calendar",
+  "directAnswer": "On a computer, go to Settings → Add calendar → Create new calendar.",
+  "summary": "A separate calendar makes it easy to show or hide a project without moving events between dates.",
+  "sections": [
+    {
+      "id": "share-only-if-needed",
+      "heading": "Share only if needed",
+      "body": "Open the new calendar's settings to grant access to teammates. Creating it does not share it by itself."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Enter the calendar details",
+      "detail": "Choose Create new calendar. Enter a recognizable name and check the time zone."
+    },
+    {
+      "title": "Create and use it",
+      "detail": "Click Create calendar. When you add an event later, pick the new calendar in the event editor."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-create-a-separate-calendar-in-google-calendar/cover.webp",
+      "alt": "Create a calendar. Open Settings → Add calendar → Create new calendar.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Create a new calendar",
+      "url": "https://support.google.com/calendar/answer/37095"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

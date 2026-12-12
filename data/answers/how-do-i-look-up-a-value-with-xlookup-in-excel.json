@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-look-up-a-value-with-xlookup-in-excel",
+  "directAnswer": "Use =XLOOKUP(E2,A2:A20,B2:B20,\"Not found\") to find the ID in E2 and return its matching name.",
+  "summary": "XLOOKUP defaults to an exact match and can return results from either side of the lookup column.",
+  "sections": [
+    {
+      "id": "if-the-function-is-unavailable",
+      "heading": "If the function is unavailable",
+      "body": "Older Excel versions may not support XLOOKUP. Use an approach such as INDEX and MATCH if the file must work there."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose matching ranges",
+      "detail": "Use the ID column as the lookup array and the aligned name column as the return array."
+    },
+    {
+      "title": "Test a match and a missing ID",
+      "detail": "Enter the formula. Try a known ID and one that isn't there to check the fallback."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-look-up-a-value-with-xlookup-in-excel/cover.webp",
+      "alt": "Look up an ID with XLOOKUP. Lookup value in E2 → IDs in A2:A20 → Return names from B2:B20.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – XLOOKUP function",
+      "url": "https://support.microsoft.com/en-us/excel/functions/xlookup-function"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-link-to-another-slide-in-powerpoint",
+  "directAnswer": "Select the text or shape, open Insert → Link, and choose the destination slide in this presentation.",
+  "summary": "Internal links are useful for a menu slide in a training deck or workshop.",
+  "sections": [
+    {
+      "id": "test-in-slide-show-view",
+      "heading": "Test in Slide Show view",
+      "body": "Run the deck, click the link, and confirm it lands on the right slide after you rearrange the deck."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose what will be clickable",
+      "detail": "Select the words or shape that should take the audience to another part of the deck."
+    },
+    {
+      "title": "Set the destination",
+      "detail": "In the link dialog, select Place in This Document or the equivalent, choose the slide, and confirm."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-link-to-another-slide-in-powerpoint/cover.webp",
+      "alt": "Link to a slide. Select the button or words → Insert → Link → Choose a slide in this deck.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Add a hyperlink to a slide",
+      "url": "https://support.microsoft.com/en-us/powerpoint/training/add-a-hyperlink-to-a-slide"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

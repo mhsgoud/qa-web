@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-pin-a-tab-in-chrome",
+  "directAnswer": "Right-click a tab and choose Pin to keep a compact version at the left of the tab strip.",
+  "summary": "Pinned tabs are useful for pages you return to throughout the day, like mail or a dashboard.",
+  "sections": [
+    {
+      "id": "use-a-bookmark-for-longer-term-access",
+      "heading": "Use a bookmark for longer-term access",
+      "body": "Pinning organizes your open tabs. Saving a bookmark gives you a durable way to find the page later."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Pin the tab",
+      "detail": "Right-click the tab label and click Pin. The tab becomes smaller and moves next to your other pinned tabs."
+    },
+    {
+      "title": "Undo the change",
+      "detail": "Right-click the compact tab and choose Unpin when you no longer want it fixed there."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-pin-a-tab-in-chrome/cover.webp",
+      "alt": "Pin a browser tab. Right-click the tab → Pin → Look beside the other pinned tabs.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Manage tabs in Chrome",
+      "url": "https://support.google.com/chrome/answer/2391819"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

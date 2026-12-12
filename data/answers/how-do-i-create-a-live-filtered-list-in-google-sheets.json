@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-create-a-live-filtered-list-in-google-sheets",
+  "directAnswer": "Use =FILTER(A2:C20,C2:C20=\"Open\") to show rows whose status in column C is Open.",
+  "summary": "The output updates as the source rows change, which is useful for a separate list of active tasks.",
+  "sections": [
+    {
+      "id": "if-nothing-matches",
+      "heading": "If nothing matches",
+      "body": "FILTER returns an error when there are no matches. Check the exact status text or use IFNA to show a readable message."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Match the ranges",
+      "detail": "Choose the columns to return and a condition range with the same number of rows."
+    },
+    {
+      "title": "Put it in a clear area",
+      "detail": "Enter the formula in another part of the sheet or a separate sheet. Clear any cells that would block the output."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-create-a-live-filtered-list-in-google-sheets/cover.webp",
+      "alt": "Create a live filtered list. Select the output area → Enter FILTER → Set the row condition.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – FILTER and other Google Sheets functions",
+      "url": "https://support.google.com/docs/table/25273"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

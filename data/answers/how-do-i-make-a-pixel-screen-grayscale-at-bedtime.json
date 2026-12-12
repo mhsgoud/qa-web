@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-make-a-pixel-screen-grayscale-at-bedtime",
+  "directAnswer": "Open Digital Wellbeing → Bedtime mode, then enable Grayscale under the bedtime screen options.",
+  "summary": "This makes the display less colorful during your wind-down schedule.",
+  "sections": [
+    {
+      "id": "if-grayscale-starts-at-the-wrong-time",
+      "heading": "If grayscale starts at the wrong time",
+      "body": "Check both the schedule and any manual Bedtime mode toggle in Quick Settings."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Set the trigger",
+      "detail": "Open Digital Wellbeing & parental controls from Settings. Choose Bedtime mode and set a schedule or charging-based trigger."
+    },
+    {
+      "title": "Choose the screen option",
+      "detail": "In Customize, open Screen options at bedtime and enable Grayscale."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-make-a-pixel-screen-grayscale-at-bedtime/cover.webp",
+      "alt": "Use grayscale at bedtime. Digital Wellbeing → Bedtime mode → Screen options → Grayscale.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Change your screen color at night",
+      "url": "https://support.google.com/pixelphone/answer/7169926"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

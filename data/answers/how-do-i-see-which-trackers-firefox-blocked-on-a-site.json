@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-see-which-trackers-firefox-blocked-on-a-site",
+  "directAnswer": "Click the shield beside the Firefox address bar to review tracking protection for the current site.",
+  "summary": "The panel shows whether Firefox blocked known trackers or other tracking categories on that page.",
+  "sections": [
+    {
+      "id": "check-a-different-page-if-needed",
+      "heading": "Check a different page if needed",
+      "body": "The panel describes activity on the current site and page. Two pages can load different third-party resources."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the site protections panel",
+      "detail": "Click the shield at the left of the address. Note whether protection is on."
+    },
+    {
+      "title": "Inspect the details",
+      "detail": "Open the relevant category or panel entry to see which protections Firefox reports for this page."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-see-which-trackers-firefox-blocked-on-a-site/cover.webp",
+      "alt": "Review blocked trackers. Open the website → Select the shield → Review the protections.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mozilla Support – Enhanced Tracking Protection in Firefox",
+      "url": "https://support.mozilla.org/en-US/kb/enhanced-tracking-protection-firefox-desktop"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

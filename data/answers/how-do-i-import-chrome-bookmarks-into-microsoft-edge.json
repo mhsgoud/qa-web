@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-import-chrome-bookmarks-into-microsoft-edge",
+  "directAnswer": "Open Edge's import settings, select Chrome or a bookmarks HTML file, and import the favorites.",
+  "summary": "This is useful when moving browsers and you want to keep your saved sites.",
+  "sections": [
+    {
+      "id": "check-the-destination",
+      "heading": "Check the destination",
+      "body": "Open Favorites and look for the imported folder. Move links into your preferred folders afterward."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose a source",
+      "detail": "In Edge Settings, look for Import browser data. Pick Chrome if detected, or choose a saved bookmarks HTML file."
+    },
+    {
+      "title": "Limit the import",
+      "detail": "Select Favorites or bookmarks. Check any other selected data types before you import."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-import-chrome-bookmarks-into-microsoft-edge/cover.webp",
+      "alt": "Import Chrome bookmarks. Edge Settings → Import browser data → Choose Chrome or an HTML file.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Import favorites and browser data",
+      "url": "https://support.microsoft.com/en-us/edge/import-your-favorites-and-passwords-in-microsoft-edge"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

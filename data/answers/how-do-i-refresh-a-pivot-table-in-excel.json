@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-refresh-a-pivot-table-in-excel",
+  "directAnswer": "Right-click a cell inside the PivotTable and choose Refresh after changing the source data.",
+  "summary": "Refreshing updates the summary from the values in its data source.",
+  "sections": [
+    {
+      "id": "when-new-records-are-still-missing",
+      "heading": "When new records are still missing",
+      "body": "Check the PivotTable's source range. Rows outside a fixed range are not part of the data being refreshed."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make sure the source is ready",
+      "detail": "Save or finish the data changes first, then click inside the PivotTable."
+    },
+    {
+      "title": "Refresh the table",
+      "detail": "Choose Refresh from the context menu. Use Refresh All if other connected tables and queries need updating too."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-refresh-a-pivot-table-in-excel/cover.webp",
+      "alt": "Refresh a PivotTable. Select the PivotTable → Right-click → Refresh.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Refresh PivotTable data",
+      "url": "https://support.microsoft.com/en-us/excel/refresh-pivottable-data"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

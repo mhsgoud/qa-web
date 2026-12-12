@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-print-three-powerpoint-slides-per-page-with-notes-lines",
+  "directAnswer": "In desktop PowerPoint, open File → Print and choose 3 Slides in the Handouts layouts.",
+  "summary": "The three-slide layout includes space beside the thumbnails for the audience to write notes.",
+  "sections": [
+    {
+      "id": "check-readability-before-printing-a-stack",
+      "heading": "Check readability before printing a stack",
+      "body": "Print one page or inspect a PDF preview first. Small charts may need a larger slide layout."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the page layout choices",
+      "detail": "Under Print settings, open the menu that usually says Full Page Slides."
+    },
+    {
+      "title": "Pick the handout layout",
+      "detail": "Select 3 Slides under Handouts and check the preview. Choose a slide range if people only need part of the deck."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-print-three-powerpoint-slides-per-page-with-notes-lines/cover.webp",
+      "alt": "Print a three-slide handout. File → Print → Handouts → 3 Slides.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Print PowerPoint handouts or notes",
+      "url": "https://support.microsoft.com/en-us/powerpoint/training/print-your-powerpoint-slides-handouts-or-notes"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

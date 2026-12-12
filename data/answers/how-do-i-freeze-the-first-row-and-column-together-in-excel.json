@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-freeze-the-first-row-and-column-together-in-excel",
+  "directAnswer": "Select B2, then choose View → Freeze Panes → Freeze Panes to keep row 1 and column A visible.",
+  "summary": "Excel freezes rows above the active cell and columns to its left.",
+  "sections": [
+    {
+      "id": "change-an-existing-freeze",
+      "heading": "Change an existing freeze",
+      "body": "Use Unfreeze Panes first if necessary, then select the new intersection and freeze again."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Set the intersection",
+      "detail": "Click B2. If you want more rows or columns frozen, select the first cell just below and to the right of that block."
+    },
+    {
+      "title": "Apply Freeze Panes",
+      "detail": "Use the full Freeze Panes command from View. Scroll down and right to test both directions."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-freeze-the-first-row-and-column-together-in-excel/cover.webp",
+      "alt": "Freeze row and column. Select cell B2 → View → Freeze Panes → Freeze Panes.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Freeze panes to lock rows and columns",
+      "url": "https://support.microsoft.com/en-us/excel/get-started/freeze-panes-to-lock-rows-and-columns"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

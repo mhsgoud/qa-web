@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-set-an-out-of-office-reply-in-gmail",
+  "directAnswer": "In Gmail's General settings, turn on Vacation responder, set the dates, and write your reply.",
+  "summary": "An automatic reply gives senders a return date while you are away.",
+  "sections": [
+    {
+      "id": "choose-who-gets-the-reply",
+      "heading": "Choose who gets the reply",
+      "body": "You can limit replies to contacts. A work or school account may offer additional audience controls."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Vacation responder",
+      "detail": "Click the gear, choose See all settings, open General, and scroll to Vacation responder."
+    },
+    {
+      "title": "Set the message and dates",
+      "detail": "Turn it on, enter the first and last day, add a subject and message, and save."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-set-an-out-of-office-reply-in-gmail/cover.webp",
+      "alt": "Set an automatic reply. Settings → General → Vacation responder → Set dates and save.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Set an out-of-office reply",
+      "url": "https://support.google.com/mail/answer/25922"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-sort-a-table-by-date-in-excel",
+  "directAnswer": "Select a date cell in the table, then use Data → Sort with Oldest to Newest or Newest to Oldest.",
+  "summary": "Sort the whole table so names, dates, and amounts on each row stay together.",
+  "sections": [
+    {
+      "id": "if-the-order-looks-alphabetical",
+      "heading": "If the order looks alphabetical",
+      "body": "Some dates may be stored as text. Convert them to date values before sorting again."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Check the date column",
+      "detail": "Click a date value and confirm Excel recognizes the column as dates. Choose Data → Sort."
+    },
+    {
+      "title": "Set the date order",
+      "detail": "Select the date column and required direction. If prompted to expand the selection, include the related columns."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-sort-a-table-by-date-in-excel/cover.webp",
+      "alt": "Sort dates in order. Select a date cell → Data → Sort → Oldest to Newest.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Sort data in a range or table",
+      "url": "https://support.microsoft.com/en-us/excel/sort-data-in-a-range-or-table-in-excel"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-turn-off-anyone-with-the-link-in-google-drive",
+  "directAnswer": "In the sharing dialog, set General access to Restricted and click Done.",
+  "summary": "This requires people to have access through an account, rather than only knowing the link.",
+  "sections": [
+    {
+      "id": "shared-folder-access-can-still-apply",
+      "heading": "Shared-folder access can still apply",
+      "body": "If the file is in a shared folder, check that folder's permissions when you need to limit access further."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the file's permissions",
+      "detail": "Select the file and choose Share. Read the current setting under General access."
+    },
+    {
+      "title": "Switch to Restricted",
+      "detail": "Choose Restricted and save. Check the People with access list for anyone you still want to invite or remove."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-off-anyone-with-the-link-in-google-drive/cover.webp",
+      "alt": "Restrict link access. Open Share → General access → Restricted.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Share files from Google Drive",
+      "url": "https://support.google.com/drive/answer/2494822"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

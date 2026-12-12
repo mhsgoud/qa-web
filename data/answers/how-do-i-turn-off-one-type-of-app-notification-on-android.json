@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-turn-off-one-type-of-app-notification-on-android",
+  "directAnswer": "Touch and hold a notification, open its settings, and turn off the category you no longer want if the app exposes that control.",
+  "summary": "This is helpful when you want delivery alerts from an app and would prefer to skip its promotions.",
+  "sections": [
+    {
+      "id": "if-the-app-exposes-one-switch-only",
+      "heading": "If the app exposes one switch only",
+      "body": "Check the app's own settings. The categories Android can show depend on the app and phone version."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the relevant alert",
+      "detail": "When the app sends that type of notification, touch and hold it and open its notification settings."
+    },
+    {
+      "title": "Select the category",
+      "detail": "Look for the notification type and switch it off. Leave the other types enabled if you use them."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-off-one-type-of-app-notification-on-android/cover.webp",
+      "alt": "Mute one notification category. Hold the notification → Settings → Turn off its category.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Control notifications on Android",
+      "url": "https://support.google.com/android/answer/9079661"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

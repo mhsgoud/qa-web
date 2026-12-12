@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-put-the-same-logo-on-every-powerpoint-slide",
+  "directAnswer": "Open View → Slide Master and place the logo on the main master or on the layout that should use it.",
+  "summary": "This gives matching slides a consistent logo position and makes later updates simpler.",
+  "sections": [
+    {
+      "id": "if-a-slide-doesn-t-show-it",
+      "heading": "If a slide doesn't show it",
+      "body": "Check which layout it uses and whether background graphics are hidden for that slide."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select the right master",
+      "detail": "In Slide Master view, click the top master for the relevant layouts. Choose a specific layout when only those slides should show it."
+    },
+    {
+      "title": "Insert and position the logo",
+      "detail": "Use Insert → Pictures and set the logo's size and location. Close Master View to inspect regular slides."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-put-the-same-logo-on-every-powerpoint-slide/cover.webp",
+      "alt": "Place a logo on the master. View → Slide Master → Select the main master → Insert the logo.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Add a logo to your slides",
+      "url": "https://support.microsoft.com/en-us/powerpoint/training/add-a-logo-to-your-slides"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-insert-a-footnote-in-google-docs",
+  "directAnswer": "Click where the note should be referenced, then choose Insert → Page elements → Footnote.",
+  "summary": "Footnotes keep citations and brief explanations next to the relevant page in Pages mode.",
+  "sections": [
+    {
+      "id": "numbering-adjusts-automatically",
+      "heading": "Numbering adjusts automatically",
+      "body": "If you insert another footnote earlier in the document, Docs updates the later numbers for you."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Insert the reference",
+      "detail": "Place the cursor after the word or sentence you are citing. Choose Footnote from Page elements."
+    },
+    {
+      "title": "Write the note",
+      "detail": "Type the note where Docs moves the cursor. Return to the main text when finished."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-insert-a-footnote-in-google-docs/cover.webp",
+      "alt": "Insert a footnote. Place the cursor → Insert → Page elements → Footnote.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Use page numbers and footnotes",
+      "url": "https://support.google.com/docs/answer/86629"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

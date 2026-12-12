@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-the-default-search-engine-in-firefox",
+  "directAnswer": "Open Firefox Settings → Search and choose a Default Search Engine.",
+  "summary": "Firefox uses the selected provider for ordinary searches from the address bar.",
+  "sections": [
+    {
+      "id": "check-temporary-shortcuts-too",
+      "heading": "Check temporary shortcuts too",
+      "body": "A search shortcut can send an individual query to a different provider even when the default remains the same."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the Search pane",
+      "detail": "Choose Settings from the menu and select Search."
+    },
+    {
+      "title": "Pick and test a provider",
+      "detail": "Choose a search engine from the default list, then search from the address bar."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-the-default-search-engine-in-firefox/cover.webp",
+      "alt": "Set Firefox's search engine. Firefox Settings → Search → Default Search Engine.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mozilla Support – Change the default search settings",
+      "url": "https://support.mozilla.org/en-US/kb/change-your-default-search-settings-firefox"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

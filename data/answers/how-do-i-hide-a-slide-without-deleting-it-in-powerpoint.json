@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-hide-a-slide-without-deleting-it-in-powerpoint",
+  "directAnswer": "Right-click the slide thumbnail and select Hide Slide.",
+  "summary": "The slide stays in the deck for editing or as backup material, and the normal show skips it.",
+  "sections": [
+    {
+      "id": "use-care-when-sharing-the-file",
+      "heading": "Use care when sharing the file",
+      "body": "A hidden slide is still in the editable deck. Remove it from a separate sharing copy if recipients should not see it."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Hide the slide",
+      "detail": "In the thumbnail pane, right-click the slide you want to skip and choose Hide Slide."
+    },
+    {
+      "title": "Check the result",
+      "detail": "Look for the hidden marker on the thumbnail and run the slides immediately before and after it."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-hide-a-slide-without-deleting-it-in-powerpoint/cover.webp",
+      "alt": "Hide a slide from the show. Select the slide thumbnail → Right-click → Hide Slide → Test the slide show.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Hide or show a slide",
+      "url": "https://support.microsoft.com/en-us/powerpoint/hide-or-show-a-slide"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-restore-a-deleted-file-in-google-drive",
+  "directAnswer": "Open Trash in Google Drive, right-click the file, and select Restore.",
+  "summary": "Drive normally keeps trashed files for 30 days before removing them permanently.",
+  "sections": [
+    {
+      "id": "if-you-cannot-see-it",
+      "heading": "If you cannot see it",
+      "body": "Check that you are in the right Google account. If someone else owned the file, ask them where it is."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the deleted item",
+      "detail": "Click Trash in the sidebar and check the name and date of the file."
+    },
+    {
+      "title": "Restore it",
+      "detail": "Use Restore from the context menu. Check the original location or search for the filename afterward."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-restore-a-deleted-file-in-google-drive/cover.webp",
+      "alt": "Restore a file from Trash. Open Trash → Find the item → Restore.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Recover a deleted Drive file",
+      "url": "https://support.google.com/drive/answer/1716222"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

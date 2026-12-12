@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-make-text-superscript-in-google-docs",
+  "directAnswer": "Select the characters and choose Format → Text → Superscript.",
+  "summary": "Superscript raises characters above the baseline, which is useful for squared units such as m².",
+  "sections": [
+    {
+      "id": "turn-it-off-before-continuing",
+      "heading": "Turn it off before continuing",
+      "body": "If you enabled it at the cursor with no selection, toggle it off before typing normal text again."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select only the part to raise",
+      "detail": "Highlight the number or symbol, leaving the rest of the text unselected."
+    },
+    {
+      "title": "Apply Superscript",
+      "detail": "Open Format → Text and choose Superscript. Use the same command again on selected text to switch it back."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-make-text-superscript-in-google-docs/cover.webp",
+      "alt": "Make text superscript. Select the characters → Format → Text → Superscript.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Change the appearance of text",
+      "url": "https://support.google.com/docs/answer/1663349"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

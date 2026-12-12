@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-show-my-notes-with-presenter-view-in-powerpoint",
+  "directAnswer": "Connect the projector or second display, enable Use Presenter View, and start the slide show.",
+  "summary": "Presenter View can show notes and timing on your own display while the audience sees the current slide.",
+  "sections": [
+    {
+      "id": "if-the-screens-are-reversed",
+      "heading": "If the screens are reversed",
+      "body": "Use Display Settings in Presenter View to swap them. Check the projector before the audience arrives."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Prepare both displays",
+      "detail": "Set the displays to extend if needed. Open the Slide Show tab and enable Presenter View."
+    },
+    {
+      "title": "Start and check",
+      "detail": "Run the slide show. Confirm which screen shows the presentation and which has the presenter controls."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-show-my-notes-with-presenter-view-in-powerpoint/cover.webp",
+      "alt": "Use Presenter View. Connect a second screen → Slide Show → Presenter View → Check the audience screen.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Use Presenter View",
+      "url": "https://support.microsoft.com/en-us/powerpoint/training/use-presenter-view-in-powerpoint"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

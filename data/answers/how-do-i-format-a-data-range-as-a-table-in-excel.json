@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-format-a-data-range-as-a-table-in-excel",
+  "directAnswer": "Select the data and choose Home → Format as Table, then confirm the range and header setting.",
+  "summary": "An Excel table gives the range a consistent style and filter controls, and it can expand as you add records.",
+  "sections": [
+    {
+      "id": "check-new-rows",
+      "heading": "Check new rows",
+      "body": "Add a test entry just below the table. Confirm that styles and formulas extend as you expect."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select the whole data set",
+      "detail": "Include the header row and every column that belongs to a record."
+    },
+    {
+      "title": "Create the table",
+      "detail": "Choose a style in Format as Table. Check My table has headers if your first row contains the names."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-format-a-data-range-as-a-table-in-excel/cover.webp",
+      "alt": "Format an Excel table. Select the range → Home → Format as Table → Confirm headers.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Format an Excel table",
+      "url": "https://support.microsoft.com/en-us/excel/format-an-excel-table"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-give-a-cell-range-a-name-in-excel",
+  "directAnswer": "Select the range, type a descriptive name in the Name Box, and press Enter.",
+  "summary": "A name such as InvoiceAmounts is easier to recognize in a formula than an unfamiliar group of cell references.",
+  "sections": [
+    {
+      "id": "review-stored-names-later",
+      "heading": "Review stored names later",
+      "body": "Use Formulas → Name Manager to see which cells each name refers to and edit ranges when needed."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select the intended cells",
+      "detail": "Highlight the complete range, leaving headers out when they are not part of the calculation."
+    },
+    {
+      "title": "Set the name",
+      "detail": "Click the Name Box to the left of the formula bar. Enter a name without spaces and confirm it with Enter."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-give-a-cell-range-a-name-in-excel/cover.webp",
+      "alt": "Name an Excel range. Select the cells → Click the Name Box → Type a name and press Enter.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Define and use names in formulas",
+      "url": "https://support.microsoft.com/en-us/excel/get-started/define-and-use-names-in-formulas"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

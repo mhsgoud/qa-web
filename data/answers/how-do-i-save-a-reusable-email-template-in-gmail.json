@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-save-a-reusable-email-template-in-gmail",
+  "directAnswer": "Enable Templates in Gmail's Advanced settings, then save a draft from the compose window's Templates menu.",
+  "summary": "A template is handy for a repeated reply with a few details that change each time.",
+  "sections": [
+    {
+      "id": "personalize-before-sending",
+      "heading": "Personalize before sending",
+      "body": "Insert the template from the same menu, then replace any names or dates left in the saved text."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Turn Templates on",
+      "detail": "In See all settings → Advanced, enable Templates and save the change."
+    },
+    {
+      "title": "Save a draft as a template",
+      "detail": "Write the reusable text. In the compose window, choose More options → Templates → Save draft as template and give it a name."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-save-a-reusable-email-template-in-gmail/cover.webp",
+      "alt": "Save an email template. Settings → Advanced → Enable Templates → More options → Templates.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Create and use Gmail templates",
+      "url": "https://support.google.com/mail/answer/14864208"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

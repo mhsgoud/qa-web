@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-turn-on-enhanced-safe-browsing-in-chrome",
+  "directAnswer": "Go to Chrome Settings → Privacy and security → Security and choose Enhanced protection.",
+  "summary": "This uses more proactive checks for potentially harmful sites and downloads, with more browsing-related information sent to Google for those checks.",
+  "sections": [
+    {
+      "id": "managed-browsers-may-lock-the-choice",
+      "heading": "Managed browsers may lock the choice",
+      "body": "If the options are unavailable, check whether your organization controls the setting."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Security settings",
+      "detail": "Use Settings → Privacy and security → Security."
+    },
+    {
+      "title": "Review the choices",
+      "detail": "Read the descriptions and select Enhanced protection if you want those additional checks."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-on-enhanced-safe-browsing-in-chrome/cover.webp",
+      "alt": "Enable Enhanced protection. Privacy and security → Security → Enhanced protection.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Choose a Safe Browsing protection level",
+      "url": "https://support.google.com/chrome/answer/9890866"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

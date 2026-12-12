@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-repeat-table-headers-on-each-page-in-word",
+  "directAnswer": "Select the first table row or rows, then choose Table Layout → Repeat Header Rows.",
+  "summary": "The column headings will be visible again when the table flows onto another page.",
+  "sections": [
+    {
+      "id": "if-the-header-doesn-t-repeat",
+      "heading": "If the header doesn't repeat",
+      "body": "Check whether a manual page break splits the table. Repeating headers work with automatic table breaks."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select from the top of the table",
+      "detail": "Include the first row and any additional header rows you want repeated."
+    },
+    {
+      "title": "Enable repeating headers",
+      "detail": "Click Repeat Header Rows on the table's Layout tab and check the next page in Print Layout."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-repeat-table-headers-on-each-page-in-word/cover.webp",
+      "alt": "Repeat table header rows. Select the header rows → Table Layout → Repeat Header Rows.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Repeat a table header on subsequent pages",
+      "url": "https://support.microsoft.com/en-us/word/repeat-table-header-on-subsequent-pages"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

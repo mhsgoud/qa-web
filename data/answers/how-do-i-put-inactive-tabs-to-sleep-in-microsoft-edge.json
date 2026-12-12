@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-put-inactive-tabs-to-sleep-in-microsoft-edge",
+  "directAnswer": "In Edge's System and performance settings, enable sleeping tabs and choose when inactive tabs should sleep.",
+  "summary": "Sleeping inactive tabs can reduce the browser's resource use. Returning to a tab wakes it.",
+  "sections": [
+    {
+      "id": "keep-a-specific-site-awake-if-needed",
+      "heading": "Keep a specific site awake if needed",
+      "body": "Add it to the exception list when you rely on it for a live dashboard or other background activity."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open performance settings",
+      "detail": "Find the sleeping tabs controls under System and performance."
+    },
+    {
+      "title": "Choose an inactivity interval",
+      "detail": "Enable the feature and choose a delay that fits how quickly you switch between tabs."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-put-inactive-tabs-to-sleep-in-microsoft-edge/cover.webp",
+      "alt": "Set sleeping tabs. Edge Settings → System and performance → Sleeping tabs.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Performance features in Microsoft Edge",
+      "url": "https://support.microsoft.com/en-us/edge/learn-about-performance-features-in-microsoft-edge"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

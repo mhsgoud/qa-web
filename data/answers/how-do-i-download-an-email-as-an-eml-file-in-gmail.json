@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-download-an-email-as-an-eml-file-in-gmail",
+  "directAnswer": "Open the Gmail message, click More beside the reply button, and select Download message.",
+  "summary": "Gmail saves an .eml file that you can keep with other records or open in a compatible mail app.",
+  "sections": [
+    {
+      "id": "save-an-attachment-separately-if-needed",
+      "heading": "Save an attachment separately if needed",
+      "body": "Download the PDF, image, or other attachment directly when you only need that file rather than the whole message."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the individual message",
+      "detail": "If the conversation has several messages, expand the one you want to save."
+    },
+    {
+      "title": "Download and verify",
+      "detail": "Choose Download message. Check the saved file in your browser's download location."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-download-an-email-as-an-eml-file-in-gmail/cover.webp",
+      "alt": "Download the original email. Open the message → More → Download message.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Download and send emails as attachments",
+      "url": "https://support.google.com/mail/answer/9261412"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

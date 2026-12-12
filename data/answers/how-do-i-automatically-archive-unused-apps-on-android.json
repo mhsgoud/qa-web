@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-automatically-archive-unused-apps-on-android",
+  "directAnswer": "In the Play Store's General settings, enable Automatically archive apps if the option is available.",
+  "summary": "Archiving can reduce storage used by infrequently used apps while preserving their icon and app data.",
+  "sections": [
+    {
+      "id": "bring-an-archived-app-back",
+      "heading": "Bring an archived app back",
+      "body": "Tap its dimmed or cloud-marked icon to download it again. The app needs to remain available for your device."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Play Store settings",
+      "detail": "Tap your profile picture, then open Settings → General."
+    },
+    {
+      "title": "Switch on auto-archiving",
+      "detail": "Enable Automatically archive apps and let Play manage supported apps when it needs space."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-automatically-archive-unused-apps-on-android/cover.webp",
+      "alt": "Auto-archive unused apps. Google Play Store → Settings → General → Automatically archive apps.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Free up storage with automatic app archiving",
+      "url": "https://support.google.com/googleplay/answer/7431795"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

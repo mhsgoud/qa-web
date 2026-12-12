@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-save-a-gmail-attachment-to-google-drive",
+  "directAnswer": "Hover over the Gmail attachment and click Add to Drive.",
+  "summary": "This puts a copy in Google Drive so you can organize it with related files.",
+  "sections": [
+    {
+      "id": "need-a-local-copy-too",
+      "heading": "Need a local copy too?",
+      "body": "Click the separate Download icon. Saving to Drive and downloading to your computer are two different actions."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the attachment controls",
+      "detail": "Open the message and move the pointer over the attachment preview."
+    },
+    {
+      "title": "Save and organize it",
+      "detail": "Click Add to Drive. Use the organize control if available, or open Drive and move the saved copy afterward."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-save-a-gmail-attachment-to-google-drive/cover.webp",
+      "alt": "Save an attachment to Drive. Open the email → Hover over the attachment → Add to Drive.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Open and download attachments",
+      "url": "https://support.google.com/mail/answer/30719"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

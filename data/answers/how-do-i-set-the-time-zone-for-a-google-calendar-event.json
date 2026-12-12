@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-set-the-time-zone-for-a-google-calendar-event",
+  "directAnswer": "Open the event editor, click Time zone beside the start and end times, and choose the event's zone.",
+  "summary": "Use the venue's time zone when booking an appointment abroad. The event displays in your calendar's current zone afterward.",
+  "sections": [
+    {
+      "id": "for-travel-between-zones",
+      "heading": "For travel between zones",
+      "body": "If the start and end take place in different zones, use separate start and end time zones where the setting is offered."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Set the event time zone",
+      "detail": "In the editor, click Time zone and choose the appropriate zone for the start and end."
+    },
+    {
+      "title": "Enter and verify the time",
+      "detail": "Set the local time for the event and save. Check the time Calendar displays for you before sharing."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-set-the-time-zone-for-a-google-calendar-event/cover.webp",
+      "alt": "Set an event's time zone. Edit the event → Time zone → Choose the city or zone.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Use time zones in Google Calendar",
+      "url": "https://support.google.com/calendar/answer/37064"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

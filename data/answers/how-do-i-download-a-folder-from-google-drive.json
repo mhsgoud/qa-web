@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-download-a-folder-from-google-drive",
+  "directAnswer": "Right-click the folder in Drive and choose Download. Drive prepares an archive for your computer.",
+  "summary": "Use this to take a project folder with you or keep a local copy.",
+  "sections": [
+    {
+      "id": "review-native-document-formats",
+      "heading": "Review native document formats",
+      "body": "Docs, Sheets, and Slides may be exported to downloadable formats inside the archive. Open key files to make sure they meet your needs."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Start the download",
+      "detail": "In Drive on a computer, select the folder and choose Download."
+    },
+    {
+      "title": "Wait for the archive",
+      "detail": "Keep the tab open while Drive prepares the files. Open your browser's Downloads list to find the ZIP."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-download-a-folder-from-google-drive/cover.webp",
+      "alt": "Download a Drive folder. Select the folder → Download → Open the ZIP.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Download files from Google Drive",
+      "url": "https://support.google.com/drive/answer/2423534"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

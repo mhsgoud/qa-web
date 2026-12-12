@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-someone-from-editor-to-viewer-in-google-drive",
+  "directAnswer": "Open Share for the file and change the person's role from Editor to Viewer.",
+  "summary": "This is useful after a draft is finalized and the other person only needs to read it.",
+  "sections": [
+    {
+      "id": "check-inherited-access",
+      "heading": "Check inherited access",
+      "body": "The person may still be able to edit through a folder or group. Review how access is granted if the role can't be changed in that dialog."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find their entry",
+      "detail": "Open the file's sharing dialog and look under People with access."
+    },
+    {
+      "title": "Change the permission",
+      "detail": "Open the role menu beside that person. Choose Viewer and save."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-someone-from-editor-to-viewer-in-google-drive/cover.webp",
+      "alt": "Change a sharing role. Open Share → Find the person → Set Viewer.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Share files from Google Drive",
+      "url": "https://support.google.com/drive/answer/2494822"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

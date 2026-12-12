@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-space-objects-evenly-in-powerpoint",
+  "directAnswer": "Select at least three objects and choose Distribute Horizontally or Distribute Vertically from Align.",
+  "summary": "Distribute helps create even gaps between cards or images in a row.",
+  "sections": [
+    {
+      "id": "align-the-other-axis-too",
+      "heading": "Align the other axis too",
+      "body": "Use Align Top or Align Middle if objects also need to share a baseline or centerline."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Position the outer objects",
+      "detail": "Place the first and last shapes where the row or column should begin and end."
+    },
+    {
+      "title": "Distribute the selection",
+      "detail": "Select the objects and choose the matching distribute command. Check whether the reference is the selected objects or the slide."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-space-objects-evenly-in-powerpoint/cover.webp",
+      "alt": "Distribute objects evenly. Select three or more objects → Arrange → Align → Distribute Horizontally or Vertically.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Align or arrange objects",
+      "url": "https://support.microsoft.com/en-us/office/graphics-visuals/align-or-arrange-objects"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

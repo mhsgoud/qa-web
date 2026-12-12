@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-allow-pop-ups-from-one-website-in-chrome",
+  "directAnswer": "Click the blocked pop-up icon in Chrome's address bar and allow pop-ups from that specific site.",
+  "summary": "Some legitimate sites open a statement or form in a separate window. Allow only the site you meant to use.",
+  "sections": [
+    {
+      "id": "remove-it-later-if-the-site-changes",
+      "heading": "Remove it later if the site changes",
+      "body": "Review the site's Pop-ups and redirects setting if it starts opening unwanted windows."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Trigger the window again",
+      "detail": "Click the site control that should open the window, then look for the blocked pop-up icon."
+    },
+    {
+      "title": "Choose a site-specific allowance",
+      "detail": "Open the icon and allow pop-ups and redirects from that site. Retry the original control."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-allow-pop-ups-from-one-website-in-chrome/cover.webp",
+      "alt": "Allow a site's pop-up. Open the trusted site → Pop-up blocked icon → Allow this site.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Manage pop-ups and redirects",
+      "url": "https://support.google.com/chrome/answer/95472"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-remove-duplicate-records-in-excel",
+  "directAnswer": "Select the table, open Data → Remove Duplicates, and mark the columns that should match.",
+  "summary": "This removes rows in the selected range based on the key columns you choose, so review the criteria before running it.",
+  "sections": [
+    {
+      "id": "review-suspected-duplicates-first",
+      "heading": "Review suspected duplicates first",
+      "body": "Use conditional formatting or work on a copy if you need to inspect which records will be removed."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the complete range",
+      "detail": "Include all the columns in each record. If the first row contains names, mark that the data has headers."
+    },
+    {
+      "title": "Choose the duplicate keys",
+      "detail": "For example, match on Order ID if it should be unique. Check the removal summary after you confirm."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-remove-duplicate-records-in-excel/cover.webp",
+      "alt": "Remove duplicate records. Select the full table → Data → Remove Duplicates → Choose match columns.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Find or remove duplicates in Excel",
+      "url": "https://support.microsoft.com/en-us/excel/get-started/filter-for-unique-values-or-remove-duplicate-values"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

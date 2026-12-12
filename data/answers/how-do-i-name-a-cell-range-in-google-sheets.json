@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-name-a-cell-range-in-google-sheets",
+  "directAnswer": "Select the cells, open Data → Named ranges, and give the range a descriptive name.",
+  "summary": "A formula such as =SUM(Expenses) is easier to read when the range has a meaningful name.",
+  "sections": [
+    {
+      "id": "update-it-when-the-data-grows",
+      "heading": "Update it when the data grows",
+      "body": "Review the named range after adding rows that fall outside the original selection."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select the correct cells",
+      "detail": "Choose just the amount cells, leaving the header out if the formula shouldn't include it."
+    },
+    {
+      "title": "Name the range",
+      "detail": "Open Named ranges, enter a valid name, and confirm the range. Use the name in a test formula."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-name-a-cell-range-in-google-sheets/cover.webp",
+      "alt": "Create a named range. Select the cells → Data → Named ranges → Name and save.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Name a range of cells",
+      "url": "https://support.google.com/docs/answer/63175"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

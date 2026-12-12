@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-give-myself-more-time-to-undo-send-in-gmail",
+  "directAnswer": "In Gmail settings, set the Undo Send cancellation period to up to 30 seconds.",
+  "summary": "Gmail waits for the selected period so you can stop a message you just sent.",
+  "sections": [
+    {
+      "id": "where-to-click-after-sending",
+      "heading": "Where to click after sending",
+      "body": "Use Undo in the confirmation at the bottom of the window before it disappears."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the cancellation period",
+      "detail": "Click the gear, select See all settings, and find Undo Send on the General tab."
+    },
+    {
+      "title": "Save and test",
+      "detail": "Choose 5, 10, 20, or 30 seconds. Save Changes, then test with a message to yourself."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-give-myself-more-time-to-undo-send-in-gmail/cover.webp",
+      "alt": "Set the Undo Send delay. Settings → See all settings → General → Undo Send.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Send or unsend Gmail messages",
+      "url": "https://support.google.com/mail/answer/2819488"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

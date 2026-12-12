@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-start-a-new-page-with-a-page-break-in-word",
+  "directAnswer": "Put the cursor where the new page should start and choose Insert → Page Break.",
+  "summary": "A break moves with the surrounding text when you edit the document, which is clearer than adding empty lines.",
+  "sections": [
+    {
+      "id": "remove-an-extra-page-break",
+      "heading": "Remove an extra page break",
+      "body": "Turn on formatting marks to see where it is. Select the break and delete it."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the break point",
+      "detail": "Click before the heading or paragraph you want at the top of the next page."
+    },
+    {
+      "title": "Insert the break",
+      "detail": "Choose Page Break in the Insert tab. In desktop Word on Windows, Ctrl + Enter is a shortcut."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-start-a-new-page-with-a-page-break-in-word/cover.webp",
+      "alt": "Start on a fresh page. Place the cursor → Insert → Page Break.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Insert a page break",
+      "url": "https://support.microsoft.com/en-us/word/insert-a-page-break-in-word"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

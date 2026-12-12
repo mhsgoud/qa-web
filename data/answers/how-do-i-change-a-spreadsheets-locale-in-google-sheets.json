@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-a-spreadsheets-locale-in-google-sheets",
+  "directAnswer": "Open File → Settings and choose the Locale for the spreadsheet.",
+  "summary": "The locale affects default number, date, and currency conventions for everyone using that file.",
+  "sections": [
+    {
+      "id": "check-existing-data-before-importing-more",
+      "heading": "Check existing data before importing more",
+      "body": "A locale change cannot reconstruct dates or leading zeros that were already interpreted incorrectly."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the locale",
+      "detail": "In File → Settings, select the region whose conventions the sheet should use."
+    },
+    {
+      "title": "Save and test a date",
+      "detail": "Check a sample number or date after saving. Pay special attention to dates whose day and month could be swapped."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-a-spreadsheets-locale-in-google-sheets/cover.webp",
+      "alt": "Set the spreadsheet locale. File → Settings → Locale → Save settings.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Set a spreadsheet's locale and calculation settings",
+      "url": "https://support.google.com/docs/answer/58515"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

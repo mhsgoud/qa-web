@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-turn-on-flip-to-shhh-on-a-pixel",
+  "directAnswer": "On a supported Pixel, go to Settings → System → Gestures and enable Flip to Shhh.",
+  "summary": "Placing the phone face down on a flat surface can then turn on Do Not Disturb.",
+  "sections": [
+    {
+      "id": "review-what-is-allowed-through",
+      "heading": "Review what is allowed through",
+      "body": "Do Not Disturb can still allow selected people, apps, or alarms. Check its filters if that matters for your use."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Enable the gesture",
+      "detail": "Open Gestures and turn on Flip to Shhh."
+    },
+    {
+      "title": "Test on a flat surface",
+      "detail": "Place the phone face down and check for the confirmation or the Do Not Disturb indicator when you lift it."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-on-flip-to-shhh-on-a-pixel/cover.webp",
+      "alt": "Silence a face-down Pixel. Settings → System → Gestures → Flip to Shhh.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Use gestures on a Pixel phone",
+      "url": "https://support.google.com/pixelphone/answer/7443425"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-turn-on-adaptive-charging-on-a-pixel",
+  "directAnswer": "On a supported Pixel, open Battery settings, look for Charging optimization, and select Adaptive Charging.",
+  "summary": "The phone uses charging patterns to time the final part of a charge when it expects to stay plugged in.",
+  "sections": [
+    {
+      "id": "give-it-time-to-learn",
+      "heading": "Give it time to learn",
+      "body": "The behavior depends on your routine and may not start immediately. Check its status on a typical overnight charge."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the charging controls",
+      "detail": "Open Battery in Settings. On recent versions, look under Battery health → Charging optimization."
+    },
+    {
+      "title": "Select Adaptive Charging",
+      "detail": "Enable charging optimization if necessary and choose Adaptive Charging, then check future charging notifications."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-on-adaptive-charging-on-a-pixel/cover.webp",
+      "alt": "Enable Adaptive Charging. Settings → Battery → Charging optimization → Adaptive Charging.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Optimize charging on Pixel",
+      "url": "https://support.google.com/pixelphone/answer/17412942"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

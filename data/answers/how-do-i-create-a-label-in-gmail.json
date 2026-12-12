@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-create-a-label-in-gmail",
+  "directAnswer": "Click the plus near Labels in the Gmail sidebar, enter a label name, and choose Create.",
+  "summary": "A label groups related mail. A receipt can carry both a project label and a finance label at the same time.",
+  "sections": [
+    {
+      "id": "keep-labels-useful",
+      "heading": "Keep labels useful",
+      "body": "Choose names you are likely to look for later, such as Travel or Invoices. Rename a label from its sidebar menu if the category changes."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the label",
+      "detail": "Use Create new label in the sidebar. For a sublabel, select Nest label under and choose a parent."
+    },
+    {
+      "title": "Apply it to mail",
+      "detail": "Select messages and open the Labels menu in the toolbar. Check the label and apply it."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-create-a-label-in-gmail/cover.webp",
+      "alt": "Create a Gmail label. Left sidebar → Create new label → Name the label.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Create labels to organize Gmail",
+      "url": "https://support.google.com/mail/answer/118708"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

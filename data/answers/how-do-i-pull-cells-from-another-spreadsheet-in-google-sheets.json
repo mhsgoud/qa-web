@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-pull-cells-from-another-spreadsheet-in-google-sheets",
+  "directAnswer": "Use IMPORTRANGE with the source spreadsheet link and a range such as Sheet1!A2:C20.",
+  "summary": "This is useful for a dashboard that needs values from another spreadsheet you can access.",
+  "sections": [
+    {
+      "id": "keep-the-import-narrow",
+      "heading": "Keep the import narrow",
+      "body": "Import only the rows and columns you need. Check the sharing of both documents when you expose data in a new file."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the source link and range",
+      "detail": "Copy the spreadsheet link and note the tab name. For example, enter =IMPORTRANGE(\"source URL\",\"Sheet1!A2:C20\") with your actual link."
+    },
+    {
+      "title": "Connect the files",
+      "detail": "Click Allow access if prompted. The destination needs room for the incoming rows and columns."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-pull-cells-from-another-spreadsheet-in-google-sheets/cover.webp",
+      "alt": "Import a live range. Copy the source link → Enter IMPORTRANGE → Allow access.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – IMPORTRANGE function",
+      "url": "https://support.google.com/docs/answer/3093340"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

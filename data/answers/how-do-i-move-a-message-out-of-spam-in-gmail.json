@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-move-a-message-out-of-spam-in-gmail",
+  "directAnswer": "Open Spam, select the message, and choose Report not spam to move it back.",
+  "summary": "This is useful if a known sender's confirmation or receipt landed in Spam.",
+  "sections": [
+    {
+      "id": "if-you-were-expecting-mail-from-that-sender",
+      "heading": "If you were expecting mail from that sender",
+      "body": "Check your filter and blocked-address settings if messages from them keep going to Spam."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the message",
+      "detail": "Expand More in the sidebar if Spam is hidden. Open the message and verify the sender before taking action."
+    },
+    {
+      "title": "Move it out",
+      "detail": "Click Report not spam. Check your inbox or search for the message afterward."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-move-a-message-out-of-spam-in-gmail/cover.webp",
+      "alt": "Mark mail as legitimate. Open Spam → Select the message → Report not spam.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Mark or unmark spam",
+      "url": "https://support.google.com/mail/answer/1366858"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

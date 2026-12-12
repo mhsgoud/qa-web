@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-keep-a-heading-with-the-next-paragraph-in-word",
+  "directAnswer": "In the Paragraph dialog, open Line and Page Breaks and check Keep with next for the heading.",
+  "summary": "This prevents a heading from ending a page with its opening paragraph stranded on the next one.",
+  "sections": [
+    {
+      "id": "for-every-heading-of-that-style",
+      "heading": "For every heading of that style",
+      "body": "Add the option to the heading style if you want the same behavior across the document."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select the heading paragraph",
+      "detail": "Click in the heading, then open the Paragraph dialog from the Home ribbon."
+    },
+    {
+      "title": "Set the pagination option",
+      "detail": "Under Line and Page Breaks, check Keep with next and apply it."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-keep-a-heading-with-the-next-paragraph-in-word/cover.webp",
+      "alt": "Keep a heading with its text. Select the heading → Paragraph settings → Keep with next.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Control line and page breaks in Word",
+      "url": "https://support.microsoft.com/en-us/word/line-and-page-breaks"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-create-a-bookmark-in-google-docs",
+  "directAnswer": "Put the cursor at the passage, insert a bookmark, and copy its link from the bookmark marker.",
+  "summary": "A bookmark points to an exact place in the document, including a paragraph that has no heading.",
+  "sections": [
+    {
+      "id": "share-document-access-too",
+      "heading": "Share document access too",
+      "body": "A bookmark link points to a spot within the file. The recipient still needs access to the document."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Insert the marker",
+      "detail": "Click where people should land, open Insert, and choose Bookmark. Look under Page elements if your menu groups it there."
+    },
+    {
+      "title": "Copy and test the link",
+      "detail": "Click the bookmark marker, copy the link, then open it to check the destination."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-create-a-bookmark-in-google-docs/cover.webp",
+      "alt": "Bookmark a spot. Place the cursor → Insert → Bookmark → Copy the link.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Work with links and bookmarks",
+      "url": "https://support.google.com/docs/answer/45893"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

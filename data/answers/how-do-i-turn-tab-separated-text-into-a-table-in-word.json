@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-turn-tab-separated-text-into-a-table-in-word",
+  "directAnswer": "Select the text and choose Insert → Table → Convert Text to Table, then use Tabs as the separator.",
+  "summary": "This is handy for a list copied from a plain text source when tabs mark the columns.",
+  "sections": [
+    {
+      "id": "if-the-columns-are-wrong",
+      "heading": "If the columns are wrong",
+      "body": "Show formatting marks to see which gaps are tabs and which are just spaces. Fix stray tabs or breaks in the text."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Check the separators",
+      "detail": "Make sure each record starts on its own paragraph and tabs separate its fields."
+    },
+    {
+      "title": "Convert and inspect",
+      "detail": "In Convert Text to Table, choose Tabs. Check the number of columns before accepting."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-tab-separated-text-into-a-table-in-word/cover.webp",
+      "alt": "Turn text into a table. Select the text → Insert → Table → Convert Text to Table.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Convert text to a table",
+      "url": "https://support.microsoft.com/en-us/word/convert-text-to-a-table-or-a-table-to-text"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

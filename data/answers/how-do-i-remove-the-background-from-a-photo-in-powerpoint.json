@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-remove-the-background-from-a-photo-in-powerpoint",
+  "directAnswer": "Select the photo and choose Picture Format → Remove Background, then refine the mask and keep the changes.",
+  "summary": "This can isolate a subject when the original background is fairly distinct.",
+  "sections": [
+    {
+      "id": "inspect-the-edges-on-the-actual-slide",
+      "heading": "Inspect the edges on the actual slide",
+      "body": "Zoom in around hair or thin details. Undo or adjust the mask if the subject lost important parts."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Start background removal",
+      "detail": "Select the picture and click Remove Background. Check the highlighted area PowerPoint plans to clear."
+    },
+    {
+      "title": "Refine the selection",
+      "detail": "Use Mark Areas to Keep or Mark Areas to Remove, then select Keep Changes."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-remove-the-background-from-a-photo-in-powerpoint/cover.webp",
+      "alt": "Remove a photo background. Select the picture → Remove Background → Mark areas and keep changes.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Remove a picture's background",
+      "url": "https://support.microsoft.com/en-us/office/graphics-visuals/remove-the-background-of-a-picture-in-office"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

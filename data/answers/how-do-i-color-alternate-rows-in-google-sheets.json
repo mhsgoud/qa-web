@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-color-alternate-rows-in-google-sheets",
+  "directAnswer": "Select the table and choose Format → Alternating colors.",
+  "summary": "Subtle row shading helps readers follow a row across a wide sheet.",
+  "sections": [
+    {
+      "id": "keep-color-secondary",
+      "heading": "Keep color secondary",
+      "body": "Choose enough contrast for text and avoid using row shading as the only way to distinguish a status."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Check the selected range",
+      "detail": "Include the header if you want it to have its own treatment."
+    },
+    {
+      "title": "Choose the style",
+      "detail": "Open Alternating colors and pick or customize a style. Mark whether the range has a header or footer."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-color-alternate-rows-in-google-sheets/cover.webp",
+      "alt": "Shade alternate rows. Select the table → Format → Alternating colors → Choose a style.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Edit and format a spreadsheet",
+      "url": "https://support.google.com/docs/answer/46973"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

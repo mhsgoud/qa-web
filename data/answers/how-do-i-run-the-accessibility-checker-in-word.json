@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-run-the-accessibility-checker-in-word",
+  "directAnswer": "In desktop Word, choose Review → Check Accessibility and review the items in the accessibility pane.",
+  "summary": "The checker can flag issues such as missing alternative text or unclear table structure.",
+  "sections": [
+    {
+      "id": "check-the-reading-order-yourself-too",
+      "heading": "Check the reading order yourself too",
+      "body": "Automated checks can help find issues. Read the headings, links, and image explanations in sequence before sending the document."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Run the check",
+      "detail": "Open Review and click Check Accessibility. In versions without that ribbon command, check File → Info → Check for Issues."
+    },
+    {
+      "title": "Review the suggested fixes",
+      "detail": "Choose a finding to locate its content. Decide how to fix it based on what readers need."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-run-the-accessibility-checker-in-word/cover.webp",
+      "alt": "Check document accessibility. Review tab → Check Accessibility → Review the findings.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Use the Accessibility Checker",
+      "url": "https://support.microsoft.com/en-us/accessibility/office-accessibility/improve-accessibility-with-the-accessibility-checker"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

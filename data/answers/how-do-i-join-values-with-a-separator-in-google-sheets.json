@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-join-values-with-a-separator-in-google-sheets",
+  "directAnswer": "Use =TEXTJOIN(\", \",TRUE,A2:A8) to join the values with a comma and space between them.",
+  "summary": "The TRUE argument skips empty cells so the result doesn't have extra separators for empty rows.",
+  "sections": [
+    {
+      "id": "check-spaces-in-the-original-cells",
+      "heading": "Check spaces in the original cells",
+      "body": "A cell containing a space is not empty. Clean the input first if it produces gaps you did not expect."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Pick a delimiter",
+      "detail": "Choose a comma and space for names or a different separator for your use case."
+    },
+    {
+      "title": "Point to the inputs",
+      "detail": "Enter TEXTJOIN in another cell and adjust the range to include the values you want."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-join-values-with-a-separator-in-google-sheets/cover.webp",
+      "alt": "Join text with TEXTJOIN. Choose the cells → Set the separator → Ignore empty cells if needed.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – TEXTJOIN function",
+      "url": "https://support.google.com/docs/answer/7013992"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

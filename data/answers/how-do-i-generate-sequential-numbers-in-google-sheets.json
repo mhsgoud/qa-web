@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-generate-sequential-numbers-in-google-sheets",
+  "directAnswer": "Use =SEQUENCE(20) to fill 20 rows with the integers from 1 to 20.",
+  "summary": "SEQUENCE is useful for row labels or a simple numbered list that you can resize later.",
+  "sections": [
+    {
+      "id": "use-fixed-values-for-permanent-ids",
+      "heading": "Use fixed values for permanent IDs",
+      "body": "The formula recalculates when you change its arguments. Paste values if these numbers need to stay fixed as identifiers."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose a clear output range",
+      "detail": "Click the cell where the first number should appear. Leave the space below empty."
+    },
+    {
+      "title": "Enter the length",
+      "detail": "Use the number of rows you want. To start at 100, use =SEQUENCE(20,1,100,1)."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-generate-sequential-numbers-in-google-sheets/cover.webp",
+      "alt": "Generate a number series. Choose an empty start cell → Enter SEQUENCE → Leave room below.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Google Sheets function list",
+      "url": "https://support.google.com/docs/table/25273"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

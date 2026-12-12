@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-set-the-default-zoom-in-chrome",
+  "directAnswer": "Go to Chrome Settings → Appearance and set Page zoom to your preferred percentage.",
+  "summary": "This gives websites a more comfortable default size across your browser.",
+  "sections": [
+    {
+      "id": "some-sites-have-their-own-remembered-zoom-level",
+      "heading": "Some sites have their own remembered zoom level",
+      "body": "Reset that site's zoom or review the saved zoom levels if it ignores your new default."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find Page zoom",
+      "detail": "Open Settings and select Appearance. Choose a value such as 110% or 125%."
+    },
+    {
+      "title": "Try a few sites",
+      "detail": "Open pages you haven't adjusted individually and check the text and layout."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-set-the-default-zoom-in-chrome/cover.webp",
+      "alt": "Set default page zoom. Chrome Settings → Appearance → Page zoom.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Change text, image and video sizes",
+      "url": "https://support.google.com/chrome/answer/96810"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

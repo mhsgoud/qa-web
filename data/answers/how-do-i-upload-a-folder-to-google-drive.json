@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-upload-a-folder-to-google-drive",
+  "directAnswer": "On a computer, open the destination in Drive and choose New → Folder upload.",
+  "summary": "This uploads the folder and its contained files together, which is useful when preserving a project structure.",
+  "sections": [
+    {
+      "id": "check-large-uploads",
+      "heading": "Check large uploads",
+      "body": "Open a few files and confirm that nested folders are present. Uploading creates Drive copies and leaves the originals on your computer."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose a parent folder",
+      "detail": "Open the Drive location where you want the new folder to appear."
+    },
+    {
+      "title": "Upload the folder",
+      "detail": "Click New → Folder upload and choose the folder on your computer. Wait for Drive's upload progress to finish."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-upload-a-folder-to-google-drive/cover.webp",
+      "alt": "Upload a folder. New → Folder upload → Choose the folder.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Upload files and folders to Google Drive",
+      "url": "https://support.google.com/drive/answer/2424368"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

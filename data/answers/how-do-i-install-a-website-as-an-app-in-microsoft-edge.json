@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-install-a-website-as-an-app-in-microsoft-edge",
+  "directAnswer": "Open the site, then choose More tools → Apps → Install this site as an app from Edge's menu.",
+  "summary": "An installed site can open in its own window, which is useful for tools you use every day.",
+  "sections": [
+    {
+      "id": "manage-it-from-edge",
+      "heading": "Manage it from Edge",
+      "body": "Open the installed-apps list, such as edge://apps, to find its details or remove it later."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Check the website first",
+      "detail": "Open the correct address and make sure it is the site you want to keep."
+    },
+    {
+      "title": "Install it from the Apps menu",
+      "detail": "In Edge's menu, open More tools → Apps. Choose the install option, check the name, and confirm. Look for its window or shortcut afterward."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-install-a-website-as-an-app-in-microsoft-edge/cover.webp",
+      "alt": "Install a website as an app. Open the site → More tools → Apps → Install this site.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Install or manage apps in Microsoft Edge",
+      "url": "https://support.microsoft.com/en-us/edge/install-manage-or-uninstall-apps-in-microsoft-edge"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-pin-a-tab-in-firefox",
+  "directAnswer": "Right-click a tab in Firefox and choose Pin Tab to make it a compact tab at the left.",
+  "summary": "This helps keep mail or a calendar visible without using the width of a regular tab.",
+  "sections": [
+    {
+      "id": "use-a-recognizable-starting-set",
+      "heading": "Use a recognizable starting set",
+      "body": "A few pins are quick to scan. Use bookmarks for pages that you need less often."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Pin the tab",
+      "detail": "Open the tab's context menu and choose Pin Tab. Look for its small site icon at the start of the strip."
+    },
+    {
+      "title": "Unpin it when finished",
+      "detail": "Right-click the pinned icon and choose Unpin Tab to return it to a regular tab."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-pin-a-tab-in-firefox/cover.webp",
+      "alt": "Pin a Firefox tab. Right-click the tab → Pin Tab → Find the compact tab.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mozilla Support – Pinned tabs in Firefox",
+      "url": "https://support.mozilla.org/en-US/kb/pinned-tabs-keep-favorite-websites-open"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

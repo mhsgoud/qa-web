@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-schedule-an-email-in-gmail",
+  "directAnswer": "In Gmail on a computer, open the arrow next to Send and choose Schedule send.",
+  "summary": "Scheduling is helpful when a message is ready now and the recipient should receive it during working hours.",
+  "sections": [
+    {
+      "id": "edit-before-sending",
+      "heading": "Edit before sending",
+      "body": "Open the scheduled message and click Cancel send. It returns to Drafts so you can change it and schedule it again."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose delivery",
+      "detail": "Compose the email and check the recipients. Click the arrow beside Send, choose Schedule send, and pick a time."
+    },
+    {
+      "title": "Check the queue",
+      "detail": "Open Scheduled in the sidebar and verify the date shown beside the message."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-schedule-an-email-in-gmail/cover.webp",
+      "alt": "Schedule an email. Compose → Arrow beside Send → Schedule send.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Schedule emails to send",
+      "url": "https://support.google.com/mail/answer/9214606?co=GENIE.Platform%3DDesktop&hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

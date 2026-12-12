@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-organize-a-powerpoint-deck-into-sections",
+  "directAnswer": "Select the first slide of a part and choose Home → Section → Add Section.",
+  "summary": "Sections make it easier to navigate long decks and keep slides for one chapter together.",
+  "sections": [
+    {
+      "id": "move-a-whole-section-carefully",
+      "heading": "Move a whole section carefully",
+      "body": "Check where the section boundaries are before dragging the section. Every slide inside moves with it."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose where the section starts",
+      "detail": "Select the slide that should be first in the new group."
+    },
+    {
+      "title": "Create and name the section",
+      "detail": "Use Add Section and give it a name such as Method or Results. Collapse it if you want to focus on another part."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-organize-a-powerpoint-deck-into-sections/cover.webp",
+      "alt": "Group slides into sections. Choose the first slide → Home → Section → Add Section.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Organize slides into sections",
+      "url": "https://support.microsoft.com/en-us/powerpoint/training/organize-your-powerpoint-slides-into-sections"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

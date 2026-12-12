@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-search-google-drive-by-file-type",
+  "directAnswer": "Use the Type filter below the Google Drive search box to narrow results to a file kind.",
+  "summary": "This is handy when you remember that a file was a PDF or spreadsheet but forget its name.",
+  "sections": [
+    {
+      "id": "if-the-format-could-have-changed",
+      "heading": "If the format could have changed",
+      "body": "Try a second type or remove the filter. A spreadsheet can be a Google Sheet or an uploaded Excel file."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Pick a file type",
+      "detail": "Open the Type filter and select a category. If it is hidden, use the advanced search options."
+    },
+    {
+      "title": "Add a clue",
+      "detail": "Type part of the name or a distinctive phrase. Keep the type filter active while you scan the results."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-search-google-drive-by-file-type/cover.webp",
+      "alt": "Find files by type. Drive search → Type filter → Choose a file kind.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Find files in Google Drive",
+      "url": "https://support.google.com/drive/answer/2375114"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

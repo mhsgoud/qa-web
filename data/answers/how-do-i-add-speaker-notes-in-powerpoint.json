@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-add-speaker-notes-in-powerpoint",
+  "directAnswer": "Select a slide, open Notes below it, and type the prompts you want to see while presenting.",
+  "summary": "Use notes for reminders and examples that would clutter the slide itself.",
+  "sections": [
+    {
+      "id": "review-what-you-share",
+      "heading": "Review what you share",
+      "body": "Notes can be included when handing over a PowerPoint file or printing notes pages. Check before sharing an editable deck."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Show the Notes pane",
+      "detail": "In PowerPoint's normal editing view, select Notes near the bottom of the window."
+    },
+    {
+      "title": "Write for quick scanning",
+      "detail": "Add a few short lines or a number you need to refer to. Repeat on the slides that need prompts."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-add-speaker-notes-in-powerpoint/cover.webp",
+      "alt": "Add speaker notes. Select a slide → Show Notes → Type your prompts.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Add speaker notes",
+      "url": "https://support.microsoft.com/en-us/powerpoint/training/add-speaker-notes-to-your-slides"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

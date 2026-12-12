@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-replace-formula-errors-with-a-message-in-google-sheets",
+  "directAnswer": "Wrap the formula in IFERROR, for example =IFERROR(A2/B2,\"Check the denominator\").",
+  "summary": "This gives someone a more useful message when a formula fails, such as a divide-by-zero result.",
+  "sections": [
+    {
+      "id": "use-a-narrower-check-if-needed",
+      "heading": "Use a narrower check if needed",
+      "body": "IFERROR catches several kinds of errors. IFNA is useful when only a missing lookup should be handled."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Check the original error first",
+      "detail": "Look at which input causes the error before adding the fallback."
+    },
+    {
+      "title": "Choose the fallback",
+      "detail": "Use a short message that explains what to check. Use a numeric value only when that fallback is mathematically appropriate."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-replace-formula-errors-with-a-message-in-google-sheets/cover.webp",
+      "alt": "Handle errors with IFERROR. Identify the formula → Wrap it in IFERROR → Choose the fallback.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – IFERROR and other Google Sheets functions",
+      "url": "https://support.google.com/docs/table/25273"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

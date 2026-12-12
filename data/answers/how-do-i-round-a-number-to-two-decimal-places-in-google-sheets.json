@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-round-a-number-to-two-decimal-places-in-google-sheets",
+  "directAnswer": "Use =ROUND(A2,2) to create a rounded value with two decimal places of precision.",
+  "summary": "Use ROUND when the rounded number will feed another calculation, such as a per-line amount.",
+  "sections": [
+    {
+      "id": "when-you-only-want-a-cleaner-display",
+      "heading": "When you only want a cleaner display",
+      "body": "Change the decimal display in the toolbar. Display formatting keeps the full underlying value available for calculations."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Round the number",
+      "detail": "Enter the formula in a different cell, replacing A2 with your source cell."
+    },
+    {
+      "title": "Check the result's display",
+      "detail": "To show trailing zeros, also set the display to two decimal places if needed."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-round-a-number-to-two-decimal-places-in-google-sheets/cover.webp",
+      "alt": "Round to two decimals. Pick the source cell → Enter ROUND → Use 2 decimal places.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Google Sheets function list",
+      "url": "https://support.google.com/docs/table/25273"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

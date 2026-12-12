@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-use-the-navigation-pane-in-word",
+  "directAnswer": "In Word for Windows, open View, check Navigation Pane, and select Headings.",
+  "summary": "The pane lets you jump around a long document without scrolling through each page.",
+  "sections": [
+    {
+      "id": "if-the-list-is-empty",
+      "heading": "If the list is empty",
+      "body": "Apply built-in heading styles to your chapter titles. Enlarging or bolding text alone doesn't give it a heading level."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Show the pane",
+      "detail": "Open View and check Navigation Pane. You can also open the pane by pressing Ctrl + F, then switch to Headings."
+    },
+    {
+      "title": "Choose a heading",
+      "detail": "Click a section title to jump to it. Expand a heading to see subheadings."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-use-the-navigation-pane-in-word/cover.webp",
+      "alt": "Jump between headings. View tab → Navigation Pane → Headings.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Use the Navigation Pane in Word",
+      "url": "https://support.microsoft.com/en-us/word/use-the-navigation-pane-in-word"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

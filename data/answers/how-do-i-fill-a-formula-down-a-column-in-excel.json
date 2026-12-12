@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-fill-a-formula-down-a-column-in-excel",
+  "directAnswer": "Enter the formula in the first row, then drag the fill handle at the lower-right corner of that cell down the column.",
+  "summary": "Excel copies the formula and adjusts relative references to the new rows.",
+  "sections": [
+    {
+      "id": "check-the-last-row",
+      "heading": "Check the last row",
+      "body": "Select the last filled cell and verify that its references point to that row. This catches accidental offsets."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Set and test the first formula",
+      "detail": "Check that it uses cells from the starting row and fixed references where needed."
+    },
+    {
+      "title": "Fill the target rows",
+      "detail": "Drag the small corner handle through the intended range. On Windows, Ctrl + D also fills down a selection from its top cell."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-fill-a-formula-down-a-column-in-excel/cover.webp",
+      "alt": "Fill a formula down. Enter the first formula → Select the fill handle → Drag down.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Fill a formula into adjacent cells",
+      "url": "https://support.microsoft.com/en-us/excel/fill-a-formula-down-into-adjacent-cells"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

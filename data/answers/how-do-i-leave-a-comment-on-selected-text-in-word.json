@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-leave-a-comment-on-selected-text-in-word",
+  "directAnswer": "Select the text, choose Review → New Comment, write the comment, and post it.",
+  "summary": "Anchoring a comment to the relevant words makes it easier for the author to understand the suggestion.",
+  "sections": [
+    {
+      "id": "resolve-after-the-conversation",
+      "heading": "Resolve after the conversation",
+      "body": "Use Resolve when the issue has been dealt with. If you need a record for review, check the comment pane rather than deleting the thread."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose a precise passage",
+      "detail": "Highlight the sentence or term you mean. Open New Comment from Review."
+    },
+    {
+      "title": "Write and post the comment",
+      "detail": "Explain the question or suggested change, then use Post if your version has a separate posting button."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-leave-a-comment-on-selected-text-in-word/cover.webp",
+      "alt": "Comment on a passage. Select the words → Review → New Comment → Write and post.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Insert or change a comment",
+      "url": "https://support.microsoft.com/en-us/word/insert-delete-or-change-a-comment"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-search-google-drive-for-files-owned-by-someone-else",
+  "directAnswer": "In Drive's search options, set Owner to the person's email address and run the search.",
+  "summary": "This can help find a colleague's deck when the filename is too generic to search on its own.",
+  "sections": [
+    {
+      "id": "who-shared-it-may-differ-from-who-owns-it",
+      "heading": "Who shared it may differ from who owns it",
+      "body": "If the owner filter gives no result, try a normal search or check Shared with me."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Set the owner",
+      "detail": "Open advanced search options next to the search box. Use Owner and enter the account you are looking for."
+    },
+    {
+      "title": "Narrow the matches",
+      "detail": "Add a file type or part of the name and search. Drive only returns items your account can access."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-search-google-drive-for-files-owned-by-someone-else/cover.webp",
+      "alt": "Search by file owner. Search options → Owner → Enter an address.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Find files in Google Drive",
+      "url": "https://support.google.com/drive/answer/2375114"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

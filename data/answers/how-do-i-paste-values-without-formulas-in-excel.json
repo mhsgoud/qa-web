@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-paste-values-without-formulas-in-excel",
+  "directAnswer": "Copy the cells and choose Paste → Values in the destination.",
+  "summary": "Use this when sharing a calculation result or turning a live formula into a fixed snapshot.",
+  "sections": [
+    {
+      "id": "formatting-is-separate",
+      "heading": "Formatting is separate",
+      "body": "Use Values & Number Formatting if you also want dates and other numbers to keep the source display format."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Copy and select the destination",
+      "detail": "Check that the destination range is safe to overwrite."
+    },
+    {
+      "title": "Paste Values",
+      "detail": "Open the Paste menu on the Home tab and select Values. Click an output cell to verify that its formula bar contains a value rather than a formula."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-paste-values-without-formulas-in-excel/cover.webp",
+      "alt": "Paste values only. Copy the source cells → Open the Paste menu → Values.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Excel paste options",
+      "url": "https://support.microsoft.com/en-us/excel/paste-options"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

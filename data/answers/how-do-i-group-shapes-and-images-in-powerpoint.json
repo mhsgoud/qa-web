@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-group-shapes-and-images-in-powerpoint",
+  "directAnswer": "Select the objects and use Arrange → Group to move or resize them together.",
+  "summary": "Group a label with its icon when the two should stay together as you edit the layout.",
+  "sections": [
+    {
+      "id": "if-group-is-unavailable",
+      "heading": "If Group is unavailable",
+      "body": "Some object types are not groupable in certain selections. Check whether you've selected only one item or included a placeholder."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select the objects",
+      "detail": "Hold Shift while selecting each shape or picture you want in the group."
+    },
+    {
+      "title": "Group and test it",
+      "detail": "Choose Group from the format tab or context menu. Move one corner a little to confirm all elements move together."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-group-shapes-and-images-in-powerpoint/cover.webp",
+      "alt": "Group slide objects. Multi-select the elements → Arrange → Group → Move the group.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Group or ungroup objects",
+      "url": "https://support.microsoft.com/en-us/office/graphics-visuals/group-or-ungroup-shapes-pictures-or-other-objects"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

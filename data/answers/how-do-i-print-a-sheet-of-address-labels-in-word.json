@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-print-a-sheet-of-address-labels-in-word",
+  "directAnswer": "Open Mailings → Labels, set the label product in Options, then choose New Document or Print.",
+  "summary": "Check the product number on the label box so Word builds the grid with the correct dimensions.",
+  "sections": [
+    {
+      "id": "for-different-labels-on-one-sheet",
+      "heading": "For different labels on one sheet",
+      "body": "Use a label document and edit each cell, or use Mail Merge for a longer address list."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Set the label layout",
+      "detail": "Open Options and select the vendor and product number. Enter the address and choose a full page of the same label if applicable."
+    },
+    {
+      "title": "Preview before printing",
+      "detail": "Use New Document to review the grid, or print a test on plain paper and hold it behind the label sheet."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-print-a-sheet-of-address-labels-in-word/cover.webp",
+      "alt": "Print address labels. Mailings → Labels → Choose the label product → New Document or Print.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Create and print labels",
+      "url": "https://support.microsoft.com/en-us/word/training/create-and-print-labels"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

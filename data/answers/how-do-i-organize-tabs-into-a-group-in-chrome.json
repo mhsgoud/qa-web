@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-organize-tabs-into-a-group-in-chrome",
+  "directAnswer": "Right-click a Chrome tab and choose Add tab to new group. Give the group a name and color.",
+  "summary": "A group is useful for related tabs, such as a set of pages for one project.",
+  "sections": [
+    {
+      "id": "remove-just-one-tab",
+      "heading": "Remove just one tab",
+      "body": "Move it outside the group or use its context menu. This lets you keep the page open while changing its group."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Create the group",
+      "detail": "Start with one tab and choose Add tab to new group. Name it so you can recognize it when collapsed."
+    },
+    {
+      "title": "Move other tabs into it",
+      "detail": "Drag nearby tabs onto the group or use their tab menus to add them. Click the group label to collapse or expand it."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-organize-tabs-into-a-group-in-chrome/cover.webp",
+      "alt": "Group Chrome tabs. Right-click a tab → Add tab to new group → Name and color it.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Manage tabs in Chrome",
+      "url": "https://support.google.com/chrome/answer/2391819"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-add-a-next-page-section-break-in-word",
+  "directAnswer": "In desktop Word, choose Layout → Breaks → Next Page under Section Breaks.",
+  "summary": "Use a section break when the following pages need a different orientation, numbering, or header setup.",
+  "sections": [
+    {
+      "id": "headers-can-stay-linked",
+      "heading": "Headers can stay linked",
+      "body": "If the new section needs its own header or footer, review Link to Previous in that header or footer before editing it."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Place the break",
+      "detail": "Click immediately before the text that should begin the new section."
+    },
+    {
+      "title": "Choose the section break type",
+      "detail": "Open Layout → Breaks and select Next Page under Section Breaks. Check it with formatting marks if needed."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-add-a-next-page-section-break-in-word/cover.webp",
+      "alt": "Create a new section. Place the cursor → Layout → Breaks → Next Page.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Insert a section break",
+      "url": "https://support.microsoft.com/en-us/word/insert-a-section-break"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

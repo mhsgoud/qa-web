@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-summarize-data-by-group-with-query-in-google-sheets",
+  "directAnswer": "Use =QUERY(A1:B20,\"select A, sum(B) group by A\",1) to total column B for each category in A.",
+  "summary": "The final 1 tells Sheets the input contains one header row.",
+  "sections": [
+    {
+      "id": "when-a-value-is-missing-from-the-totals",
+      "heading": "When a value is missing from the totals",
+      "body": "Check whether the imported amount is stored as text. QUERY interprets each column by its detected data type."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Check the source columns",
+      "detail": "Make sure A contains the category and B contains numeric amounts."
+    },
+    {
+      "title": "Enter the query",
+      "detail": "Put it outside the source range. Change the column letters in the query if your data is in a different location."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-summarize-data-by-group-with-query-in-google-sheets/cover.webp",
+      "alt": "Group totals with QUERY. Categories in column A → Amounts in column B → QUERY with GROUP BY.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – QUERY function",
+      "url": "https://support.google.com/docs/answer/3093343"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

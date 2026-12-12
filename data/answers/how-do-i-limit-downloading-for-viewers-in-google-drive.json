@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-limit-downloading-for-viewers-in-google-drive",
+  "directAnswer": "If you own the file, open Share → Settings and turn off downloading, printing, and copying for viewers and commenters where those controls are available.",
+  "summary": "This reduces the ways a viewer can save a copy through Drive.",
+  "sections": [
+    {
+      "id": "use-file-permissions-as-the-main-control",
+      "heading": "Use file permissions as the main control",
+      "body": "A viewer could still capture what they can see. Share sensitive material only with people who should have access to it."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open sharing settings",
+      "detail": "Click the gear within the sharing dialog. Review which roles the available controls apply to."
+    },
+    {
+      "title": "Change the options",
+      "detail": "Disable the actions you want to restrict, then confirm the setting."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-limit-downloading-for-viewers-in-google-drive/cover.webp",
+      "alt": "Limit viewer downloads. Open Share → Sharing settings → Review download options.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Stop, limit, or change sharing",
+      "url": "https://support.google.com/drive/answer/2494893"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

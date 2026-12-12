@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-export-my-chrome-bookmarks",
+  "directAnswer": "Open Bookmark manager, choose Export bookmarks from its own three-dot menu, and save the HTML file.",
+  "summary": "An HTML export is useful for moving bookmarks to another browser or keeping a local copy.",
+  "sections": [
+    {
+      "id": "check-what-is-included",
+      "heading": "Check what is included",
+      "body": "The export is for bookmarks. Browser passwords, cookies, and other settings are stored separately."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Bookmark manager",
+      "detail": "From Chrome's menu, go to Bookmarks and lists → Bookmark manager."
+    },
+    {
+      "title": "Export the list",
+      "detail": "Open the three-dot menu inside the manager and choose Export bookmarks. Give the file a recognizable name."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-export-my-chrome-bookmarks/cover.webp",
+      "alt": "Export bookmarks as HTML. Chrome menu → Bookmark manager → Export bookmarks.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Import or export bookmarks",
+      "url": "https://support.google.com/chrome/answer/96816"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

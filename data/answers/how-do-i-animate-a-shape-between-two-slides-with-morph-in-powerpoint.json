@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-animate-a-shape-between-two-slides-with-morph-in-powerpoint",
+  "directAnswer": "Duplicate a slide, move or resize the existing shape on the duplicate, and apply Morph to the second slide.",
+  "summary": "Morph creates a transition between related objects on consecutive slides.",
+  "sections": [
+    {
+      "id": "if-the-shape-fades-instead-of-moving",
+      "heading": "If the shape fades instead of moving",
+      "body": "Check that you modified the copied object instead of replacing it with a new one. Morph works best with matching objects."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Start from a duplicate",
+      "detail": "Duplicate the original slide so the same objects exist on both slides."
+    },
+    {
+      "title": "Set the second position",
+      "detail": "Move the shape on the second slide and choose Transitions → Morph. Preview the transition."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-animate-a-shape-between-two-slides-with-morph-in-powerpoint/cover.webp",
+      "alt": "Animate with Morph. Duplicate the slide → Move the same shape → Apply Morph to slide two.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Use the Morph transition",
+      "url": "https://support.microsoft.com/en-us/powerpoint/training/use-the-morph-transition-in-powerpoint"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

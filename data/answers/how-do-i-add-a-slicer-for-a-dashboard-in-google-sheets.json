@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-add-a-slicer-for-a-dashboard-in-google-sheets",
+  "directAnswer": "Choose Data → Add a slicer and pick the column by which you want to filter matching charts or pivot tables.",
+  "summary": "A slicer makes a dashboard easier to explore, for example by showing one region at a time.",
+  "sections": [
+    {
+      "id": "check-what-should-respond",
+      "heading": "Check what should respond",
+      "body": "Slicers can affect charts and pivot tables using the same data set. They do not automatically change unrelated formulas."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Add the control",
+      "detail": "Select the relevant data or chart, open Data, and add a slicer."
+    },
+    {
+      "title": "Set the column and range",
+      "detail": "In the slicer panel, check the data range and choose the field to filter. Test one value."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-add-a-slicer-for-a-dashboard-in-google-sheets/cover.webp",
+      "alt": "Add a slicer. Select chart or data → Data → Add a slicer → Choose a column.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Filter charts and pivot tables with slicers",
+      "url": "https://support.google.com/docs/answer/9245556"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

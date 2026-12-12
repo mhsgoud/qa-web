@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-turn-off-startup-boost-in-microsoft-edge",
+  "directAnswer": "In Edge Settings → System and performance, switch Startup boost off.",
+  "summary": "This changes how Edge prepares to start, which can be useful when checking what keeps browser processes around.",
+  "sections": [
+    {
+      "id": "check-background-activity-separately",
+      "heading": "Check background activity separately",
+      "body": "Edge has separate settings for extensions and apps running in the background. Startup boost controls startup preparation."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the startup setting",
+      "detail": "Open System and performance and locate Startup boost."
+    },
+    {
+      "title": "Turn it off and restart Edge",
+      "detail": "Switch off the feature, close Edge, then reopen it when you need it."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-off-startup-boost-in-microsoft-edge/cover.webp",
+      "alt": "Turn off Startup boost. Edge Settings → System and performance → Startup boost → Off.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Get help with Startup boost",
+      "url": "https://support.microsoft.com/en-us/edge/get-help-with-startup-boost"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

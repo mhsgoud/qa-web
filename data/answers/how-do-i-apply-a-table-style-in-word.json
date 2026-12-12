@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-apply-a-table-style-in-word",
+  "directAnswer": "Click inside the table, open Table Design, and choose a style from the gallery.",
+  "summary": "A table style applies coordinated borders, shading, and header formatting.",
+  "sections": [
+    {
+      "id": "direct-formatting-can-override-a-style",
+      "heading": "Direct formatting can override a style",
+      "body": "If a cell keeps an old fill or border, check the formatting already applied to that cell."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select the table",
+      "detail": "Click any cell to show the contextual table tabs."
+    },
+    {
+      "title": "Choose and refine the style",
+      "detail": "Pick a style in Table Design. Use Header Row or Banded Rows if those options suit the table."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-apply-a-table-style-in-word/cover.webp",
+      "alt": "Apply a Word table style. Click inside the table → Table Design → Choose a style.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Format a Word table using a built-in style",
+      "url": "https://support.microsoft.com/en-us/accessibility/word/use-a-screen-reader-to-insert-a-table-in-word"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

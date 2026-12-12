@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-automatically-skip-the-inbox-for-newsletters-in-gmail",
+  "directAnswer": "Create a Gmail filter and select Skip the Inbox (Archive it) for the messages it matches.",
+  "summary": "Add a label in the same rule if you want a single place to read newsletters later.",
+  "sections": [
+    {
+      "id": "if-the-sender-also-sends-receipts",
+      "heading": "If the sender also sends receipts",
+      "body": "Add a subject criterion or use a more specific sender address before you archive all mail from it."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Check what will match",
+      "detail": "Use Show search options and enter the newsletter sender. Review a search result before you create the filter."
+    },
+    {
+      "title": "Choose the actions",
+      "detail": "Click Create filter. Check Skip the Inbox and optionally Apply the label, then save the filter."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-automatically-skip-the-inbox-for-newsletters-in-gmail/cover.webp",
+      "alt": "Route newsletters out of the inbox. Find the sender → Create filter → Skip the Inbox.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Create rules to filter email",
+      "url": "https://support.google.com/mail/answer/6579"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

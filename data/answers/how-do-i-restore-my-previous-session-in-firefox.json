@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-restore-my-previous-session-in-firefox",
+  "directAnswer": "Open Firefox's menu, choose History, and select Restore Previous Session if available.",
+  "summary": "This can reopen tabs from the previous regular browsing session after you restart Firefox.",
+  "sections": [
+    {
+      "id": "set-up-future-starts",
+      "heading": "Set up future starts",
+      "body": "Under Settings → General → Startup, enable opening previous windows and tabs if you want that behavior routinely."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Try the session command",
+      "detail": "Open History and choose Restore Previous Session. Check the restored windows."
+    },
+    {
+      "title": "Find one missing tab or window",
+      "detail": "Use Recently Closed Tabs or Recently Closed Windows under History if you only need one item."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-restore-my-previous-session-in-firefox/cover.webp",
+      "alt": "Restore a Firefox session. Firefox menu → History → Restore Previous Session.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mozilla Support – Restore your previous Firefox session",
+      "url": "https://support.mozilla.org/en-US/kb/restore-previous-session"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

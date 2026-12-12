@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-have-microsoft-edge-read-a-page-aloud",
+  "directAnswer": "Open the page in Edge and choose Read aloud from the menu or the page context menu.",
+  "summary": "This is useful when you want to listen to a long page while keeping the text in view.",
+  "sections": [
+    {
+      "id": "if-the-reading-includes-distractions",
+      "heading": "If the reading includes distractions",
+      "body": "Try Immersive Reader on a supported page, then start Read aloud from the simplified view."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Start playback",
+      "detail": "Choose Read aloud and wait for the control bar. Start the reading from the relevant section if the page supports it."
+    },
+    {
+      "title": "Adjust the speed",
+      "detail": "Open Voice options to change the reading voice or pace."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-have-microsoft-edge-read-a-page-aloud/cover.webp",
+      "alt": "Read a webpage aloud. Open the article → Choose Read aloud → Adjust the voice.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Use Immersive Reader and Read aloud",
+      "url": "https://support.microsoft.com/en-us/education/learning-accelerators/use-immersive-reader-in-microsoft-edge"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

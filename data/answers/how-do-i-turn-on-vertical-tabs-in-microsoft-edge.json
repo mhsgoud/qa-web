@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-turn-on-vertical-tabs-in-microsoft-edge",
+  "directAnswer": "Open Edge's tab actions menu and choose Turn on vertical tabs.",
+  "summary": "A vertical list keeps tab titles easier to scan when many pages are open.",
+  "sections": [
+    {
+      "id": "return-to-horizontal-tabs",
+      "heading": "Return to horizontal tabs",
+      "body": "Open the tab actions menu again and use the option to turn vertical tabs off."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the tab controls",
+      "detail": "Click the tab actions button near the upper-left corner of Edge."
+    },
+    {
+      "title": "Switch the layout",
+      "detail": "Choose Turn on vertical tabs. Use the pane controls to keep the list expanded or collapsed."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-on-vertical-tabs-in-microsoft-edge/cover.webp",
+      "alt": "Turn on vertical tabs. Tab actions menu → Turn on vertical tabs → Expand or collapse the list.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Microsoft Edge vertical tabs",
+      "url": "https://explore.microsoft.com/en-us/edge/features/vertical-tabs"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-set-a-blank-home-page-in-firefox",
+  "directAnswer": "In Firefox Settings → Home, set Homepage and new windows to Blank Page.",
+  "summary": "This gives new windows and the Home button a clean start.",
+  "sections": [
+    {
+      "id": "if-new-tabs-still-show-content",
+      "heading": "If new tabs still show content",
+      "body": "New tabs have their own menu on the same settings page. Change it separately if you also want a blank new tab."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Home settings",
+      "detail": "Choose Settings from Firefox's menu, then click Home."
+    },
+    {
+      "title": "Set the page to blank",
+      "detail": "Open the Homepage and new windows list and choose Blank Page."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-set-a-blank-home-page-in-firefox/cover.webp",
+      "alt": "Set a blank Firefox home page. Firefox Settings → Home → Homepage and new windows.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mozilla Support – Set the home page in Firefox",
+      "url": "https://support.mozilla.org/en-US/kb/how-to-set-the-home-page"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

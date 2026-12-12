@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-transfer-ownership-of-a-google-drive-file",
+  "directAnswer": "Share the file with the recipient, then open their role menu in Share and choose Transfer ownership if available.",
+  "summary": "Only the owner can start the transfer. Account and organization rules can limit who can receive it.",
+  "sections": [
+    {
+      "id": "when-the-option-is-missing",
+      "heading": "When the option is missing",
+      "body": "Work and school accounts often restrict transfers outside the organization. Copying a file can be a separate option when permissions allow."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Check the recipient",
+      "detail": "Open Share and confirm the recipient has access from the account that should own the file."
+    },
+    {
+      "title": "Start the transfer",
+      "detail": "Open their role menu and choose Transfer ownership. Follow the confirmation and ask them to check for any acceptance request."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-transfer-ownership-of-a-google-drive-file/cover.webp",
+      "alt": "Transfer file ownership. Open Share → Choose the recipient → Transfer ownership.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Transfer ownership of Drive files",
+      "url": "https://support.google.com/drive/answer/2494892"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

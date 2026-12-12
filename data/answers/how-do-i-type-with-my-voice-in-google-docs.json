@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-type-with-my-voice-in-google-docs",
+  "directAnswer": "In a supported desktop browser, choose Tools → Voice typing and click the microphone.",
+  "summary": "Voice typing is useful for drafting notes quickly if you have a working microphone.",
+  "sections": [
+    {
+      "id": "review-names-and-punctuation",
+      "heading": "Review names and punctuation",
+      "body": "Recognition can miss technical terms, names, and punctuation. Correct the first paragraph before dictating a long passage."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the language",
+      "detail": "Open the Voice typing control and set the language you will speak. Allow microphone access if the browser asks."
+    },
+    {
+      "title": "Dictate a short passage",
+      "detail": "Click the microphone and speak clearly. Click it again when you want to stop."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-type-with-my-voice-in-google-docs/cover.webp",
+      "alt": "Start voice typing. Tools → Voice typing → Click the microphone.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Type and edit with your voice",
+      "url": "https://support.google.com/docs/answer/4492226"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

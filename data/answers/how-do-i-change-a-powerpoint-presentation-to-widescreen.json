@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-a-powerpoint-presentation-to-widescreen",
+  "directAnswer": "Choose Design → Slide Size → Widescreen (16:9) in PowerPoint.",
+  "summary": "Set the slide size before laying out a deck if you know it will be shown on a widescreen display.",
+  "sections": [
+    {
+      "id": "check-slide-edges-after-resizing",
+      "heading": "Check slide edges after resizing",
+      "body": "Review charts and images, especially if the slides already had items near their edges."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Slide Size",
+      "detail": "Use the Design tab in desktop PowerPoint and select Widescreen."
+    },
+    {
+      "title": "Choose how to scale existing content",
+      "detail": "If PowerPoint offers Maximize or Ensure Fit, use the preview and pick the option that suits the deck."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-a-powerpoint-presentation-to-widescreen/cover.webp",
+      "alt": "Choose widescreen slides. Design tab → Slide Size → Widescreen (16:9).",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Change PowerPoint slide size",
+      "url": "https://support.microsoft.com/en-us/powerpoint/change-the-size-of-your-powerpoint-slides"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

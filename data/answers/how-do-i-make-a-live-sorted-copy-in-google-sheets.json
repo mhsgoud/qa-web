@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-make-a-live-sorted-copy-in-google-sheets",
+  "directAnswer": "Use =SORT(A2:C20,2,TRUE) to return a copy sorted by the second column in ascending order.",
+  "summary": "The sorted result updates with the source, without rearranging that source table.",
+  "sections": [
+    {
+      "id": "use-empty-cells-for-the-output",
+      "heading": "Use empty cells for the output",
+      "body": "A result that overlaps other entries can't expand. Move it to a clear region or new sheet."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Leave out the header",
+      "detail": "Use the rows with data in the SORT range. Give the result its own header if needed."
+    },
+    {
+      "title": "Set the sort column",
+      "detail": "Use its position inside the selected range. In A2:C20, 2 means column B. Use FALSE for descending order."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-make-a-live-sorted-copy-in-google-sheets/cover.webp",
+      "alt": "Sort into a separate range. Choose the table → Enter SORT → Set column and order.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – SORT and other Google Sheets functions",
+      "url": "https://support.google.com/docs/table/25273"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-automatically-label-email-from-a-sender-in-gmail",
+  "directAnswer": "Open Gmail's search options, enter the sender in From, and create a filter that applies a label.",
+  "summary": "This works well for receipts from one vendor or reports from an automated address.",
+  "sections": [
+    {
+      "id": "include-older-mail-if-you-want-it",
+      "heading": "Include older mail if you want it",
+      "body": "Check Also apply filter to matching conversations when creating the filter to label existing matches as well."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Preview the match",
+      "detail": "Click Show search options next to the search box. Fill in From and run the search once to check the results."
+    },
+    {
+      "title": "Create the rule",
+      "detail": "Open the options again, choose Create filter, and check Apply the label. Select the destination label."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-automatically-label-email-from-a-sender-in-gmail/cover.webp",
+      "alt": "Label mail from a sender. Search options → Fill in From → Apply the label.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Create rules to filter email",
+      "url": "https://support.google.com/mail/answer/6579"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

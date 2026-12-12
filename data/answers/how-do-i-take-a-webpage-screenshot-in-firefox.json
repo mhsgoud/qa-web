@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-take-a-webpage-screenshot-in-firefox",
+  "directAnswer": "Right-click a webpage in Firefox and choose Take Screenshot, then select what you want to capture.",
+  "summary": "Firefox's screenshot tool can capture a page area without including browser chrome.",
+  "sections": [
+    {
+      "id": "check-what-will-be-visible",
+      "heading": "Check what will be visible",
+      "body": "Scroll through a full-page capture before sharing it. It may include information below the part you originally saw."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the screenshot tool",
+      "detail": "Right-click a clear spot on the page and choose Take Screenshot. Choose the visible area, the full page, or drag a custom selection."
+    },
+    {
+      "title": "Save the result",
+      "detail": "Use Download to keep a copy or Copy to paste it into another app."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-take-a-webpage-screenshot-in-firefox/cover.webp",
+      "alt": "Capture a webpage. Right-click the page → Take Screenshot → Select an area or page.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mozilla Support – Take screenshots in Firefox",
+      "url": "https://support.mozilla.org/en-US/kb/take-screenshots-firefox"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

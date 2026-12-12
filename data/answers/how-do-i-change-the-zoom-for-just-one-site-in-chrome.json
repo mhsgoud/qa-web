@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-the-zoom-for-just-one-site-in-chrome",
+  "directAnswer": "With the website open, use the Zoom controls in Chrome's three-dot menu.",
+  "summary": "Chrome can remember a zoom level for a website while other sites keep their usual size.",
+  "sections": [
+    {
+      "id": "return-this-website-to-its-default",
+      "heading": "Return this website to its default",
+      "body": "Use Ctrl + 0 on Windows or Command + 0 on Mac while that website is active."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Change the current page",
+      "detail": "Use the plus or minus control beside Zoom. You can also use Ctrl with plus or minus on Windows and Command on Mac."
+    },
+    {
+      "title": "Check another site",
+      "detail": "Open a different website to confirm it uses its own zoom level."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-the-zoom-for-just-one-site-in-chrome/cover.webp",
+      "alt": "Zoom one website. Open the website → Chrome menu → Zoom → Adjust the percentage.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Change text, image and video sizes",
+      "url": "https://support.google.com/chrome/answer/96810"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

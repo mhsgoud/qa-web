@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-set-working-hours-in-google-calendar",
+  "directAnswer": "If your account supports it, open Working hours & location in Calendar settings and enable working hours.",
+  "summary": "Working hours give colleagues a scheduling cue when they invite you to meetings outside your regular hours.",
+  "sections": [
+    {
+      "id": "if-the-option-is-missing",
+      "heading": "If the option is missing",
+      "body": "It is available on eligible work or school accounts. Ask your administrator if your organization should have it."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the working hours settings",
+      "detail": "Use Calendar settings on a computer. Find Working hours & location under General."
+    },
+    {
+      "title": "Enter your schedule",
+      "detail": "Enable working hours, choose the days, and set the hours for each. Check the calendar's time zone."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-set-working-hours-in-google-calendar/cover.webp",
+      "alt": "Set working hours. Settings → Working hours & location → Choose working times.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Set your working hours",
+      "url": "https://support.google.com/calendar/answer/7638168?co=GENIE.Platform%3DDesktop&hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

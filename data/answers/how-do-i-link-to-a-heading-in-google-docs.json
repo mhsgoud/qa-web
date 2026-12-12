@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-link-to-a-heading-in-google-docs",
+  "directAnswer": "Select the link text, open Insert link, and choose a heading from the document.",
+  "summary": "Use this to send readers directly to a section from a note elsewhere in the same file.",
+  "sections": [
+    {
+      "id": "check-it-from-the-reader-s-view",
+      "heading": "Check it from the reader's view",
+      "body": "Click the link and confirm that it jumps to the correct section. Distinct heading names make targets easier to find."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Give the destination a heading style",
+      "detail": "Choose Heading 1 or Heading 2 for the section title so Docs can list it as a target."
+    },
+    {
+      "title": "Insert the link",
+      "detail": "Select the words to link and press Ctrl + K on Windows or Command + K on Mac. Choose the heading from the internal destinations."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-link-to-a-heading-in-google-docs/cover.webp",
+      "alt": "Link to a heading. Select the link text → Insert link → Choose a heading.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Work with links and bookmarks",
+      "url": "https://support.google.com/docs/answer/45893"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

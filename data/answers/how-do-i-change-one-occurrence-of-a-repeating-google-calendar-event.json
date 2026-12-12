@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-one-occurrence-of-a-repeating-google-calendar-event",
+  "directAnswer": "Open the specific occurrence, make the change, then choose This event when Calendar asks what to update.",
+  "summary": "This is useful for rescheduling a single meeting while keeping the rest of the series on its usual day.",
+  "sections": [
+    {
+      "id": "if-future-meetings-should-change-too",
+      "heading": "If future meetings should change too",
+      "body": "Choose This and following events only when you intend to change the series from that date onward."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Check the date",
+      "detail": "Click the instance you want to move and open its editor. Confirm the date before changing it."
+    },
+    {
+      "title": "Save only this event",
+      "detail": "Change the time or location, click Save, and choose This event."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-one-occurrence-of-a-repeating-google-calendar-event/cover.webp",
+      "alt": "Edit just one occurrence. Open the occurrence → Make the change → This event.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Create a recurring event",
+      "url": "https://support.google.com/calendar/answer/37115"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

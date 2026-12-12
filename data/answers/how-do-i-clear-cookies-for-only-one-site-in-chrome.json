@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-clear-cookies-for-only-one-site-in-chrome",
+  "directAnswer": "In Chrome Settings, find See all site data and permissions, search for the site, and delete its stored data.",
+  "summary": "Use this when only one site is stuck in a sign-in or settings loop.",
+  "sections": [
+    {
+      "id": "expect-to-sign-in-again",
+      "heading": "Expect to sign in again",
+      "body": "Removing site data can remove its saved login and preferences. Check related subdomains if the issue persists."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the saved data",
+      "detail": "In Privacy and security, open the site data list. Search for the website's domain."
+    },
+    {
+      "title": "Delete the matching entry",
+      "detail": "Check the domain before deleting the entry. Reload the website afterward."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-clear-cookies-for-only-one-site-in-chrome/cover.webp",
+      "alt": "Clear one site's stored data. Privacy and security → See all site data → Find and delete the site.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Delete, allow and manage cookies",
+      "url": "https://support.google.com/chrome/answer/95647"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

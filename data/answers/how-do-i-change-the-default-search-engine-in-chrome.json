@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-the-default-search-engine-in-chrome",
+  "directAnswer": "Open Chrome Settings → Search engine and choose the provider for searches from the address bar.",
+  "summary": "The change applies when you type a search rather than a full web address.",
+  "sections": [
+    {
+      "id": "if-the-setting-is-locked",
+      "heading": "If the setting is locked",
+      "body": "A work or school browser may be managed. Check the management notice before trying to change more settings."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the search provider",
+      "detail": "Open the Search engine settings, then use Change or the selection shown under the address bar setting."
+    },
+    {
+      "title": "Test the address bar",
+      "detail": "Open a new tab and type a simple search. Check which provider opens the results."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-the-default-search-engine-in-chrome/cover.webp",
+      "alt": "Set the address-bar search. Chrome Settings → Search engine → Choose a provider.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Set your default search engine",
+      "url": "https://support.google.com/chrome/answer/95426"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

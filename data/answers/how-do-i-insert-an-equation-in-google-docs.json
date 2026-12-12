@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-insert-an-equation-in-google-docs",
+  "directAnswer": "Put the cursor where the equation belongs and choose Insert → Symbols → Equation.",
+  "summary": "Use the equation editor for fractions, roots, Greek letters and other notation that gets awkward in plain text.",
+  "sections": [
+    {
+      "id": "check-a-pdf-copy-if-you-will-share-one",
+      "heading": "Check a PDF copy if you will share one",
+      "body": "Look at superscripts, fractions, and line breaks in the exported layout before sending it."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the equation toolbar",
+      "detail": "Choose Equation. If your Insert menu lists Equation directly, select it there."
+    },
+    {
+      "title": "Build the expression",
+      "detail": "Pick a symbol or template from the equation toolbar and fill in its fields. Click outside the equation to return to regular text."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-insert-an-equation-in-google-docs/cover.webp",
+      "alt": "Insert an equation. Place the cursor → Insert → Symbols → Equation.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Use equations in a document",
+      "url": "https://support.google.com/docs/answer/160749"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

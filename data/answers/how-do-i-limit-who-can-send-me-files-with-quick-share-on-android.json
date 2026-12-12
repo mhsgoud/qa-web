@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-limit-who-can-send-me-files-with-quick-share-on-android",
+  "directAnswer": "Open Quick Share settings and choose who can share with you.",
+  "summary": "Use Contacts or your own devices for routine use, and temporary visibility when someone else is sending a specific file.",
+  "sections": [
+    {
+      "id": "check-the-sender-before-accepting",
+      "heading": "Check the sender before accepting",
+      "body": "Even when visible, review the name and file before accepting an incoming share."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find Quick Share",
+      "detail": "Search for Quick Share in Settings or open its Quick Settings control."
+    },
+    {
+      "title": "Choose visibility",
+      "detail": "Open the sharing or device visibility option and select the group you need. Use the temporary Everyone option if appropriate."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-limit-who-can-send-me-files-with-quick-share-on-android/cover.webp",
+      "alt": "Choose Quick Share visibility. Open Quick Share settings → Who can share with you → Choose a visibility level.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Use Quick Share on Android",
+      "url": "https://support.google.com/android/answer/15728591"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

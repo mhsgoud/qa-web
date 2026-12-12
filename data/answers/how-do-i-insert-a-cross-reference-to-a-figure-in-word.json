@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-insert-a-cross-reference-to-a-figure-in-word",
+  "directAnswer": "Create the figure caption first, then use Insert → Cross-reference to insert a reference to it.",
+  "summary": "A cross-reference can update after changes to figure numbering, which helps in reports that are still being edited.",
+  "sections": [
+    {
+      "id": "update-fields-after-moving-figures",
+      "heading": "Update fields after moving figures",
+      "body": "Recheck cross-references before printing or exporting. On Windows, select the document and press F9 to update its fields."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the reference type",
+      "detail": "In the Cross-reference dialog, select Figure and choose the item with the caption you want."
+    },
+    {
+      "title": "Choose what to show",
+      "detail": "Pick the label and number or another format. Insert the reference where your sentence needs it."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-insert-a-cross-reference-to-a-figure-in-word/cover.webp",
+      "alt": "Reference a figure. Place the cursor → Insert → Cross-reference → Choose the figure caption.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Create a cross-reference",
+      "url": "https://support.microsoft.com/en-us/word/create-a-cross-reference"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

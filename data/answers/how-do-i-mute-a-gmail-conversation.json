@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-mute-a-gmail-conversation",
+  "directAnswer": "Open a conversation, click More, and select Mute.",
+  "summary": "Mute helps keep reply-all threads out of your inbox while preserving the conversation.",
+  "sections": [
+    {
+      "id": "direct-replies-can-behave-differently",
+      "heading": "Direct replies can behave differently",
+      "body": "Gmail can still put a muted thread into the inbox in some cases, such as when a reply is addressed directly to you."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Mute the thread",
+      "detail": "In the message toolbar, click More and choose Mute. The thread remains in All Mail."
+    },
+    {
+      "title": "Find it again",
+      "detail": "Search for is:muted. Open the thread and choose Unmute from More if you want to follow it again."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-mute-a-gmail-conversation/cover.webp",
+      "alt": "Mute a conversation. Open the thread → More → Mute.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Archive or mute Gmail messages",
+      "url": "https://support.google.com/mail/answer/6576"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

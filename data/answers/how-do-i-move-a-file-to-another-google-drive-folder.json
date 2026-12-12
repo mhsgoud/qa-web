@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-move-a-file-to-another-google-drive-folder",
+  "directAnswer": "Select the file, choose Organize → Move, and confirm the new folder.",
+  "summary": "This changes where the original file lives. Use a shortcut when it should stay in one place and appear somewhere else too.",
+  "sections": [
+    {
+      "id": "moving-can-change-inherited-access",
+      "heading": "Moving can change inherited access",
+      "body": "A shared destination may have different permissions. Check who can open the item afterward if the folder contains sensitive project files."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose what to move",
+      "detail": "Select the item in Drive and open its context menu. Choose Move under Organize."
+    },
+    {
+      "title": "Confirm the destination",
+      "detail": "Browse for the new folder and click Move. Read the access notice if one appears."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-move-a-file-to-another-google-drive-folder/cover.webp",
+      "alt": "Move a file in Drive. Select the file → Organize → Move → Choose a destination.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Organize files in Google Drive",
+      "url": "https://support.google.com/drive/answer/2375091"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

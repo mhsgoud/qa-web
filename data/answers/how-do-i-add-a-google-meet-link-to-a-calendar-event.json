@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-add-a-google-meet-link-to-a-calendar-event",
+  "directAnswer": "Open the event editor and select Add Google Meet video conferencing, then save.",
+  "summary": "The join link appears on the calendar event so guests can find it with the meeting time.",
+  "sections": [
+    {
+      "id": "check-the-event-after-saving",
+      "heading": "Check the event after saving",
+      "body": "Reopen it and confirm the join details show up on the correct event or occurrence."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the full event editor",
+      "detail": "Edit an existing event or create a new one and open its options."
+    },
+    {
+      "title": "Insert the meeting link",
+      "detail": "Choose Add Google Meet video conferencing and save. Send an update if Calendar asks whether to notify existing guests."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-add-a-google-meet-link-to-a-calendar-event/cover.webp",
+      "alt": "Add a Meet link. Edit the event → Add Google Meet → Save and notify guests.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Add or remove a video conference",
+      "url": "https://support.google.com/calendar/answer/9896550"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

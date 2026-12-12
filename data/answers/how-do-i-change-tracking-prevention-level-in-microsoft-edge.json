@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-tracking-prevention-level-in-microsoft-edge",
+  "directAnswer": "Open Edge's Privacy, search, and services settings and select Basic, Balanced, or Strict under Tracking prevention.",
+  "summary": "Balanced is the usual starting point. Strict can block more trackers and may affect some site features.",
+  "sections": [
+    {
+      "id": "when-a-particular-site-stops-working",
+      "heading": "When a particular site stops working",
+      "body": "Use the site's controls to inspect whether tracking prevention is involved before changing your browser-wide setting."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the protection controls",
+      "detail": "Open the privacy settings and look for Tracking prevention."
+    },
+    {
+      "title": "Choose a level and test",
+      "detail": "Read the descriptions, choose the level, and test the sites you use most."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-tracking-prevention-level-in-microsoft-edge/cover.webp",
+      "alt": "Choose tracking prevention. Privacy, search, and services → Tracking prevention → Choose a level.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Learn about tracking prevention",
+      "url": "https://support.microsoft.com/en-us/edge/learn-about-tracking-prevention-in-microsoft-edge"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

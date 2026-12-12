@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-find-all-unread-messages-in-gmail",
+  "directAnswer": "Search for is:unread in Gmail, or use in:inbox is:unread to limit the results to the inbox.",
+  "summary": "This also surfaces unread messages that have slipped down a long inbox.",
+  "sections": [
+    {
+      "id": "use-results-before-marking-as-read",
+      "heading": "Use results before marking as read",
+      "body": "Review the selection first. Search can match unread conversations from more than one label."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Run the search",
+      "detail": "Type the operator into the search bar and press Enter."
+    },
+    {
+      "title": "Narrow the results",
+      "detail": "Use in:inbox to focus on active mail. Add a date condition such as older_than:7d to find items you missed last week."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-find-all-unread-messages-in-gmail/cover.webp",
+      "alt": "Find unread mail. Search Gmail → Type is:unread → Narrow if needed.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Gmail search operators",
+      "url": "https://support.google.com/mail/answer/7190"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

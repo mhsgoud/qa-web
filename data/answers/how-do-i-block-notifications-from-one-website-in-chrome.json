@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-block-notifications-from-one-website-in-chrome",
+  "directAnswer": "Open the website, click the Site information icon by the address, then set Notifications to Block in Site settings.",
+  "summary": "This targets a website that keeps sending banners without changing your notification preferences for other sites.",
+  "sections": [
+    {
+      "id": "review-all-allowed-websites",
+      "heading": "Review all allowed websites",
+      "body": "Use Settings → Privacy and security → Site settings → Notifications to see which sites can send notifications."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the site's controls",
+      "detail": "On that website, click the sliders icon beside the address and open Site settings if needed."
+    },
+    {
+      "title": "Block Notifications",
+      "detail": "Set Notifications to Block and reload the page if Chrome asks."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-block-notifications-from-one-website-in-chrome/cover.webp",
+      "alt": "Block website notifications. Open the website → Site information → Notifications → Block.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Change site settings permissions",
+      "url": "https://support.google.com/chrome/answer/114662"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

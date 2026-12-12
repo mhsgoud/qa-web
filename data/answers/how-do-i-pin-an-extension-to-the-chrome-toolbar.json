@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-pin-an-extension-to-the-chrome-toolbar",
+  "directAnswer": "Click the puzzle-piece Extensions button and use the pin beside the extension you want on the toolbar.",
+  "summary": "Pinning makes an installed extension available in one click.",
+  "sections": [
+    {
+      "id": "tidy-the-toolbar-later",
+      "heading": "Tidy the toolbar later",
+      "body": "Click the pin again to hide the icon. The installed extension can remain enabled."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the menu",
+      "detail": "Select Extensions near the address bar. Find the extension in the list."
+    },
+    {
+      "title": "Pin it",
+      "detail": "Click the pin beside the extension and check that its icon appears next to the address bar."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-pin-an-extension-to-the-chrome-toolbar/cover.webp",
+      "alt": "Pin an extension button. Open Extensions → Find the extension → Click its pin.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Install and manage extensions",
+      "url": "https://support.google.com/chrome/answer/2664769"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

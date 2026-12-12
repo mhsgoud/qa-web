@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-share-only-free-busy-time-in-google-calendar",
+  "directAnswer": "Share the calendar with the intended person and select See only free/busy (hide details).",
+  "summary": "They can see which times you are available without seeing event titles or descriptions from that access grant.",
+  "sections": [
+    {
+      "id": "review-other-access-routes",
+      "heading": "Review other access routes",
+      "body": "Organization or public sharing settings can also affect what viewers see. Check the calendar's other permissions before relying on this one choice."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open sharing settings",
+      "detail": "In Settings, select the calendar you own. Find the section for sharing with specific people or groups."
+    },
+    {
+      "title": "Choose the access level",
+      "detail": "Add the recipient and select the free/busy permission before sending."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-share-only-free-busy-time-in-google-calendar/cover.webp",
+      "alt": "Share availability only. Calendar settings → Share with people → See only free/busy.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Share a calendar with someone",
+      "url": "https://support.google.com/calendar/answer/37082"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

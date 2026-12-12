@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-make-a-google-doc-available-offline-in-drive",
+  "directAnswer": "Enable offline access on your computer, then right-click the document and choose Make available offline.",
+  "summary": "Set it up while connected, before leaving for a trip or working without Wi-Fi.",
+  "sections": [
+    {
+      "id": "test-before-relying-on-it",
+      "heading": "Test before relying on it",
+      "body": "Check the offline indicator or try reopening the marked file while temporarily disconnected."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Enable the browser feature",
+      "detail": "In a supported browser, turn on Offline in Drive settings. Install the offline extension if Google asks."
+    },
+    {
+      "title": "Mark the file",
+      "detail": "Right-click the document and turn on Make available offline. Let Drive finish preparing it before disconnecting."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-make-a-google-doc-available-offline-in-drive/cover.webp",
+      "alt": "Keep a document for offline work. Enable offline in Drive → Right-click the document → Make available offline.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Use Google Drive files offline",
+      "url": "https://support.google.com/drive/answer/2375012"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

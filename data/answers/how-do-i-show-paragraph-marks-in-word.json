@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-show-paragraph-marks-in-word",
+  "directAnswer": "On the Home tab, click the ¶ button in the Paragraph group.",
+  "summary": "The marks show where spaces, tabs, and paragraph breaks are hiding, which helps explain unexpected gaps.",
+  "sections": [
+    {
+      "id": "if-some-marks-stay-visible",
+      "heading": "If some marks stay visible",
+      "body": "Check Word's display settings. Individual marks can be set to show even when the main button is off."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Show the marks",
+      "detail": "Open the document in desktop Word and select Show/Hide ¶ on the Home tab."
+    },
+    {
+      "title": "Inspect the problem spot",
+      "detail": "Look for extra paragraph marks, tabs, or a page break. Toggle the marks off when you're done."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-show-paragraph-marks-in-word/cover.webp",
+      "alt": "Show formatting marks. Home tab → Paragraph group → Show/Hide ¶.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Show or hide formatting marks in Word",
+      "url": "https://support.microsoft.com/en-us/word/show-or-hide-tab-marks-in-word"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

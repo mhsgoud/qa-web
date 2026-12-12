@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-remove-cookies-for-one-website-in-firefox",
+  "directAnswer": "In Firefox's Privacy & Security settings, open Manage Data, find the domain, and remove its entry.",
+  "summary": "This can resolve a problem on one website while keeping your other sites signed in.",
+  "sections": [
+    {
+      "id": "expect-a-fresh-sign-in",
+      "heading": "Expect a fresh sign-in",
+      "body": "The selected site may forget your login and other stored preferences."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the saved domain",
+      "detail": "Open Cookies and Site Data → Manage Data, then type the site's domain into the search field."
+    },
+    {
+      "title": "Remove and save",
+      "detail": "Select the matching entries, choose Remove Selected, and save the changes. Reload the site."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-remove-cookies-for-one-website-in-firefox/cover.webp",
+      "alt": "Clear data for one site. Privacy & Security → Cookies and Site Data → Manage Data.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mozilla Support – Clear cookies and site data in Firefox",
+      "url": "https://support.mozilla.org/en-US/kb/clear-cookies-and-site-data-firefox"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

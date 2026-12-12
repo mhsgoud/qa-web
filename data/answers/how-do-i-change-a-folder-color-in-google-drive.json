@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-a-folder-color-in-google-drive",
+  "directAnswer": "Right-click the folder and choose a color under Organize.",
+  "summary": "A color can help you spot a current project among similarly named folders.",
+  "sections": [
+    {
+      "id": "color-is-a-personal-cue",
+      "heading": "Color is a personal cue",
+      "body": "Other people may see their own folder colors. Give folders descriptive names so the organization also works without color."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the folder",
+      "detail": "Open its context menu and look for the palette in Organize."
+    },
+    {
+      "title": "Pick a color",
+      "detail": "Select a color you can recognize readily, then return to the parent folder to see the result."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-a-folder-color-in-google-drive/cover.webp",
+      "alt": "Color-code a Drive folder. Right-click a folder → Organize → Choose a color.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Organize files in Google Drive",
+      "url": "https://support.google.com/drive/answer/2375091"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

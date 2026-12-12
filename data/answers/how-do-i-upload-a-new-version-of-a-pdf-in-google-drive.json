@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-upload-a-new-version-of-a-pdf-in-google-drive",
+  "directAnswer": "Right-click the PDF, open Manage versions, and select Upload new version.",
+  "summary": "Updating a PDF this way keeps the same Drive file and link while replacing the version viewers open.",
+  "sections": [
+    {
+      "id": "preserve-a-previous-version-if-needed",
+      "heading": "Preserve a previous version if needed",
+      "body": "In Manage versions, use Keep forever on a version you need to retain. Google Docs files use their own version history."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the file's versions",
+      "detail": "Use the context menu and look under File information for Manage versions."
+    },
+    {
+      "title": "Upload the revision",
+      "detail": "Choose Upload new version and select the corrected PDF. Open the file again to confirm."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-upload-a-new-version-of-a-pdf-in-google-drive/cover.webp",
+      "alt": "Replace a PDF version. Right-click the PDF → Manage versions → Upload new version.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Check activity and file versions",
+      "url": "https://support.google.com/drive/answer/2409045"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

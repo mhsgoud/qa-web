@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-add-numbered-figure-captions-in-word",
+  "directAnswer": "Select the figure, choose References → Insert Caption, and select the Figure label.",
+  "summary": "Word numbers captions as fields, which is useful when your document has moved or added figures.",
+  "sections": [
+    {
+      "id": "after-reordering-figures",
+      "heading": "After reordering figures",
+      "body": "Update the caption fields so the numbers follow the new order. On Windows, select the document and press F9 to update fields."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the caption dialog",
+      "detail": "Select the illustration and choose Insert Caption from References."
+    },
+    {
+      "title": "Choose the label and position",
+      "detail": "Set Figure and choose above or below the selected item. Add a description after the number."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-add-numbered-figure-captions-in-word/cover.webp",
+      "alt": "Add a numbered caption. Select the figure → References → Insert Caption → Choose Figure.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Add, format or delete captions",
+      "url": "https://support.microsoft.com/en-us/word/add-format-or-delete-captions-in-word"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

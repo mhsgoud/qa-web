@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-default-event-reminders-in-google-calendar",
+  "directAnswer": "In Settings, select the calendar and adjust its Event notifications.",
+  "summary": "Use defaults when you want the same lead time, such as a reminder 15 minutes before new work meetings.",
+  "sections": [
+    {
+      "id": "check-a-specific-event-when-it-matters",
+      "heading": "Check a specific event when it matters",
+      "body": "An individual event can use custom notifications instead of the default."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the calendar",
+      "detail": "Open Settings and select the calendar under Settings for my calendars."
+    },
+    {
+      "title": "Change its notifications",
+      "detail": "Under Event notifications, add or adjust the channel and lead time. There is a separate section for all-day events."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-default-event-reminders-in-google-calendar/cover.webp",
+      "alt": "Set default event reminders. Settings → Select a calendar → Event notifications.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Change Calendar notifications",
+      "url": "https://support.google.com/calendar/answer/37242"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

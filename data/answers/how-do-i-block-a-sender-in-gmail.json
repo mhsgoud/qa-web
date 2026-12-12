@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-block-a-sender-in-gmail",
+  "directAnswer": "Open an email from the sender, click More on that message, and choose Block.",
+  "summary": "Future messages Gmail recognizes from this address are sent to Spam.",
+  "sections": [
+    {
+      "id": "new-addresses-are-separate",
+      "heading": "New addresses are separate",
+      "body": "Blocking one address doesn't block all messages that use the same display name. Check the actual sender address."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Block the address",
+      "detail": "Make sure you opened the sender's message. Use the three-dot menu beside the reply button and confirm the block."
+    },
+    {
+      "title": "Undo the block later",
+      "detail": "Use Unblock on a message from the sender or review Filters and Blocked Addresses in Gmail settings."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-block-a-sender-in-gmail/cover.webp",
+      "alt": "Block a sender. Open a message → More → Block sender.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Block an email address",
+      "url": "https://support.google.com/mail/answer/8151"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

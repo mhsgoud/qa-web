@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-automatically-decline-meetings-while-out-of-office-in-google-calendar",
+  "directAnswer": "On a supported account, create an Out of office event and choose which meetings to decline automatically.",
+  "summary": "Use this for leave when you need Calendar to handle invitations that overlap your time away.",
+  "sections": [
+    {
+      "id": "use-an-all-day-event-when-needed",
+      "heading": "Use an all-day event when needed",
+      "body": "Check that the range covers the full days away. If Out of office is not offered, use a busy event and handle replies yourself."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Set the time away",
+      "detail": "Choose Out of office as the event type and check the start and end dates."
+    },
+    {
+      "title": "Choose the decline behavior",
+      "detail": "Choose whether to decline only new meetings or existing and new meetings, then review the message before saving."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-automatically-decline-meetings-while-out-of-office-in-google-calendar/cover.webp",
+      "alt": "Set an out-of-office block. Create an event → Out of office → Choose what to decline.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Set availability and out-of-office time",
+      "url": "https://support.google.com/calendar/answer/7638168?co=GENIE.Platform%3DDesktop&hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

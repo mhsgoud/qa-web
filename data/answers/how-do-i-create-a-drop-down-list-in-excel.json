@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-create-a-drop-down-list-in-excel",
+  "directAnswer": "Select the target cells, open Data Validation, set Allow to List, and choose the source values.",
+  "summary": "This keeps a shared status column consistent, even when several people enter values.",
+  "sections": [
+    {
+      "id": "test-an-allowed-and-an-unexpected-value",
+      "heading": "Test an allowed and an unexpected value",
+      "body": "Check how the error alert behaves. Use a Stop alert if other values should be rejected."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Prepare the source list",
+      "detail": "Put the choices in a short range without empty rows. Select where the dropdown should appear."
+    },
+    {
+      "title": "Create the validation rule",
+      "detail": "In Data → Data Validation, choose List, point Source to your choices, and confirm In-cell dropdown is enabled."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-create-a-drop-down-list-in-excel/cover.webp",
+      "alt": "Create an Excel dropdown. Select the cells → Data → Data Validation → Allow: List.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Create a dropdown list",
+      "url": "https://support.microsoft.com/en-us/excel/get-started/create-a-drop-down-list"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

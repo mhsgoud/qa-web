@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-the-download-folder-in-microsoft-edge",
+  "directAnswer": "In Edge Settings → Downloads, select Change next to Location and pick a destination.",
+  "summary": "Future downloads go to that folder unless Edge is configured to ask each time.",
+  "sections": [
+    {
+      "id": "save-to-a-different-project-each-time",
+      "heading": "Save to a different project each time",
+      "body": "Enable the ask-before-downloading option if you want to choose a destination for each file."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find Downloads in Settings",
+      "detail": "Open Edge's three-dot menu, select Settings, and choose Downloads."
+    },
+    {
+      "title": "Choose the folder",
+      "detail": "Click Change, select the location, then test with a download you can easily find."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-the-download-folder-in-microsoft-edge/cover.webp",
+      "alt": "Set Edge's download folder. Edge Settings → Downloads → Change location.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Find and change where Edge saves downloads",
+      "url": "https://support.microsoft.com/en-us/edge/find-where-your-browser-is-saving-downloads"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

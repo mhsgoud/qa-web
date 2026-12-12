@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-the-default-browser-on-a-pixel",
+  "directAnswer": "Open Settings → Apps → Default apps → Browser app and select the browser you want.",
+  "summary": "Android uses this choice for ordinary web links opened outside a browser.",
+  "sections": [
+    {
+      "id": "some-links-open-an-app-directly",
+      "heading": "Some links open an app directly",
+      "body": "Supported links can open their associated app, and some apps use an in-app browser. Those have separate controls."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Install the browser first",
+      "detail": "Install and open the browser you plan to use if it is not already on your phone."
+    },
+    {
+      "title": "Change the default",
+      "detail": "Open Browser app under Default apps and choose it. Tap a link from another app to check."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-the-default-browser-on-a-pixel/cover.webp",
+      "alt": "Choose a default browser. Settings → Apps → Default apps → Browser app.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Set or clear default apps",
+      "url": "https://support.google.com/pixelphone/answer/6271667"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

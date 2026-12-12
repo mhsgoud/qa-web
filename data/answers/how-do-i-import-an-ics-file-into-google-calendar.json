@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-import-an-ics-file-into-google-calendar",
+  "directAnswer": "In Calendar on a computer, open Settings → Import & export, select the .ics file and the destination calendar, then import.",
+  "summary": "Import copies events from the file at that moment. It does not keep a feed in sync.",
+  "sections": [
+    {
+      "id": "check-the-results",
+      "heading": "Check the results",
+      "body": "Review the dates and time zones of a few events. Importing the same file repeatedly may add unwanted copies."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the destination first",
+      "detail": "Consider creating a separate calendar if you want to check a large import before mixing it with existing events."
+    },
+    {
+      "title": "Import the file",
+      "detail": "Select the .ics file, choose the calendar to add it to, and click Import."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-import-an-ics-file-into-google-calendar/cover.webp",
+      "alt": "Import an ICS calendar. Settings → Import & export → Import into a calendar.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Import events to Google Calendar",
+      "url": "https://support.google.com/calendar/answer/37118"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

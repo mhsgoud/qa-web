@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-export-a-powerpoint-presentation-as-a-pdf",
+  "directAnswer": "On Windows, use File → Export → Create PDF/XPS. On supported Mac versions, choose PDF as the export or save format.",
+  "summary": "The PDF gives recipients a fixed-layout copy to open without PowerPoint.",
+  "sections": [
+    {
+      "id": "look-through-the-finished-file",
+      "heading": "Look through the finished file",
+      "body": "Confirm the first and last pages are correct. Animations and slide transitions become static in a PDF."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose PDF output",
+      "detail": "Open the export dialog and pick PDF. Set the destination and file name."
+    },
+    {
+      "title": "Check the included slides",
+      "detail": "Review options for the slide range and hidden slides if offered, then export."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-export-a-powerpoint-presentation-as-a-pdf/cover.webp",
+      "alt": "Export slides as PDF. File → Export → PDF → Check the range and publish.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Save or convert to PDF in Office desktop apps",
+      "url": "https://support.microsoft.com/en-us/office/collab-files/save-or-convert-to-pdf-or-xps-in-office-desktop-apps"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

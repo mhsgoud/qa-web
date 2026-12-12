@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-reduce-a-powerpoint-files-size-by-compressing-video",
+  "directAnswer": "In PowerPoint for Windows, use File → Info → Compress Media and choose a quality level.",
+  "summary": "This can reduce file size when embedded video or audio takes up most of the deck.",
+  "sections": [
+    {
+      "id": "if-the-command-is-missing",
+      "heading": "If the command is missing",
+      "body": "It may be unavailable in your version, or the presentation may not contain embedded media that can be compressed."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Keep a source copy",
+      "detail": "Save a copy of the presentation before lowering media quality."
+    },
+    {
+      "title": "Run compression",
+      "detail": "Open Compress Media and choose a suitable grade. Check the resulting size and play the clips afterward."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-reduce-a-powerpoint-files-size-by-compressing-video/cover.webp",
+      "alt": "Compress embedded video. File → Info → Compress Media → Choose playback quality.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Compress PowerPoint media files",
+      "url": "https://support.microsoft.com/en-gb/powerpoint/compress-your-media-files"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

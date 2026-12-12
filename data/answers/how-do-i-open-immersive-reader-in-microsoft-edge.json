@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-open-immersive-reader-in-microsoft-edge",
+  "directAnswer": "On a supported page, click the Immersive Reader icon in the Edge address bar.",
+  "summary": "The reader view reduces surrounding page elements and can make article text easier to read.",
+  "sections": [
+    {
+      "id": "if-the-icon-is-missing",
+      "heading": "If the icon is missing",
+      "body": "Some pages don't support this view. Try a standalone article page instead of a site's front page."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Look for the reader icon",
+      "detail": "Open a text-heavy article and check the right side of the address bar."
+    },
+    {
+      "title": "Adjust the reading view",
+      "detail": "Open Immersive Reader and use its text settings to change font size, spacing, or theme."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-open-immersive-reader-in-microsoft-edge/cover.webp",
+      "alt": "Simplify an article view. Open an article → Immersive Reader icon → Set reading options.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Use Immersive Reader and Read aloud",
+      "url": "https://support.microsoft.com/en-us/education/learning-accelerators/use-immersive-reader-in-microsoft-edge"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

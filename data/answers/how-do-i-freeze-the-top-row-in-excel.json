@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-freeze-the-top-row-in-excel",
+  "directAnswer": "Choose View → Freeze Panes → Freeze Top Row.",
+  "summary": "This keeps column names visible while you scroll through a long worksheet.",
+  "sections": [
+    {
+      "id": "when-the-header-is-lower-down",
+      "heading": "When the header is lower down",
+      "body": "Select the row immediately beneath the header and use Freeze Panes. This keeps the rows above the selection in view."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Freeze row 1",
+      "detail": "Open the View tab, choose Freeze Panes, and select Freeze Top Row."
+    },
+    {
+      "title": "Test the view",
+      "detail": "Scroll below the header and check that row 1 stays in place. If you have an older freeze active, unfreeze it first."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-freeze-the-top-row-in-excel/cover.webp",
+      "alt": "Freeze the header row. View tab → Freeze Panes → Freeze Top Row.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Freeze panes to lock rows and columns",
+      "url": "https://support.microsoft.com/en-us/excel/get-started/freeze-panes-to-lock-rows-and-columns"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-make-a-copy-of-a-file-in-google-drive",
+  "directAnswer": "Right-click the file in Drive and choose Make a copy if the option is available.",
+  "summary": "A copy is useful when you want to experiment with a template while keeping the original available.",
+  "sections": [
+    {
+      "id": "copies-and-shortcuts-behave-differently",
+      "heading": "Copies and shortcuts behave differently",
+      "body": "Editing a copy changes that separate file. A shortcut opens the original instead."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Duplicate the file",
+      "detail": "Open its context menu and choose Make a copy. Wait for the duplicate to appear."
+    },
+    {
+      "title": "Rename the copy",
+      "detail": "Give it a clear name and move it to the correct folder. Review the copy's sharing before you send its link."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-make-a-copy-of-a-file-in-google-drive/cover.webp",
+      "alt": "Make a separate copy. Right-click the file → Make a copy → Rename and move it.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Organize files and make copies",
+      "url": "https://support.google.com/drive/answer/2375091"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-the-chrome-download-folder",
+  "directAnswer": "Open Chrome Settings → Downloads and click Change beside Location.",
+  "summary": "This sets the folder Chrome uses for future downloads when it doesn't ask where to save.",
+  "sections": [
+    {
+      "id": "old-files-stay-put",
+      "heading": "Old files stay put",
+      "body": "The change applies to new downloads. Move older files separately if you want to collect them in the same folder."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the Downloads settings",
+      "detail": "Open the three-dot menu, choose Settings, and select Downloads."
+    },
+    {
+      "title": "Set the destination",
+      "detail": "Click Change next to Location and select a folder. Download a small file to confirm the new path."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-the-chrome-download-folder/cover.webp",
+      "alt": "Set Chrome's download folder. Chrome Settings → Downloads → Location → Change.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Download a file and change download settings",
+      "url": "https://support.google.com/chrome/answer/95759"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

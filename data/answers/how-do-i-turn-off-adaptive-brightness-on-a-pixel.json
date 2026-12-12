@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-turn-off-adaptive-brightness-on-a-pixel",
+  "directAnswer": "Open Settings → Display & touch and turn off Adaptive brightness. On some versions the section is called Display.",
+  "summary": "This lets you choose screen brightness manually, which can help if changes are distracting.",
+  "sections": [
+    {
+      "id": "brightness-can-still-change-in-some-conditions",
+      "heading": "Brightness can still change in some conditions",
+      "body": "Battery, high temperature, or a specific app can affect display behavior. Test in another app if the symptom continues."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find Adaptive brightness",
+      "detail": "Open the display settings and locate Adaptive brightness."
+    },
+    {
+      "title": "Set the screen for your location",
+      "detail": "Switch it off, then adjust brightness from Quick Settings. Try the phone in the room where you use it most."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-off-adaptive-brightness-on-a-pixel/cover.webp",
+      "alt": "Set brightness manually. Settings → Display & touch → Adaptive brightness → Off.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Manage Pixel display settings",
+      "url": "https://support.google.com/pixelphone/answer/6111557"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

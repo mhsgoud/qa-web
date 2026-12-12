@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-add-a-signature-to-gmail",
+  "directAnswer": "In Gmail's General settings, create a signature and choose when Gmail should insert it.",
+  "summary": "You can use a full signature for new mail and a shorter one for replies.",
+  "sections": [
+    {
+      "id": "check-on-the-device-you-use",
+      "heading": "Check on the device you use",
+      "body": "Compose a test message in the browser. The Gmail mobile app can have a separate mobile signature."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Create the signature",
+      "detail": "Open See all settings → General and scroll to Signature. Click Create new and enter the text."
+    },
+    {
+      "title": "Assign the defaults",
+      "detail": "Choose a signature for new messages and for replies or forwards, then save changes."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-add-a-signature-to-gmail/cover.webp",
+      "alt": "Set a Gmail signature. Settings → General → Signature → Create new → Choose the defaults.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Create a Gmail signature",
+      "url": "https://support.google.com/mail/answer/8395"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

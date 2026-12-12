@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-show-the-bookmarks-bar-in-chrome",
+  "directAnswer": "Open Chrome's menu and choose Bookmarks and lists → Show bookmarks bar.",
+  "summary": "The bar keeps frequently used links available just below the address field.",
+  "sections": [
+    {
+      "id": "free-up-space-when-necessary",
+      "heading": "Free up space when necessary",
+      "body": "Toggle the bar off using the same menu or shortcut. The bookmarks remain saved."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the bar visible",
+      "detail": "Use the Chrome menu and turn on Show bookmarks bar. The keyboard shortcut is Ctrl + Shift + B on Windows."
+    },
+    {
+      "title": "Move the links you want",
+      "detail": "In the bookmarks manager, use the Bookmarks bar folder to organize the items that appear there."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-show-the-bookmarks-bar-in-chrome/cover.webp",
+      "alt": "Show the bookmarks bar. Chrome menu → Bookmarks and lists → Show bookmarks bar.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Create, find and edit bookmarks",
+      "url": "https://support.google.com/chrome/answer/188842"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

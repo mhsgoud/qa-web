@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-make-a-column-chart-in-google-sheets",
+  "directAnswer": "Select a table with labels and numbers, then choose Insert → Chart and pick Column chart under Setup.",
+  "summary": "Column charts work well when you want to compare totals across a short list of categories.",
+  "sections": [
+    {
+      "id": "if-labels-appear-as-a-second-series",
+      "heading": "If labels appear as a second series",
+      "body": "Review the first row and first column options in the chart editor. Remove any column that shouldn't be plotted."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select the chart data",
+      "detail": "Include the header row and the label column. Choose Insert → Chart."
+    },
+    {
+      "title": "Check the setup",
+      "detail": "Choose Column chart and verify that the label column is on the horizontal axis and the totals are a series."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-make-a-column-chart-in-google-sheets/cover.webp",
+      "alt": "Make a column chart. Select labels and values → Insert → Chart → Choose Column chart.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Add and edit a chart",
+      "url": "https://support.google.com/docs/answer/63824"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

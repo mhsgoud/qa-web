@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-add-a-watermark-in-google-docs",
+  "directAnswer": "In Pages mode, choose Insert → Page elements → Watermark and select an image or text.",
+  "summary": "A faint Draft watermark is useful for a document people may print or download before it is final.",
+  "sections": [
+    {
+      "id": "check-print-preview",
+      "heading": "Check print preview",
+      "body": "A watermark can be less legible on a printer or over a dark image. Preview the exported document before distributing it."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the watermark panel",
+      "detail": "Switch to Pages in File → Page setup if needed. Open Watermark from the Insert menu."
+    },
+    {
+      "title": "Choose the watermark",
+      "detail": "Enter its text or select an image. Adjust the settings until the main text remains easy to read."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-add-a-watermark-in-google-docs/cover.webp",
+      "alt": "Add a page watermark. Insert → Page elements → Watermark → Choose image or text.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Add, edit or remove watermarks",
+      "url": "https://support.google.com/docs/answer/11560109"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-extract-the-first-few-characters-in-google-sheets",
+  "directAnswer": "Use =LEFT(A2,5) to take the first five characters from cell A2.",
+  "summary": "Use this for a fixed-length prefix such as the first part of a reference code.",
+  "sections": [
+    {
+      "id": "if-the-prefix-has-variable-length",
+      "heading": "If the prefix has variable length",
+      "body": "A fixed character count may cut the wrong place. Split the string at its delimiter when there is a consistent one."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the input cell",
+      "detail": "Check an example and count the characters in the prefix you want to keep."
+    },
+    {
+      "title": "Enter and fill the formula",
+      "detail": "Put LEFT in a spare column, adjust the count, then fill it down."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-extract-the-first-few-characters-in-google-sheets/cover.webp",
+      "alt": "Extract a prefix. Pick the source cell → Use LEFT → Set the character count.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Google Sheets function list",
+      "url": "https://support.google.com/docs/table/25273"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

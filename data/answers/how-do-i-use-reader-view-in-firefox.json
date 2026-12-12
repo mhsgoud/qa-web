@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-use-reader-view-in-firefox",
+  "directAnswer": "Click the Reader View icon in Firefox's address bar on a supported article.",
+  "summary": "Reader View strips away much of the surrounding page so you can focus on the text.",
+  "sections": [
+    {
+      "id": "if-the-icon-is-absent",
+      "heading": "If the icon is absent",
+      "body": "That page may not have a layout Reader View can parse. Try the individual article page instead of a list of articles."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open a supported page",
+      "detail": "Find a long article and look for the Reader View icon at the end of the address bar."
+    },
+    {
+      "title": "Make it comfortable to read",
+      "detail": "Open the view and use its font, spacing, and theme controls. Click the icon again to return to the original page."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-use-reader-view-in-firefox/cover.webp",
+      "alt": "Open Firefox Reader View. Open an article → Reader View icon → Adjust the text.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mozilla Support – Use Firefox Reader View",
+      "url": "https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

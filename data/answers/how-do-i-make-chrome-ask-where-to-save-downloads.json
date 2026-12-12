@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-make-chrome-ask-where-to-save-downloads",
+  "directAnswer": "Under Chrome Settings → Downloads, enable Ask where to save each file before downloading.",
+  "summary": "This is useful if each document should go straight into its own project folder.",
+  "sections": [
+    {
+      "id": "when-you-want-quick-downloads-again",
+      "heading": "When you want quick downloads again",
+      "body": "Turn the prompt off. Chrome uses the download location shown on the same settings page."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the setting",
+      "detail": "Choose Downloads from Chrome Settings and locate the prompt option."
+    },
+    {
+      "title": "Enable and test it",
+      "detail": "Switch the prompt on and download a file. Choose a destination in the save dialog."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-make-chrome-ask-where-to-save-downloads/cover.webp",
+      "alt": "Ask where to save files. Chrome Settings → Downloads → Ask where to save.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Download a file and change download settings",
+      "url": "https://support.google.com/chrome/answer/95759"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

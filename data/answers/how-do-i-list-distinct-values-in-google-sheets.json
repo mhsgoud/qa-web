@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-list-distinct-values-in-google-sheets",
+  "directAnswer": "Use =UNIQUE(A2:A) to make a separate list of distinct entries in column A.",
+  "summary": "This is useful for building a category list while leaving the source rows alone.",
+  "sections": [
+    {
+      "id": "if-two-entries-look-identical",
+      "heading": "If two entries look identical",
+      "body": "Check for extra spaces or hidden characters. Trim the source text before comparing if you want spaces ignored."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the input range",
+      "detail": "Start at row 2 if row 1 is the header. Check that the input column has the values you need."
+    },
+    {
+      "title": "Enter the formula away from your data",
+      "detail": "Put it in an empty column and give the result room to expand."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-list-distinct-values-in-google-sheets/cover.webp",
+      "alt": "List distinct entries. Choose the source column → Use UNIQUE → Leave room for results.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Google Sheets function list",
+      "url": "https://support.google.com/docs/table/25273"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

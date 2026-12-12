@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-export-a-word-document-as-a-pdf-with-bookmarks",
+  "directAnswer": "In Word for Windows, export to PDF and enable Create bookmarks using Headings in the export options.",
+  "summary": "PDF bookmarks make sections easier to reach in a long report.",
+  "sections": [
+    {
+      "id": "check-the-finished-pdf",
+      "heading": "Check the finished PDF",
+      "body": "Open the bookmark panel in a PDF reader and try a few links. A print-to-PDF workflow may omit those navigation bookmarks."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Prepare the headings",
+      "detail": "Apply Word heading styles to the document sections you want in the PDF outline."
+    },
+    {
+      "title": "Export with bookmarks",
+      "detail": "Choose File → Export → Create PDF/XPS. Open Options and select Create bookmarks using Headings, then publish the PDF."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-export-a-word-document-as-a-pdf-with-bookmarks/cover.webp",
+      "alt": "Make a PDF with bookmarks. Use heading styles → Export as PDF → Create bookmarks using Headings.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Save or convert to PDF in Office desktop apps",
+      "url": "https://support.microsoft.com/en-us/office/collab-files/save-or-convert-to-pdf-or-xps-in-office-desktop-apps"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

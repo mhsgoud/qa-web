@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-create-an-all-day-event-in-google-calendar",
+  "directAnswer": "Create the event, check All day in the full editor, and choose its date or date range.",
+  "summary": "All-day events appear above the hourly schedule. They work well for birthdays, holidays, and travel days.",
+  "sections": [
+    {
+      "id": "if-the-event-needs-to-block-your-time",
+      "heading": "If the event needs to block your time",
+      "body": "Check its Free or Busy setting. An all-day marker can be visible without blocking appointment availability."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the full editor",
+      "detail": "Click Create or select your date. Use More options if only a small editor opens."
+    },
+    {
+      "title": "Set the dates",
+      "detail": "Check All day, verify the days the event should cover, and save."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-create-an-all-day-event-in-google-calendar/cover.webp",
+      "alt": "Create an all-day event. Create an event → Check All day → Choose the date.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Create a Google Calendar event",
+      "url": "https://support.google.com/calendar/answer/72143"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

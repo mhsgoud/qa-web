@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-open-specific-pages-when-chrome-starts",
+  "directAnswer": "In Chrome Settings → On startup, choose Open a specific page or set of pages and add the URLs.",
+  "summary": "This opens your selected pages when Chrome starts, which is useful for a regular work dashboard.",
+  "sections": [
+    {
+      "id": "check-startup-versus-a-new-tab",
+      "heading": "Check startup versus a new tab",
+      "body": "Close Chrome and start it again to test. The Home button and new tab have separate behavior."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open On startup",
+      "detail": "From the three-dot menu, open Settings and select On startup."
+    },
+    {
+      "title": "Set the pages",
+      "detail": "Choose the specific-pages option and add one or more addresses. Use the current pages option if the right sites are already open."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-open-specific-pages-when-chrome-starts/cover.webp",
+      "alt": "Set startup pages. Chrome Settings → On startup → Open a specific page or set.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Set your homepage and startup page",
+      "url": "https://support.google.com/chrome/answer/95314"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

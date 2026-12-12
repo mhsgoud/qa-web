@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-enable-one-handed-mode-on-a-pixel",
+  "directAnswer": "On a supported Pixel, open Settings → System → Gestures → One-handed mode and enable it.",
+  "summary": "This can bring the top of the screen closer to your thumb on a large phone.",
+  "sections": [
+    {
+      "id": "if-it-doesn-t-activate",
+      "heading": "If it doesn't activate",
+      "body": "Check how the phone is set to navigate and use the gesture demonstration on the settings page."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Turn on the gesture",
+      "detail": "Open One-handed mode and select the behavior that pulls the screen into reach."
+    },
+    {
+      "title": "Try it from the bottom edge",
+      "detail": "Swipe down near the bottom of the screen using the supported gesture navigation behavior."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-enable-one-handed-mode-on-a-pixel/cover.webp",
+      "alt": "Make the top easier to reach. Settings → System → Gestures → One-handed mode.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Use gestures on a Pixel phone",
+      "url": "https://support.google.com/pixelphone/answer/7443425"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

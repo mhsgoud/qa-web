@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-show-multiple-inboxes-in-gmail",
+  "directAnswer": "Open Gmail's gear menu, set Inbox type to Multiple inboxes, and customize the sections.",
+  "summary": "The extra panels can show starred mail, a project label, or another search that you use often.",
+  "sections": [
+    {
+      "id": "keep-the-sections-distinct",
+      "heading": "Keep the sections distinct",
+      "body": "Two searches can match the same email. Use targeted queries if that makes the overall view easier to read."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Enable the inbox type",
+      "detail": "Open Quick settings with the gear and select Multiple inboxes under Inbox type."
+    },
+    {
+      "title": "Set the section queries",
+      "detail": "Customize the layout and give each section a search such as is:starred. Name the sections and save."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-show-multiple-inboxes-in-gmail/cover.webp",
+      "alt": "Show multiple inboxes. Quick settings → Inbox type → Multiple inboxes.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Use multiple inboxes in Gmail",
+      "url": "https://support.google.com/mail/answer/9694882"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

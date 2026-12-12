@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-archive-an-email-in-gmail",
+  "directAnswer": "Select the message and click Archive to take it out of the inbox.",
+  "summary": "The message stays searchable. Archive is useful when you're done with a conversation and may need it again.",
+  "sections": [
+    {
+      "id": "when-a-reply-arrives",
+      "heading": "When a reply arrives",
+      "body": "An archived conversation can return to the inbox when someone replies. Mute is a separate choice for noisy threads."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Archive the message",
+      "detail": "In your inbox, hover over the message and click the Archive icon, or select several messages and use Archive in the toolbar."
+    },
+    {
+      "title": "Bring it back",
+      "detail": "Find it in All Mail or search, then select Move to inbox."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-archive-an-email-in-gmail/cover.webp",
+      "alt": "Archive an email. Select the message → Click Archive → Find it in All Mail.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Archive or mute Gmail messages",
+      "url": "https://support.google.com/mail/answer/6576"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

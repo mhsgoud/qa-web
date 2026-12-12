@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-return-matching-rows-with-filter-in-excel",
+  "directAnswer": "Use =FILTER(A2:C20,C2:C20=\"Open\",\"No matching rows\") to return rows marked Open.",
+  "summary": "The output updates as the data changes in versions of Excel that support dynamic arrays.",
+  "sections": [
+    {
+      "id": "if-you-see-a-spill-error",
+      "heading": "If you see a spill error",
+      "body": "Check for existing values or merged cells in the output area. Move the formula if the destination must stay occupied."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the rows and test",
+      "detail": "Point the first argument to the table data and the include argument to a condition that returns one result per row."
+    },
+    {
+      "title": "Put the output in a clear area",
+      "detail": "Enter the formula outside the source range. Give the result room to spill into adjacent cells."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-return-matching-rows-with-filter-in-excel/cover.webp",
+      "alt": "Return matching rows. Choose the table → Set the include condition → Enter FILTER.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – FILTER function",
+      "url": "https://support.microsoft.com/en-us/excel/functions/filter-function"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

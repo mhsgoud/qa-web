@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-choose-the-default-search-engine-in-microsoft-edge",
+  "directAnswer": "Open Address bar and search in Edge settings and change the search engine used in the address bar.",
+  "summary": "This changes which search site opens when you type words into the browser's address field.",
+  "sections": [
+    {
+      "id": "check-new-tab-search-separately",
+      "heading": "Check new-tab search separately",
+      "body": "Edge can offer a separate setting for searches started from the search box on a new tab."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the address-bar settings",
+      "detail": "Search Edge Settings for Address bar and search, or find it under Privacy, search, and services."
+    },
+    {
+      "title": "Select the provider",
+      "detail": "Pick a search engine and test with a short query typed into the address bar."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-choose-the-default-search-engine-in-microsoft-edge/cover.webp",
+      "alt": "Set Edge address-bar search. Privacy, search, and services → Address bar and search → Choose a search engine.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Change your default search engine",
+      "url": "https://support.microsoft.com/en-us/edge/change-your-default-search-engine-in-microsoft-edge"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

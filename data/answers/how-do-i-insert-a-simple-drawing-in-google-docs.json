@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-insert-a-simple-drawing-in-google-docs",
+  "directAnswer": "Choose Insert → Drawing → New, create the drawing, and click Save and close.",
+  "summary": "This is handy for a simple box-and-arrow explanation inside a document.",
+  "sections": [
+    {
+      "id": "revise-it-later",
+      "heading": "Revise it later",
+      "body": "Select the inserted drawing and click Edit to revisit the shapes. Keep diagram text readable at the final page size."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open a new drawing",
+      "detail": "Place the cursor near the figure and create a drawing from the Insert menu."
+    },
+    {
+      "title": "Draw and insert it",
+      "detail": "Add shapes, lines, and text boxes, then save and close the editor. The drawing appears inline in the document."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-insert-a-simple-drawing-in-google-docs/cover.webp",
+      "alt": "Add a drawing. Insert → Drawing → New → Save and close.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Use drawings and markups",
+      "url": "https://support.google.com/docs/answer/179740"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

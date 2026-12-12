@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-restore-a-deleted-google-calendar-event",
+  "directAnswer": "Open the gear menu in Google Calendar on a computer, choose Trash, and restore the event.",
+  "summary": "Calendar normally keeps deleted events in Trash for 30 days.",
+  "sections": [
+    {
+      "id": "if-you-don-t-see-the-item",
+      "heading": "If you don't see the item",
+      "body": "Check that you have permission to edit that calendar. Restoring an event also doesn't guarantee guests have acted on any new notification."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the right calendar",
+      "detail": "In Trash, select the calendar the event belonged to if you manage more than one."
+    },
+    {
+      "title": "Restore the correct item",
+      "detail": "Check the title and date, then click Restore. Verify it reappears on the calendar."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-restore-a-deleted-google-calendar-event/cover.webp",
+      "alt": "Restore a calendar event. Gear menu → Trash → Restore the event.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Delete or restore an event",
+      "url": "https://support.google.com/calendar/answer/37113"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

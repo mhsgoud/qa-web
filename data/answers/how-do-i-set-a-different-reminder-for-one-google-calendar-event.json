@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-set-a-different-reminder-for-one-google-calendar-event",
+  "directAnswer": "Edit the event and change or add a notification in its details.",
+  "summary": "This is useful for a train or appointment where the normal calendar reminder is too late.",
+  "sections": [
+    {
+      "id": "your-change-is-personal",
+      "heading": "Your change is personal",
+      "body": "Your notification timing doesn't make guests receive the same reminder. Their calendars manage their own alerts."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the event settings",
+      "detail": "Click the event, open Edit, and look for the notification rows."
+    },
+    {
+      "title": "Set the timing",
+      "detail": "Choose a notification or email if offered, then choose how far in advance to receive it and save."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-set-a-different-reminder-for-one-google-calendar-event/cover.webp",
+      "alt": "Set a reminder for one event. Edit the event → Notifications → Choose the lead time.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Change Calendar notifications",
+      "url": "https://support.google.com/calendar/answer/37242"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

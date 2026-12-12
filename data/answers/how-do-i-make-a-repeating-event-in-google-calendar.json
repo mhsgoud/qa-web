@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-make-a-repeating-event-in-google-calendar",
+  "directAnswer": "Edit the event, open Does not repeat, and choose a schedule before saving.",
+  "summary": "Use a recurring event for a class, check-in, or reminder that happens on a regular schedule.",
+  "sections": [
+    {
+      "id": "check-the-next-few-occurrences",
+      "heading": "Check the next few occurrences",
+      "body": "Look at the calendar after saving. Custom weekdays and end dates are easiest to catch in the week or month view."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the repeat menu",
+      "detail": "Create or edit an event in Calendar on a computer. Click Does not repeat next to the date and time options."
+    },
+    {
+      "title": "Choose the interval",
+      "detail": "Pick a preset or use Custom for details such as every other week or an end date. Save the event."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-make-a-repeating-event-in-google-calendar/cover.webp",
+      "alt": "Make an event repeat. Edit an event → Does not repeat → Pick a schedule.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Create a recurring event",
+      "url": "https://support.google.com/calendar/answer/37115"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-show-a-friendly-message-when-an-excel-formula-fails",
+  "directAnswer": "Use IFERROR to show a useful fallback when the result is an error, such as =IFERROR(A2/B2,\"Check the inputs\").",
+  "summary": "A short explanation helps readers spot a missing or invalid input rather than seeing an error code alone.",
+  "sections": [
+    {
+      "id": "avoid-hiding-meaningful-zeros",
+      "heading": "Avoid hiding meaningful zeros",
+      "body": "Returning 0 for every error can change totals. Use a numeric fallback only when that value truly represents the intended result."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Identify the cause first",
+      "detail": "Test the formula without the wrapper on an example that fails."
+    },
+    {
+      "title": "Add a specific fallback",
+      "detail": "Wrap the whole expression in IFERROR. Use a message that points to the problem the reader can check."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-show-a-friendly-message-when-an-excel-formula-fails/cover.webp",
+      "alt": "Handle an Excel formula error. Inspect the error → Wrap the formula in IFERROR → Choose the fallback.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – IFERROR function",
+      "url": "https://support.microsoft.com/en-us/excel/functions/iferror-function"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

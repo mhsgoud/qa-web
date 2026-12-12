@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-make-a-booking-page-with-google-calendar-appointment-schedules",
+  "directAnswer": "Choose Create → Appointment schedule in Calendar, then set the meeting duration, available times, and booking details.",
+  "summary": "The booking page lets people choose from the time slots you offer. Some options depend on the account or plan.",
+  "sections": [
+    {
+      "id": "test-before-sharing-widely",
+      "heading": "Test before sharing widely",
+      "body": "Open the booking link in a separate window to check the visitor's time options and the meeting description."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Define the available slots",
+      "detail": "Create the schedule, name it, and set its duration and available hours."
+    },
+    {
+      "title": "Finish the booking page",
+      "detail": "Check the meeting location and the calendar used for availability. Save it and copy its booking link."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-make-a-booking-page-with-google-calendar-appointment-schedules/cover.webp",
+      "alt": "Create a booking page. Create → Appointment schedule → Set availability.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Create an appointment schedule",
+      "url": "https://support.google.com/calendar/answer/10729749"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-create-a-file-shortcut-in-google-drive",
+  "directAnswer": "Right-click a file or folder in Drive and choose Organize → Add shortcut.",
+  "summary": "A shortcut points to the original. It is useful when the same file belongs in two project folders.",
+  "sections": [
+    {
+      "id": "check-access-separately",
+      "heading": "Check access separately",
+      "body": "A shortcut doesn't grant access to the original. Share the original with the people who need to open it."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the original",
+      "detail": "Find the item you want to reference and open its context menu."
+    },
+    {
+      "title": "Pick a destination",
+      "detail": "Choose Add shortcut, select a folder, and confirm. Look for an arrow on the new icon."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-create-a-file-shortcut-in-google-drive/cover.webp",
+      "alt": "Add a Drive shortcut. Right-click the item → Organize → Add shortcut.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Find files and folders with shortcuts",
+      "url": "https://support.google.com/drive/answer/9700156?co=GENIE.Platform%3DDesktop&hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

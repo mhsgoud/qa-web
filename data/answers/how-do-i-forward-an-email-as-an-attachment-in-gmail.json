@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-forward-an-email-as-an-attachment-in-gmail",
+  "directAnswer": "Select the email, open the toolbar's More menu, and choose Forward as attachment.",
+  "summary": "The recipient gets the original email as an .eml attachment, which keeps it separate from what you write in the new message.",
+  "sections": [
+    {
+      "id": "when-you-only-need-one-sentence",
+      "heading": "When you only need one sentence",
+      "body": "A normal forward may be easier for the recipient to read. The .eml file is useful when they need the original message."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select what to attach",
+      "detail": "In the inbox or search results, check the emails you want to include."
+    },
+    {
+      "title": "Forward as attachment",
+      "detail": "Choose More → Forward as attachment. Check the attached filenames before sending."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-forward-an-email-as-an-attachment-in-gmail/cover.webp",
+      "alt": "Forward the original as a file. Select the message → More → Forward as attachment.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Download and send emails as attachments",
+      "url": "https://support.google.com/mail/answer/9261412"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-stop-guests-from-inviting-others-to-a-google-calendar-event",
+  "directAnswer": "In the event editor, clear Invite others under Guest permissions and save.",
+  "summary": "This helps you control the guest list for a closed meeting.",
+  "sections": [
+    {
+      "id": "review-people-already-on-the-list",
+      "heading": "Review people already on the list",
+      "body": "Changing the permission doesn't remove people already invited. Confirm the guest list before the meeting."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Guest permissions",
+      "detail": "Edit the event you organize. Look below the list of guests for the permission options."
+    },
+    {
+      "title": "Clear Invite others",
+      "detail": "Turn off that option and save. Leave the other permissions set as needed."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-stop-guests-from-inviting-others-to-a-google-calendar-event/cover.webp",
+      "alt": "Limit guest invitations. Edit the event → Guest permissions → Clear Invite others.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Invite people to a Calendar event",
+      "url": "https://support.google.com/calendar/answer/37161"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

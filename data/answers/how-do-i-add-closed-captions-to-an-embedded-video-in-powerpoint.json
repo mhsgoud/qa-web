@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-add-closed-captions-to-an-embedded-video-in-powerpoint",
+  "directAnswer": "Select the embedded video, choose Playback → Insert Captions, and add its .vtt caption file in a supported version.",
+  "summary": "A caption file lets a viewer follow speech or meaningful audio in the clip.",
+  "sections": [
+    {
+      "id": "check-the-exported-or-shared-format",
+      "heading": "Check the exported or shared format",
+      "body": "Caption support can vary with PowerPoint versions and export choices. Test the actual file your audience will receive."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Prepare a caption file",
+      "detail": "Use a timed WebVTT file that matches the exact version of the video in the deck."
+    },
+    {
+      "title": "Attach it to the video",
+      "detail": "Select the video and open Insert Captions on the Playback tab. Choose the file and test playback."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-add-closed-captions-to-an-embedded-video-in-powerpoint/cover.webp",
+      "alt": "Add video captions. Select the embedded video → Playback → Insert Captions → Choose the WebVTT file.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Add closed captions to media",
+      "url": "https://support.microsoft.com/en-gb/powerpoint/add-closed-captions-or-subtitles-to-media-in-powerpoint"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

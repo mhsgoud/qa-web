@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-add-a-word-to-the-google-docs-dictionary",
+  "directAnswer": "Right-click an underlined word in Google Docs and choose Add to dictionary when the spelling is correct.",
+  "summary": "Use this for names and technical terms you write often, so Docs stops flagging them as mistakes.",
+  "sections": [
+    {
+      "id": "remove-a-mistaken-entry",
+      "heading": "Remove a mistaken entry",
+      "body": "Open Tools → Spelling and grammar → Personal dictionary, then delete the incorrect word."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Verify the spelling first",
+      "detail": "Check the capitalization and spelling of the word you plan to keep."
+    },
+    {
+      "title": "Add it",
+      "detail": "Open the spelling suggestion menu on the word and choose Add to dictionary."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-add-a-word-to-the-google-docs-dictionary/cover.webp",
+      "alt": "Add a custom spelling. Right-click the underlined word → Add to dictionary → Verify spelling.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Check spelling and grammar in Google Docs",
+      "url": "https://support.google.com/docs/answer/57859"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

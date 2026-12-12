@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-embed-fonts-in-a-powerpoint-file",
+  "directAnswer": "In PowerPoint for Windows, open File → Options → Save and enable Embed fonts in the file.",
+  "summary": "Embedding eligible fonts can preserve appearance when someone opens the deck on a computer that lacks those fonts.",
+  "sections": [
+    {
+      "id": "test-on-another-machine",
+      "heading": "Test on another machine",
+      "body": "Some font licenses or formats prevent embedding. Check the deck before relying on an unusual font."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the font setting",
+      "detail": "In the Save options, look for Preserve fidelity when sharing this presentation."
+    },
+    {
+      "title": "Choose how much to embed",
+      "detail": "Embed only the characters used for a smaller file, or embed all characters if recipients need to edit with the same fonts."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-embed-fonts-in-a-powerpoint-file/cover.webp",
+      "alt": "Embed presentation fonts. File → Options → Save → Embed fonts in the file.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Embed custom fonts",
+      "url": "https://support.microsoft.com/en-gb/office/fonts/benefits-of-embedding-custom-fonts"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

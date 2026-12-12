@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-hide-the-page-number-on-the-first-page-in-word",
+  "directAnswer": "Open the numbered header or footer and enable Different First Page.",
+  "summary": "This gives a cover page a separate header or footer so its visible number can be removed.",
+  "sections": [
+    {
+      "id": "check-what-number-page-two-shows",
+      "heading": "Check what number page two shows",
+      "body": "Hiding the first number and restarting at 1 are different changes. Use page-number formatting or a section break for a numbering restart."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the header or footer",
+      "detail": "Double-click where the page number appears. Select Different First Page on the Header & Footer tab."
+    },
+    {
+      "title": "Check the first page",
+      "detail": "Remove the number from the first-page header or footer if one remains, and check that later pages still show numbering."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-hide-the-page-number-on-the-first-page-in-word/cover.webp",
+      "alt": "Hide the cover page number. Open the header or footer → Different First Page → Check page two.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Start page numbering later",
+      "url": "https://support.microsoft.com/en-us/word/start-page-numbering-later-in-your-document"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-align-shapes-in-powerpoint",
+  "directAnswer": "Select the shapes, open Align from the formatting or Arrange menu, and choose a shared edge or center.",
+  "summary": "Alignment makes a row of cards feel orderly without nudging each shape by eye.",
+  "sections": [
+    {
+      "id": "check-grouped-objects",
+      "heading": "Check grouped objects",
+      "body": "A group aligns as one object. Ungroup it first if you need to line up the individual elements inside it."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select all the objects",
+      "detail": "Hold Shift and click the shapes you want to align."
+    },
+    {
+      "title": "Choose the reference and edge",
+      "detail": "In Align, check Align Selected Objects or Align to Slide. Select an option such as Align Top."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-align-shapes-in-powerpoint/cover.webp",
+      "alt": "Align slide objects. Select the objects → Arrange → Align → Choose an edge.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Align or arrange objects",
+      "url": "https://support.microsoft.com/en-us/office/graphics-visuals/align-or-arrange-objects"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

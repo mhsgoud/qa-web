@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-show-a-second-time-zone-in-google-calendar",
+  "directAnswer": "In Calendar settings, enable Display secondary time zone and choose a second zone.",
+  "summary": "Seeing two time columns helps when you regularly plan meetings with people in another country.",
+  "sections": [
+    {
+      "id": "check-a-time-based-view",
+      "heading": "Check a time-based view",
+      "body": "Use Day or Week view to see the second scale beside the main one."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the time zone controls",
+      "detail": "Use the gear to open Settings and find Time zone in General."
+    },
+    {
+      "title": "Choose the secondary zone",
+      "detail": "Enable the second zone, select it, and give both zones labels you recognize if desired."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-show-a-second-time-zone-in-google-calendar/cover.webp",
+      "alt": "Show a second time zone. Settings → Time zone → Display secondary time zone.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Use time zones in Google Calendar",
+      "url": "https://support.google.com/calendar/answer/37064"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

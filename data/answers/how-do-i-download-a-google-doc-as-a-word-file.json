@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-download-a-google-doc-as-a-word-file",
+  "directAnswer": "Choose File → Download → Microsoft Word (.docx).",
+  "summary": "This saves a Word copy to your computer. The Google Doc stays available in Drive.",
+  "sections": [
+    {
+      "id": "check-layout-before-handing-it-off",
+      "heading": "Check layout before handing it off",
+      "body": "Review page breaks, fonts, and tables. Complex layouts may need a small adjustment after conversion."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Export the document",
+      "detail": "Open the document in a desktop browser and select the Word format from Download."
+    },
+    {
+      "title": "Open the downloaded copy",
+      "detail": "Find the .docx in your browser's download location. Open it in Word or another compatible editor."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-download-a-google-doc-as-a-word-file/cover.webp",
+      "alt": "Download as Word. File → Download → Microsoft Word (.docx).",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Create, view or download a file",
+      "url": "https://support.google.com/docs/answer/49114"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-find-the-last-day-of-a-month-in-google-sheets",
+  "directAnswer": "Use =EOMONTH(A2,0) to return the last day of the month containing A2.",
+  "summary": "A month offset of 1 gives the end of the following month, which is handy for reporting deadlines.",
+  "sections": [
+    {
+      "id": "if-the-answer-looks-like-a-number",
+      "heading": "If the answer looks like a number",
+      "body": "Format the result as a date. Sheets stores dates internally as numeric values."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Check the starting value",
+      "detail": "Enter a date in A2 that Sheets recognizes as a date. Avoid relying on an ambiguous text date."
+    },
+    {
+      "title": "Choose the offset",
+      "detail": "Use 0 for the same month, 1 for the next month, or -1 for the previous one."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-find-the-last-day-of-a-month-in-google-sheets/cover.webp",
+      "alt": "Find month-end dates. Use a real date → Enter EOMONTH → Format as a date.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Google Sheets function list",
+      "url": "https://support.google.com/docs/table/25273"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

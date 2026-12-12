@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-make-a-mini-chart-in-a-cell-in-google-sheets",
+  "directAnswer": "Enter =SPARKLINE(B2:G2) to draw a tiny line chart from the numbers in that row.",
+  "summary": "This works well for showing several monthly trends side by side in a report.",
+  "sections": [
+    {
+      "id": "use-it-as-a-trend-cue",
+      "heading": "Use it as a trend cue",
+      "body": "Include the values or a full chart when someone needs to read exact quantities from the report."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select the values to plot",
+      "detail": "Use a row of comparable measures, such as monthly counts, in chronological order."
+    },
+    {
+      "title": "Add the indicator",
+      "detail": "Place the formula in a separate cell and increase the column width if the line is too compressed."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-make-a-mini-chart-in-a-cell-in-google-sheets/cover.webp",
+      "alt": "Put a chart inside a cell. Choose numeric cells → Enter SPARKLINE → Check the trend.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – SPARKLINE function",
+      "url": "https://support.google.com/docs/answer/3093289"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

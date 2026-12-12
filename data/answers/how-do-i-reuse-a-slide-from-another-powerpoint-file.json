@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-reuse-a-slide-from-another-powerpoint-file",
+  "directAnswer": "In desktop PowerPoint, open New Slide → Reuse Slides, choose a local PowerPoint file, and insert the slide you need.",
+  "summary": "This lets you bring a slide into the current deck without opening both presentations side by side.",
+  "sections": [
+    {
+      "id": "review-after-insertion",
+      "heading": "Review after insertion",
+      "body": "Check fonts and slide dimensions. If the source is online, download a copy first. Reuse Slides now imports from local files."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the insertion point",
+      "detail": "Select the slide that should precede the imported one."
+    },
+    {
+      "title": "Pick the source and slide",
+      "detail": "In Reuse Slides, open the local copy of the other deck and choose the slide. Set Keep source formatting if you want its original theme."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-reuse-a-slide-from-another-powerpoint-file/cover.webp",
+      "alt": "Reuse a slide. Open the target deck → New Slide → Reuse Slides → Choose the source slide.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Reuse slides from another presentation",
+      "url": "https://support.microsoft.com/en-us/powerpoint/reuse-import-slides-from-another-presentation"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

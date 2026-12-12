@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-find-large-emails-in-gmail",
+  "directAnswer": "Search Gmail for larger:10M to find messages larger than about 10 MB.",
+  "summary": "This gives you a starting point when you want to review large attachments or reclaim storage.",
+  "sections": [
+    {
+      "id": "storage-changes-after-permanent-deletion",
+      "heading": "Storage changes after permanent deletion",
+      "body": "Deleted messages go into Trash. Empty only what you mean to remove permanently when you need the space immediately."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Start with a threshold",
+      "detail": "Enter larger:10M. Use a smaller value if there are few results, or add older_than:1y to find older mail."
+    },
+    {
+      "title": "Review the contents",
+      "detail": "Open each candidate and save any document you still need before deleting the message."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-find-large-emails-in-gmail/cover.webp",
+      "alt": "Find mail using the most space. Search Gmail → Type larger:10M → Review the results.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Gmail search operators",
+      "url": "https://support.google.com/mail/answer/7190"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

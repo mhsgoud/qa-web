@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-hide-a-calendar-in-google-calendar",
+  "directAnswer": "Clear the checkbox beside the calendar name in the sidebar to hide its events from your view.",
+  "summary": "This is handy when personal, project, and holiday calendars make the same week hard to read.",
+  "sections": [
+    {
+      "id": "if-you-want-to-unsubscribe-instead",
+      "heading": "If you want to unsubscribe instead",
+      "body": "Use that calendar's settings. Hiding the events only changes what you see in the current calendar view."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the source calendar",
+      "detail": "Look under My calendars or Other calendars. Match the color to the events you want to hide."
+    },
+    {
+      "title": "Toggle its visibility",
+      "detail": "Click its checkbox once. Turn it back on whenever you need to see the events again."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-hide-a-calendar-in-google-calendar/cover.webp",
+      "alt": "Hide a calendar's events. Find the calendar in the sidebar → Clear its checkbox → Check the calendar view.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Hide or remove a calendar",
+      "url": "https://support.google.com/calendar/answer/37188"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

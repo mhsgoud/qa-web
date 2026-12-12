@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-turn-on-https-only-mode-in-firefox",
+  "directAnswer": "In Firefox Settings → Privacy & Security, enable HTTPS-Only Mode for the windows where you want it.",
+  "summary": "Firefox attempts to use an encrypted HTTPS connection when you open a site.",
+  "sections": [
+    {
+      "id": "if-you-see-a-warning",
+      "heading": "If you see a warning",
+      "body": "Check the address and look for the website's secure page before entering information. Some older sites have no HTTPS version."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the mode",
+      "detail": "Scroll to HTTPS-Only Mode in Privacy & Security."
+    },
+    {
+      "title": "Choose the scope",
+      "detail": "Enable it in all windows or in private windows only, depending on the options shown."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-on-https-only-mode-in-firefox/cover.webp",
+      "alt": "Enable HTTPS-Only Mode. Settings → Privacy & Security → HTTPS-Only Mode → Choose where to enable it.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mozilla Support – HTTPS-Only Mode in Firefox",
+      "url": "https://support.mozilla.org/en-US/kb/https-only-prefs"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

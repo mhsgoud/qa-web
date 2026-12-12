@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-export-a-google-calendar-as-an-ics-file",
+  "directAnswer": "On a computer, open the settings for the calendar and choose Export calendar if you have the required permission.",
+  "summary": "Calendar may download the ICS file inside a ZIP archive. The exported file is a snapshot of events.",
+  "sections": [
+    {
+      "id": "if-export-is-unavailable",
+      "heading": "If Export is unavailable",
+      "body": "You may lack the necessary permission, or a work or school administrator may have disabled exporting."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the calendar you need",
+      "detail": "Open Settings and select the calendar under Settings for my calendars."
+    },
+    {
+      "title": "Download and inspect it",
+      "detail": "Click Export calendar and locate the download. Extract the archive if it contains the .ics file."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-export-a-google-calendar-as-an-ics-file/cover.webp",
+      "alt": "Export a calendar. Calendar settings → Select your calendar → Export calendar.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Export events from Google Calendar",
+      "url": "https://support.google.com/calendar/answer/37111"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

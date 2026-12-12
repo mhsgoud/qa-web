@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-find-email-with-a-pdf-attachment-in-gmail",
+  "directAnswer": "Use filename:pdf in Gmail search and add a sender, date, or keyword to narrow it down.",
+  "summary": "If you remember the file type but not the subject, this is quicker than opening messages one by one.",
+  "sections": [
+    {
+      "id": "for-a-file-linked-from-drive",
+      "heading": "For a file linked from Drive",
+      "body": "Search for the filename as normal text too. A Drive link in the message may not be a traditional PDF attachment."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Search for the file type",
+      "detail": "Enter filename:pdf and press Enter. To use a known filename, try its distinctive words with the filename operator."
+    },
+    {
+      "title": "Add context",
+      "detail": "Include the sender using from: or a date with after: to make the result easier to scan."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-find-email-with-a-pdf-attachment-in-gmail/cover.webp",
+      "alt": "Find PDF attachments. Search Gmail → Type filename:pdf → Add a sender or date.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Gmail search operators",
+      "url": "https://support.google.com/mail/answer/7190"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

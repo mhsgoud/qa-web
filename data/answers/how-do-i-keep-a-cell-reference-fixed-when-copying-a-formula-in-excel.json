@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-keep-a-cell-reference-fixed-when-copying-a-formula-in-excel",
+  "directAnswer": "Use dollar signs in a reference such as $B$1 to keep that cell fixed when you copy a formula.",
+  "summary": "For example, =$B$1*A2 uses the same multiplier in B1 for each row and lets the quantity reference move.",
+  "sections": [
+    {
+      "id": "use-the-reference-shortcut-on-windows",
+      "heading": "Use the reference shortcut on Windows",
+      "body": "While editing a reference, F4 cycles through the available relative, absolute, and mixed forms."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Fix the part that should stay",
+      "detail": "Use $B$1 to lock both parts, B$1 to lock the row, or $B1 to lock the column."
+    },
+    {
+      "title": "Copy a test formula",
+      "detail": "Fill it into the next row or column and compare both references in the formula bar."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-keep-a-cell-reference-fixed-when-copying-a-formula-in-excel/cover.webp",
+      "alt": "Lock a cell reference. Edit the formula → Add dollar signs → Copy and check.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Relative and absolute references",
+      "url": "https://support.microsoft.com/en-us/excel/switch-between-relative-and-absolute-references"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

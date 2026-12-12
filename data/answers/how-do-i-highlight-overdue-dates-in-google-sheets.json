@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-highlight-overdue-dates-in-google-sheets",
+  "directAnswer": "For due dates in A2:A100, use the custom rule =AND(ISNUMBER(A2),A2<TODAY()).",
+  "summary": "This highlights real date values before today and leaves blank cells alone.",
+  "sections": [
+    {
+      "id": "if-today-s-items-should-also-be-flagged",
+      "heading": "If today's items should also be flagged",
+      "body": "Use less than or equal to today instead. Check imported text dates if an expected row doesn't get highlighted."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Create the custom rule",
+      "detail": "Select the due-date range and open Format → Conditional formatting. Choose Custom formula is."
+    },
+    {
+      "title": "Enter the comparison",
+      "detail": "Paste the formula and choose a fill. Change A2 if your selection begins on a different row or column."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-highlight-overdue-dates-in-google-sheets/cover.webp",
+      "alt": "Mark dates that are overdue. Select the due dates → Conditional formatting → Compare with TODAY.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Use conditional formatting rules",
+      "url": "https://support.google.com/docs/answer/78413"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

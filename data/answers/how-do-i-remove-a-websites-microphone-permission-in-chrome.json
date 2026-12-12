@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-remove-a-websites-microphone-permission-in-chrome",
+  "directAnswer": "Open the site's settings from the address bar and change Microphone to Ask or Block.",
+  "summary": "This is useful after a site no longer needs access to your microphone.",
+  "sections": [
+    {
+      "id": "check-a-second-permission-layer",
+      "heading": "Check a second permission layer",
+      "body": "If your goal is to troubleshoot a call, the computer's operating system can also control whether Chrome may use the microphone."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Site settings",
+      "detail": "Click the site information control next to the address and open Site settings."
+    },
+    {
+      "title": "Choose what should happen next time",
+      "detail": "Use Ask to let the site request access again, or Block to deny it for that site."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-remove-a-websites-microphone-permission-in-chrome/cover.webp",
+      "alt": "Reset site microphone access. Open the website → Site settings → Microphone → Ask or Block.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Change site settings permissions",
+      "url": "https://support.google.com/chrome/answer/114662"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

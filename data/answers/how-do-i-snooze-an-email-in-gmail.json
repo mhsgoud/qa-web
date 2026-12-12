@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-snooze-an-email-in-gmail",
+  "directAnswer": "Click the clock-shaped Snooze button and select when the message should return.",
+  "summary": "Use Snooze when you can deal with an email later and want it to come back on its own.",
+  "sections": [
+    {
+      "id": "put-it-back-early",
+      "heading": "Put it back early",
+      "body": "Open it under Snoozed and choose Unsnooze. It returns to the inbox immediately."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Set a time",
+      "detail": "Hover over a message or open it, then use Snooze. Pick a suggested time or choose a custom date and time."
+    },
+    {
+      "title": "See pending messages",
+      "detail": "Open Snoozed from the sidebar. If the date is wrong, open the email and change or cancel its snooze."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-snooze-an-email-in-gmail/cover.webp",
+      "alt": "Snooze an email. Select a message → Snooze → Pick a return time.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Snooze emails until later",
+      "url": "https://support.google.com/mail/answer/7622010"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

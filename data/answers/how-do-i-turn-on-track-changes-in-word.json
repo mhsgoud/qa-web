@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-turn-on-track-changes-in-word",
+  "directAnswer": "Open Review → Track Changes and turn it on for the scope you need.",
+  "summary": "The document records insertions and deletions so a reviewer can accept or reject them later.",
+  "sections": [
+    {
+      "id": "turning-tracking-off-preserves-pending-changes",
+      "heading": "Turning tracking off preserves pending changes",
+      "body": "Review and resolve existing changes separately when you are ready for a clean copy."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Enable tracking",
+      "detail": "Choose Track Changes on the Review tab. In versions that offer it, select For Everyone or Just Mine as appropriate."
+    },
+    {
+      "title": "Check with a small edit",
+      "detail": "Make a short change and choose All Markup if you can't see it."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-on-track-changes-in-word/cover.webp",
+      "alt": "Track document edits. Review tab → Track Changes → Choose the tracking scope.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Track changes in Word",
+      "url": "https://support.microsoft.com/en-us/word/training/track-changes-in-word"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

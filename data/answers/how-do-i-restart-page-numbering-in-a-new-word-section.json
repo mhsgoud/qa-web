@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-restart-page-numbering-in-a-new-word-section",
+  "directAnswer": "Add a section break before the new part, then choose Page Number → Format Page Numbers and set Start at to 1 in that section.",
+  "summary": "This is useful for starting the main report at page 1 after front matter.",
+  "sections": [
+    {
+      "id": "unlink-the-header-or-footer-if-it-needs-separate-content",
+      "heading": "Unlink the header or footer if it needs separate content",
+      "body": "Use Link to Previous for that header or footer and check the previous section before changing visible number fields."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Create the section",
+      "detail": "Use Layout → Breaks → Next Page under Section Breaks before the first page of the new part."
+    },
+    {
+      "title": "Set the start number",
+      "detail": "Open the header or footer in the new section. Open Format Page Numbers and select Start at with the desired value."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-restart-page-numbering-in-a-new-word-section/cover.webp",
+      "alt": "Restart page numbering. Add a section break → Format Page Numbers → Start at 1.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Start page numbering later",
+      "url": "https://support.microsoft.com/en-us/word/start-page-numbering-later-in-your-document"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

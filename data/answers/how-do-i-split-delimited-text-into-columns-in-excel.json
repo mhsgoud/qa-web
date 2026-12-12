@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-split-delimited-text-into-columns-in-excel",
+  "directAnswer": "Select one source column, choose Data → Text to Columns, and use Delimited with the right separator.",
+  "summary": "This can separate a column such as City, Country into its component fields.",
+  "sections": [
+    {
+      "id": "preserve-codes-as-text",
+      "heading": "Preserve codes as text",
+      "body": "For fields such as postal codes, choose Text as the column data format in the final wizard step if the leading zeros matter."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make room for split values",
+      "detail": "Keep the columns to the right clear or choose a separate destination."
+    },
+    {
+      "title": "Set the delimiter",
+      "detail": "In the wizard, choose Delimited and select a comma, tab, or other delimiter. Review the preview before finishing."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-split-delimited-text-into-columns-in-excel/cover.webp",
+      "alt": "Split text in Excel. Select the source column → Data → Text to Columns → Choose the delimiter.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Split cell contents into columns",
+      "url": "https://support.microsoft.com/en-us/excel/distribute-the-contents-of-a-cell-into-adjacent-columns"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

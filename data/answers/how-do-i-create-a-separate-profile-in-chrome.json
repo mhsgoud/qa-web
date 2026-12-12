@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-create-a-separate-profile-in-chrome",
+  "directAnswer": "Click Chrome's profile icon, choose Add profile, and follow the setup.",
+  "summary": "A profile can keep work and personal browsing, bookmarks, and extensions in separate browser windows.",
+  "sections": [
+    {
+      "id": "profiles-organize-one-computer",
+      "heading": "Profiles organize one computer",
+      "body": "Use operating-system accounts when different people need separate access to the computer itself."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Start a new profile",
+      "detail": "Click the profile icon and choose the add option. Continue with or without signing in as appropriate."
+    },
+    {
+      "title": "Check the active profile",
+      "detail": "Give it a clear name or color. Look at the profile icon before adding a bookmark or signing into a service."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-create-a-separate-profile-in-chrome/cover.webp",
+      "alt": "Create a Chrome profile. Select the profile icon → Add profile → Choose a name.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Use Chrome with different profiles",
+      "url": "https://support.google.com/chrome/answer/2364824"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

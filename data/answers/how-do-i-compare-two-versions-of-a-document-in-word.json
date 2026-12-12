@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-compare-two-versions-of-a-document-in-word",
+  "directAnswer": "In Word, choose Review → Compare → Compare, then select the original and revised files.",
+  "summary": "Word can make a comparison document showing the differences as revisions.",
+  "sections": [
+    {
+      "id": "check-the-direction",
+      "heading": "Check the direction",
+      "body": "Additions and deletions depend on which file is original. Swap the inputs if the changes appear reversed."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the baseline",
+      "detail": "In the Compare dialog, pick the earlier file as Original document and the newer copy as Revised document."
+    },
+    {
+      "title": "Create the comparison",
+      "detail": "Choose the options that matter to your review, such as text and formatting. Show changes in a new document to preserve both files."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-compare-two-versions-of-a-document-in-word/cover.webp",
+      "alt": "Compare document versions. Review tab → Compare → Pick original and revised.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Compare two versions of a document",
+      "url": "https://support.microsoft.com/en-us/word/compare-and-merge-two-versions-of-a-document"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

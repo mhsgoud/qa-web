@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-star-a-file-in-google-drive",
+  "directAnswer": "In Drive, right-click the file and choose Organize → Add to starred.",
+  "summary": "Starring gives you a quick link without moving the file or changing its permissions.",
+  "sections": [
+    {
+      "id": "keep-the-list-short",
+      "heading": "Keep the list short",
+      "body": "Use Remove from starred on items you no longer need quick access to."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Add the star",
+      "detail": "Find the file you revisit often. Choose Add to starred in its Organize menu."
+    },
+    {
+      "title": "Open it from Starred",
+      "detail": "Click Starred in the sidebar and find the item there, even if its folder is several levels deep."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-star-a-file-in-google-drive/cover.webp",
+      "alt": "Star a file. Right-click the file → Organize → Add to starred.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Organize files in Google Drive",
+      "url": "https://support.google.com/drive/answer/2375091"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

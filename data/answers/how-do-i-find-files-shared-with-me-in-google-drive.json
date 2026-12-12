@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-find-files-shared-with-me-in-google-drive",
+  "directAnswer": "Select Shared with me in Drive's sidebar to see files other people shared with your account.",
+  "summary": "Open it when you remember who sent a file but don't remember where you saved the link.",
+  "sections": [
+    {
+      "id": "check-your-account-if-a-file-is-missing",
+      "heading": "Check your account if a file is missing",
+      "body": "A file sent to your work address will not appear in the shared list of your personal account."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the shared list",
+      "detail": "On a computer, click Shared with me. Check the owner or sharing details beside candidate files."
+    },
+    {
+      "title": "Organize a reference",
+      "detail": "If you use the file regularly, add a shortcut to a folder in My Drive."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-find-files-shared-with-me-in-google-drive/cover.webp",
+      "alt": "Find shared files. Drive sidebar → Shared with me → Search or add a shortcut.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Find files shared with you in Google Drive",
+      "url": "https://support.google.com/drive/answer/2375057"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

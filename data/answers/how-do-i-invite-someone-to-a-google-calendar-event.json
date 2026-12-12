@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-invite-someone-to-a-google-calendar-event",
+  "directAnswer": "Open the event editor, enter the person's email address under Add guests, then save and send the invitation.",
+  "summary": "The person can respond from their email or calendar invitation.",
+  "sections": [
+    {
+      "id": "if-you-add-a-guest-to-a-recurring-meeting",
+      "heading": "If you add a guest to a recurring meeting",
+      "body": "Confirm whether they should get only this instance or the whole series before saving."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the right address",
+      "detail": "Type the email under Add guests. Select the matching account from the suggestions."
+    },
+    {
+      "title": "Send the invite",
+      "detail": "Save the event and choose Send if asked. Check the guest list afterward."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-invite-someone-to-a-google-calendar-event/cover.webp",
+      "alt": "Invite a guest. Edit the event → Add guests → Save and send.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Invite people to a Calendar event",
+      "url": "https://support.google.com/calendar/answer/37161"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

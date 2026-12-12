@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-scan-a-document-to-pdf-with-google-drive-on-android",
+  "directAnswer": "In the Android Drive app, tap the camera or Scan control, capture each page, and save as a PDF.",
+  "summary": "This is useful for a signed form or paper receipt that you want to keep in Drive.",
+  "sections": [
+    {
+      "id": "review-the-upload",
+      "heading": "Review the upload",
+      "body": "Open the PDF after saving and zoom in on small print to check that it is readable."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Capture the page",
+      "detail": "Place it on a flat surface with good light. Start the scan and take a photo. Review or crop the page edges."
+    },
+    {
+      "title": "Add pages and save",
+      "detail": "Use the add-page control if needed. Choose a filename, PDF format, and destination folder, then save."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-scan-a-document-to-pdf-with-google-drive-on-android/cover.webp",
+      "alt": "Scan a document to PDF. Drive app → Camera / Scan → Save as PDF.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Scan documents with Google Drive",
+      "url": "https://support.google.com/drive/answer/3145835"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

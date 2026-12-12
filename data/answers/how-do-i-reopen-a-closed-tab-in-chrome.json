@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-reopen-a-closed-tab-in-chrome",
+  "directAnswer": "Press Ctrl + Shift + T on Windows or Command + Shift + T on Mac to reopen the most recently closed tab.",
+  "summary": "This is handy if you accidentally close a page while switching tabs.",
+  "sections": [
+    {
+      "id": "private-tabs-are-different",
+      "heading": "Private tabs are different",
+      "body": "Once an Incognito session is closed, you cannot recover its page history this way."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Reopen the last one",
+      "detail": "Use the shortcut in a regular Chrome window. Repeat it to step back through recently closed tabs."
+    },
+    {
+      "title": "Find a tab from earlier",
+      "detail": "Open History from Chrome's menu and look for the page or a recently closed window."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-reopen-a-closed-tab-in-chrome/cover.webp",
+      "alt": "Reopen a closed tab. Press Ctrl + Shift + T → Use Command + Shift + T on Mac → Repeat for more tabs.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Chrome keyboard shortcuts",
+      "url": "https://support.google.com/chrome/answer/157179"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

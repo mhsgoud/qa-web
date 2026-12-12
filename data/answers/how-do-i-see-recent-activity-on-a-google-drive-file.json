@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-see-recent-activity-on-a-google-drive-file",
+  "directAnswer": "Select the file, open View details, and switch to Activity.",
+  "summary": "Activity helps when you need to check a recent rename, move, or other change.",
+  "sections": [
+    {
+      "id": "use-a-document-s-version-history-for-the-text-itself",
+      "heading": "Use a document's version history for the text itself",
+      "body": "A Docs revision preview is more useful if you need to see exactly what words changed."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the details panel",
+      "detail": "Click the file once and use the information button near the top of Drive."
+    },
+    {
+      "title": "Read the activity list",
+      "detail": "Select Activity and review the events shown for that file. Open the item's parent folder if you also need context."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-see-recent-activity-on-a-google-drive-file/cover.webp",
+      "alt": "See a file's activity. Select the file → View details → Activity.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Check activity and file versions",
+      "url": "https://support.google.com/drive/answer/2409045"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

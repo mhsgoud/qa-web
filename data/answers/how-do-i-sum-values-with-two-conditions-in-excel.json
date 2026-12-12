@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-sum-values-with-two-conditions-in-excel",
+  "directAnswer": "Use =SUMIFS(C2:C20,A2:A20,\"Travel\",B2:B20,\"Paid\") to add amounts in rows matching both conditions.",
+  "summary": "This gives you a subtotal such as paid travel expenses while keeping the underlying rows unchanged.",
+  "sections": [
+    {
+      "id": "check-a-filtered-sample",
+      "heading": "Check a filtered sample",
+      "body": "Compare the total with a few records you can calculate manually. Look for text amounts or slightly different labels if it disagrees."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select the sum range",
+      "detail": "Start with the amount column. Then identify the two columns that contain the category and status."
+    },
+    {
+      "title": "Add the conditions",
+      "detail": "In SUMIFS, add each criteria range followed by its criterion. Keep all ranges aligned to the same rows."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-sum-values-with-two-conditions-in-excel/cover.webp",
+      "alt": "Sum matching rows. Amounts in C → Criteria in A and B → Use SUMIFS.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – SUMIFS function",
+      "url": "https://support.microsoft.com/en-us/excel/functions/sumifs-function"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

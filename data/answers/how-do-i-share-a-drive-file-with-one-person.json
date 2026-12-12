@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-share-a-drive-file-with-one-person",
+  "directAnswer": "Open Share, enter the person's email address, and choose the permission they need.",
+  "summary": "Sharing with a named account is useful for giving access without opening the link to anyone who gets it.",
+  "sections": [
+    {
+      "id": "check-the-address-first",
+      "heading": "Check the address first",
+      "body": "Work and personal addresses may be different Google accounts. Ask the recipient which one they will use."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the recipient",
+      "detail": "Open Share from the file's toolbar or context menu. Enter the recipient's account address."
+    },
+    {
+      "title": "Set the role",
+      "detail": "Choose Viewer, Commenter, or Editor, then send the share invitation. Leave General access restricted for named recipients only."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-share-a-drive-file-with-one-person/cover.webp",
+      "alt": "Share with a named account. Select the file → Share → Enter the person's email.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Share files from Google Drive",
+      "url": "https://support.google.com/drive/answer/2494822"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

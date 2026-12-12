@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-rehearse-slide-timings-in-powerpoint",
+  "directAnswer": "Use Slide Show → Rehearse Timings, advance through the deck at your delivery pace, and save timings if you need them.",
+  "summary": "The timer gives you a practical estimate before a talk and can support an automatically advancing show.",
+  "sections": [
+    {
+      "id": "when-presenting-live-with-manual-advance",
+      "heading": "When presenting live with manual advance",
+      "body": "Check the slide show's timing settings so it doesn't advance before you are ready."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Start the rehearsal",
+      "detail": "Click Rehearse Timings and present aloud as you normally would."
+    },
+    {
+      "title": "Review the duration",
+      "detail": "Advance through the slides at your pace. At the end, choose whether to save the timings."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-rehearse-slide-timings-in-powerpoint/cover.webp",
+      "alt": "Rehearse slide timings. Slide Show tab → Rehearse Timings → Review and save.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Rehearse and time a presentation",
+      "url": "https://support.microsoft.com/en-us/powerpoint/training/rehearse-and-time-the-delivery-of-a-presentation"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

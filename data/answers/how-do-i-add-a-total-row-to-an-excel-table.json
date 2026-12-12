@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-add-a-total-row-to-an-excel-table",
+  "directAnswer": "Click inside the Excel table, enable Total Row on Table Design, and choose a calculation in a total cell.",
+  "summary": "Use a total row for sums or counts that stay with the table as it grows.",
+  "sections": [
+    {
+      "id": "check-how-filtering-affects-the-total",
+      "heading": "Check how filtering affects the total",
+      "body": "The default choices use subtotal calculations. Filter the table and verify that the result matches the rows you intend to count."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Show the row",
+      "detail": "Select a cell in the table to reveal Table Design, then check Total Row."
+    },
+    {
+      "title": "Set the calculation",
+      "detail": "Click a total cell, open its menu, and choose Sum, Average, Count, or another relevant option."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-add-a-total-row-to-an-excel-table/cover.webp",
+      "alt": "Add a table total row. Click inside the table → Table Design → Total Row → Choose a calculation.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Total the data in an Excel table",
+      "url": "https://support.microsoft.com/en-us/excel/get-started/total-the-data-in-an-excel-table"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

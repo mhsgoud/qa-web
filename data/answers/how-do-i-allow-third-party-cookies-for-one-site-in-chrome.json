@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-allow-third-party-cookies-for-one-site-in-chrome",
+  "directAnswer": "Use Chrome's third-party cookie control on the affected site, or add that site to the exception list in Settings.",
+  "summary": "A site may need an exception for an embedded login or payment component. Keep the exception limited to the site you use.",
+  "sections": [
+    {
+      "id": "remove-the-exception-after-troubleshooting",
+      "heading": "Remove the exception after troubleshooting",
+      "body": "Reload and check the feature again. Review the allow list later if you no longer need the exception."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Check the page control",
+      "detail": "Look beside the address bar for the blocked third-party cookies control and review its option for the current site."
+    },
+    {
+      "title": "Use Settings if needed",
+      "detail": "In Privacy and security → Third-party cookies, add that specific site under allowed exceptions."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-allow-third-party-cookies-for-one-site-in-chrome/cover.webp",
+      "alt": "Make a cookie exception. Open the affected site → Third-party cookies control → Allow for this site.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Delete, allow and manage cookies",
+      "url": "https://support.google.com/chrome/answer/95647"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

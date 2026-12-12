@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-crop-a-picture-to-a-circle-in-powerpoint",
+  "directAnswer": "Choose Picture Format → Crop → Crop to Shape → Oval, then use a square aspect ratio for a circle.",
+  "summary": "A square crop frame keeps the oval from stretching into an ellipse.",
+  "sections": [
+    {
+      "id": "adjust-the-framing-afterward",
+      "heading": "Adjust the framing afterward",
+      "body": "Open Crop again and reposition the picture without moving the circle off its intended slide position."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Apply the oval shape",
+      "detail": "Select the photo and open Crop to Shape from the Crop dropdown. Choose Oval."
+    },
+    {
+      "title": "Make the frame square",
+      "detail": "Use Crop → Aspect Ratio → 1:1, then drag the photo inside the frame to place the subject."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-crop-a-picture-to-a-circle-in-powerpoint/cover.webp",
+      "alt": "Crop a photo to a circle. Select the photo → Crop to Shape → Oval → Set a square aspect ratio.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Crop a picture to fit in a shape",
+      "url": "https://support.microsoft.com/en-us/office/graphics-visuals/crop-a-picture-to-fit-in-a-shape"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

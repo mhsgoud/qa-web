@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-calculate-percentage-change-in-google-sheets",
+  "directAnswer": "Use =(B2-A2)/A2, then format the result as a percentage.",
+  "summary": "For an old value of 50 and a new value of 60, the result is 20%.",
+  "sections": [
+    {
+      "id": "if-the-old-value-is-zero",
+      "heading": "If the old value is zero",
+      "body": "The usual percentage change is undefined. Show the absolute change or explain the missing baseline instead."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Confirm which value is the baseline",
+      "detail": "Put the old value in A2 and the new value in B2."
+    },
+    {
+      "title": "Enter the formula",
+      "detail": "Subtract old from new, divide by the old value, and apply Percentage format to the result."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-calculate-percentage-change-in-google-sheets/cover.webp",
+      "alt": "Calculate percentage change. Old value in A2 → New value in B2 → Format the result as percent.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – Format numbers in a spreadsheet",
+      "url": "https://support.google.com/docs/answer/56470"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

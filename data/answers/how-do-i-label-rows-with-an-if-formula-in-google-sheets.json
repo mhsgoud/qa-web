@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-label-rows-with-an-if-formula-in-google-sheets",
+  "directAnswer": "Use =IF(B2>=70,\"Pass\",\"Review\") to label each row based on the value in B2.",
+  "summary": "Change the threshold and labels to match your own review criteria.",
+  "sections": [
+    {
+      "id": "handle-blanks-deliberately",
+      "heading": "Handle blanks deliberately",
+      "body": "If some rows have no score, decide what you want to display for those rows and test a blank before filling the whole column."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the test",
+      "detail": "Decide what condition should count as true, such as at least 70."
+    },
+    {
+      "title": "Enter both labels",
+      "detail": "Add the true and false results to IF, then fill down. Check a value exactly on the threshold."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-label-rows-with-an-if-formula-in-google-sheets/cover.webp",
+      "alt": "Label rows with IF. Choose the rule → Enter IF → Fill down.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Help – IF and other Google Sheets functions",
+      "url": "https://support.google.com/docs/table/25273"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

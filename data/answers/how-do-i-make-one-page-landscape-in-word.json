@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-make-one-page-landscape-in-word",
+  "directAnswer": "Select the content, open the Page Setup dialog, choose Landscape, and apply it to Selected text.",
+  "summary": "This gives a wide table or chart more room while keeping the main document portrait.",
+  "sections": [
+    {
+      "id": "if-an-extra-blank-page-appears",
+      "heading": "If an extra blank page appears",
+      "body": "Show formatting marks and review the section breaks at the boundaries before deleting anything."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select the intended content",
+      "detail": "Highlight the content that should sit in the landscape section."
+    },
+    {
+      "title": "Set orientation and scope",
+      "detail": "Use the small dialog launcher in Layout → Page Setup. Choose Landscape and set Apply to to Selected text. Check the result in Print Layout."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-make-one-page-landscape-in-word/cover.webp",
+      "alt": "Rotate one section. Select the page content → Layout → Page Setup → Landscape for selected text.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Use landscape orientation in Word",
+      "url": "https://support.microsoft.com/en-us/word/print-with-landscape-orientation-in-word"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}
