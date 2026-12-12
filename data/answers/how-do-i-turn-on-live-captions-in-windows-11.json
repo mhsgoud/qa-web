@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-turn-on-live-captions-in-windows-11",
+  "directAnswer": "Press Windows + Ctrl + L to open Live Captions and complete the language setup if prompted.",
+  "summary": "Windows can caption audio playing on the PC, including a video that has no built-in subtitles.",
+  "sections": [
+    {
+      "id": "if-nothing-appears",
+      "heading": "If nothing appears",
+      "body": "Check the selected caption language and play clear speech. Captions are generated on the device, and accuracy varies with the audio."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Live Captions",
+      "detail": "Press Windows + Ctrl + L. You can also find Live Captions in Windows accessibility settings."
+    },
+    {
+      "title": "Finish first-use setup",
+      "detail": "Allow the language files to download if prompted. Play a video or other audio to see the caption bar."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-on-live-captions-in-windows-11/cover.webp",
+      "alt": "Turn on live captions. Windows + Ctrl + L → Download language files → Play audio.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Use live captions in Windows",
+      "url": "https://support.microsoft.com/en-us/accessibility/windows/use-live-captions-to-better-understand-audio"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

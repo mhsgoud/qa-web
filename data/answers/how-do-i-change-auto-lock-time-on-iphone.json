@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-auto-lock-time-on-iphone",
+  "directAnswer": "Go to Settings → Display & Brightness → Auto-Lock and choose a longer or shorter interval.",
+  "summary": "Auto-Lock controls how long an idle iPhone waits before locking. It is useful when you need to keep a recipe visible while cooking.",
+  "sections": [
+    {
+      "id": "if-the-menu-is-dimmed",
+      "heading": "If the menu is dimmed",
+      "body": "Low Power Mode fixes Auto-Lock at 30 seconds. Turn Low Power Mode off before changing the timeout. A work or school device can also have its own restrictions."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Display & Brightness",
+      "detail": "Open Settings and select Display & Brightness."
+    },
+    {
+      "title": "Choose a timeout",
+      "detail": "Tap Auto-Lock and select an interval. Choose Never only if you intend to lock the iPhone manually."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-auto-lock-time-on-iphone/cover.webp",
+      "alt": "Auto-Lock timer. Settings → Display & Brightness → Auto-Lock.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Keep the iPhone display on longer",
+      "url": "https://support.apple.com/en-ie/guide/iphone/iph7117338a8/ios"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

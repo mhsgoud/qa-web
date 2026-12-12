@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-show-external-drives-on-the-mac-desktop",
+  "directAnswer": "Open Finder → Settings → General and check External disks under Show these items on the desktop.",
+  "summary": "A connected drive that mounts successfully will appear as an icon on the desktop.",
+  "sections": [
+    {
+      "id": "if-the-drive-is-absent-in-both-places",
+      "heading": "If the drive is absent in both places",
+      "body": "Check Disk Utility for the physical device. A disk that hasn't mounted is a separate issue from a hidden desktop icon."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Enable the desktop icon",
+      "detail": "Open Finder settings. In General, check External disks."
+    },
+    {
+      "title": "Reconnect only if needed",
+      "detail": "If the drive is connected, first look for it under Locations in Finder. You can also enable External disks in Finder's Sidebar settings."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-show-external-drives-on-the-mac-desktop/cover.webp",
+      "alt": "Show external disks. Finder → Settings → General → Check External disks.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Change Finder settings on Mac",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchlp2803/27/mac/27"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-restore-an-earlier-version-in-google-docs",
+  "directAnswer": "Open File → Version history → See version history, select the desired version, and choose Restore this version.",
+  "summary": "You need edit access. Restoring makes the selected version the current shared document.",
+  "sections": [
+    {
+      "id": "keep-both-drafts-when-comparing",
+      "heading": "Keep both drafts when comparing",
+      "body": "Use Make a copy from a version's menu when you want a separate file for the earlier draft and need the current shared version to stay active."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the revision",
+      "detail": "Open Version history and choose a dated entry. Check the text in the preview before restoring."
+    },
+    {
+      "title": "Restore once you're sure",
+      "detail": "Select Restore this version and confirm if Docs asks."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-restore-an-earlier-version-in-google-docs/cover.webp",
+      "alt": "Restore an earlier version. File → Version history → Select a version → Restore this version.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Find and restore older versions of a file",
+      "url": "https://support.google.com/docs/answer/190843?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

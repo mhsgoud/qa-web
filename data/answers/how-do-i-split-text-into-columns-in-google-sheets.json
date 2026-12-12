@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-split-text-into-columns-in-google-sheets",
+  "directAnswer": "Select the source cells, choose Data → Split text to columns, and select the separator.",
+  "summary": "This can turn a column of imported values like City, Country into two columns.",
+  "sections": [
+    {
+      "id": "if-the-data-has-commas-inside-values",
+      "heading": "If the data has commas inside values",
+      "body": "Check sample rows before applying the split to the entire column. A consistent tab or another delimiter may work better."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Leave space for the result",
+      "detail": "Keep the cells to the right of the source range empty or work on a copy. The split writes across adjacent columns."
+    },
+    {
+      "title": "Select the separator",
+      "detail": "Choose Split text to columns under Data, then pick the delimiter that separates the fields, such as a comma."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-split-text-into-columns-in-google-sheets/cover.webp",
+      "alt": "Split text into columns. Select the text cells → Data → Split text to columns → Choose a separator.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Split text, remove duplicates or trim whitespace",
+      "url": "https://support.google.com/docs/answer/6325535?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

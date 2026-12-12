@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-switch-to-pageless-in-google-docs",
+  "directAnswer": "Open File → Page setup, choose Pageless, and click OK.",
+  "summary": "Pageless is useful for online notes with wide tables. The document scrolls continuously on screen.",
+  "sections": [
+    {
+      "id": "when-to-switch-back-to-pages",
+      "heading": "When to switch back to Pages",
+      "body": "Use Pages for page numbers, printed margins, or a layout that must break at particular points in a PDF."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Switch the document format",
+      "detail": "In Page setup, select Pageless and confirm."
+    },
+    {
+      "title": "Adjust the reading width",
+      "detail": "Use View → Text width to make the visible text column narrower or wider on your screen."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-switch-to-pageless-in-google-docs/cover.webp",
+      "alt": "Use Pageless mode. File → Page setup → Pageless.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Choose Pages or Pageless",
+      "url": "https://support.google.com/docs/answer/11528737?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

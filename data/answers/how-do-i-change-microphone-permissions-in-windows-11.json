@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-microphone-permissions-in-windows-11",
+  "directAnswer": "Open Settings → Privacy & security → Microphone and review device access and the app controls.",
+  "summary": "This is the first place to look when a microphone works in Windows settings and an app says permission is blocked.",
+  "sections": [
+    {
+      "id": "a-website-may-still-need-permission",
+      "heading": "A website may still need permission",
+      "body": "A meeting site also needs permission in its browser. Check the browser's site settings for that address."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Check overall access",
+      "detail": "Turn on Microphone access if the device should be able to use the microphone."
+    },
+    {
+      "title": "Review the app switch",
+      "detail": "Use Let apps access your microphone and the individual switches for supported apps. Desktop apps use the separate Let desktop apps access your microphone setting."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-microphone-permissions-in-windows-11/cover.webp",
+      "alt": "Microphone permissions. Settings → Privacy & security → Microphone → Choose app access.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Manage microphone permissions in Windows",
+      "url": "https://support.microsoft.com/en-us/windows/privacy/turn-on-app-permissions-for-your-microphone-in-windows"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-remove-duplicate-rows-in-google-sheets",
+  "directAnswer": "Select the table, open Data → Data cleanup → Remove duplicates, and choose which columns to compare.",
+  "summary": "Choose key columns carefully. Matching an invoice number alone gives a different result from requiring the date and amount to match too.",
+  "sections": [
+    {
+      "id": "review-first-if-the-rows-matter",
+      "heading": "Review first if the rows matter",
+      "body": "Duplicate removal changes the sheet. Use a copy or mark duplicates with conditional formatting when you want to inspect them before deleting anything."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select all related columns",
+      "detail": "Highlight the complete table so the row data stays together. Open Remove duplicates."
+    },
+    {
+      "title": "Review the criteria",
+      "detail": "Mark whether the selection includes headers, and select the columns that define a duplicate. Then run the cleanup."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-remove-duplicate-rows-in-google-sheets/cover.webp",
+      "alt": "Remove duplicate rows. Select the whole table → Data → Data cleanup → Remove duplicates.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Split text, remove duplicates or trim whitespace",
+      "url": "https://support.google.com/docs/answer/6325535?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

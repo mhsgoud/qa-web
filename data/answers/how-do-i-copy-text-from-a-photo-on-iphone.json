@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-copy-text-from-a-photo-on-iphone",
+  "directAnswer": "Open the photo, tap Live Text when it appears, select the words you want, and tap Copy.",
+  "summary": "Try this for a serial number or address from a photo. It is faster than typing the entire line by hand.",
+  "sections": [
+    {
+      "id": "check-the-characters-after-pasting",
+      "heading": "Check the characters after pasting",
+      "body": "Small or blurry text can confuse similar-looking characters such as O and 0. If the Live Text control is missing on a supported iPhone, check Settings → General → Language & Region."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Show detected text",
+      "detail": "Open a photo with clear writing and tap the Live Text icon."
+    },
+    {
+      "title": "Select only the part you need",
+      "detail": "Touch and hold a word, drag the selection handles, then tap Copy. Paste into Notes or the app where you need it."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-copy-text-from-a-photo-on-iphone/cover.webp",
+      "alt": "Copy text with Live Text. Photos → Live Text → Select text → Copy.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Copy text from a photo or video on iPhone",
+      "url": "https://support.apple.com/en-gb/guide/iphone/iph37fdd714b/ios"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

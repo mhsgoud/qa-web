@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-use-the-one-handed-keyboard-on-iphone",
+  "directAnswer": "Touch and hold the globe or emoji key, then tap the left or right keyboard icon.",
+  "summary": "The keys move closer to your thumb on the side you choose. This works with the iPhone's onscreen keyboard on supported models.",
+  "sections": [
+    {
+      "id": "bring-back-the-full-width-layout",
+      "heading": "Bring back the full-width layout",
+      "body": "Tap the arrow next to the shifted keyboard. If you have a third-party keyboard selected, switch to an Apple keyboard first."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open a text field",
+      "detail": "Start a message or open a blank note so the keyboard is visible."
+    },
+    {
+      "title": "Shift the keys",
+      "detail": "Hold the globe or emoji key and choose the left- or right-aligned layout in the menu."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-use-the-one-handed-keyboard-on-iphone/cover.webp",
+      "alt": "One-handed keyboard. Open the keyboard → Hold the globe key → Choose left or right.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Type with the onscreen keyboard on iPhone",
+      "url": "https://support.apple.com/en-gb/guide/iphone/iph3c50f96e/ios"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

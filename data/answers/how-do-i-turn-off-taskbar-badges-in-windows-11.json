@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-turn-off-taskbar-badges-in-windows-11",
+  "directAnswer": "In Taskbar settings → Taskbar behaviors, clear Show badges on taskbar apps.",
+  "summary": "Use this to hide the small counts over taskbar icons, such as the number of unread chats.",
+  "sections": [
+    {
+      "id": "notifications-still-work",
+      "heading": "Notifications still work",
+      "body": "The app can still display banners and put messages in the notification center. Manage those separately under Settings → System → Notifications."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find Taskbar behaviors",
+      "detail": "Right-click the taskbar, open Taskbar settings, and expand Taskbar behaviors."
+    },
+    {
+      "title": "Hide the badges",
+      "detail": "Clear Show badges on taskbar apps and check a pinned app that previously showed a count."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-off-taskbar-badges-in-windows-11/cover.webp",
+      "alt": "Taskbar badge counts. Taskbar settings → Taskbar behaviors → Show badges → Off.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Customize the taskbar in Windows",
+      "url": "https://support.microsoft.com/en-us/windows/experience/personalization/customize-the-taskbar-in-windows"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

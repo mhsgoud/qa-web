@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-move-the-dock-to-the-side-on-mac",
+  "directAnswer": "Open System Settings → Desktop & Dock and set Position on screen to Left or Right.",
+  "summary": "A side Dock can free up vertical space, which is helpful when editing documents on a widescreen display.",
+  "sections": [
+    {
+      "id": "prefer-the-usual-layout-again",
+      "heading": "Prefer the usual layout again?",
+      "body": "Choose Bottom from the same menu."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find Position on screen",
+      "detail": "Open Desktop & Dock and locate the setting in the Dock section."
+    },
+    {
+      "title": "Choose the edge",
+      "detail": "Pick Left or Right. The Dock moves immediately, and it opens from that edge if auto-hide is on."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-move-the-dock-to-the-side-on-mac/cover.webp",
+      "alt": "Move the Dock to the side. System Settings → Desktop & Dock → Position on screen.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Change Desktop & Dock settings on Mac",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mchlp1119/27/mac/27"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

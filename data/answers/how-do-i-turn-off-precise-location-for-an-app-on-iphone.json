@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-turn-off-precise-location-for-an-app-on-iphone",
+  "directAnswer": "Open Settings → Privacy & Security → Location Services, pick the app, and turn off Precise Location.",
+  "summary": "The app can still receive your approximate location when its location permission allows it.",
+  "sections": [
+    {
+      "id": "choose-based-on-what-the-app-does",
+      "heading": "Choose based on what the app does",
+      "body": "Approximate location may be enough for a local weather forecast. A navigation app may need more accuracy for turn-by-turn directions."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the app's permission",
+      "detail": "Under Location Services, choose the app you want to change."
+    },
+    {
+      "title": "Turn off Precise Location",
+      "detail": "Leave the main permission at a level you are comfortable with, and switch off Precise Location."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-off-precise-location-for-an-app-on-iphone/cover.webp",
+      "alt": "Precise Location. Settings → Privacy & Security → Location Services → App → Precise Location.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Manage Location Services and Precise Location",
+      "url": "https://support.apple.com/en-us/102647"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

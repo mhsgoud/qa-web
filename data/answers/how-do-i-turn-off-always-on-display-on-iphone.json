@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-turn-off-always-on-display-on-iphone",
+  "directAnswer": "On a supported iPhone, open Settings → Display & Brightness → Always On Display and turn it off.",
+  "summary": "This makes the display go dark when you lock the phone. The Lock Screen still appears when you wake it.",
+  "sections": [
+    {
+      "id": "keep-the-clock-and-hide-the-details",
+      "heading": "Keep the clock and hide the details",
+      "body": "In the same menu, leave Always On Display enabled and turn off Show Wallpaper or Show Notifications if you prefer a plain clock."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find Always On Display",
+      "detail": "Open Display & Brightness in Settings and scroll to Always On Display."
+    },
+    {
+      "title": "Turn the switch off",
+      "detail": "Lock the phone with the side button to see the result."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-off-always-on-display-on-iphone/cover.webp",
+      "alt": "Always-On Display. Settings → Display & Brightness → Always On Display.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Keep the iPhone display on longer",
+      "url": "https://support.apple.com/en-ie/guide/iphone/iph7117338a8/ios"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

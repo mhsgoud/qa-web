@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-keep-folders-at-the-top-in-mac-finder",
+  "directAnswer": "Open Finder → Settings → Advanced. Under Keep folders on top, check In windows when sorting by name.",
+  "summary": "Finder will show folders alphabetically first, followed by files alphabetically. This helps when documents and subfolders share the same location.",
+  "sections": [
+    {
+      "id": "if-folders-are-still-mixed-with-files",
+      "heading": "If folders are still mixed with files",
+      "body": "Check that the window sorts by Name. The grouping does not apply when you sort by another field such as Date Modified."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Change Finder's sort behavior",
+      "detail": "In Finder settings, open Advanced and check In windows when sorting by name."
+    },
+    {
+      "title": "Test it in a folder",
+      "detail": "Open a Finder window with files and subfolders and sort it by Name. The subfolders should appear together at the top."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-keep-folders-at-the-top-in-mac-finder/cover.webp",
+      "alt": "Keep folders above files. Finder → Settings → Advanced → In windows when sorting by name.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Change Finder settings on Mac",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchlp2803/27/mac/27"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

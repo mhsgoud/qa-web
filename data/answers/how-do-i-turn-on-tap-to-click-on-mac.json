@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-turn-on-tap-to-click-on-mac",
+  "directAnswer": "Open System Settings → Trackpad → Point & Click and turn on Tap to click.",
+  "summary": "You can select items with a light tap instead of pressing the trackpad down.",
+  "sections": [
+    {
+      "id": "if-you-keep-selecting-things-by-accident",
+      "heading": "If you keep selecting things by accident",
+      "body": "Turn off the same switch. You can still use the trackpad's other gestures with tap to click disabled."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Trackpad settings",
+      "detail": "From the Apple menu, open System Settings and choose Trackpad."
+    },
+    {
+      "title": "Enable tapping",
+      "detail": "Turn on Tap to click in Point & Click and try tapping a Finder item."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-on-tap-to-click-on-mac/cover.webp",
+      "alt": "Enable tap to click. System Settings → Trackpad → Point & Click → Tap to click.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Change Trackpad settings on Mac",
+      "url": "https://support.apple.com/en-mz/guide/mac-help/mchlp1226/mac"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

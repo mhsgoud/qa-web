@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-margins-in-google-docs",
+  "directAnswer": "Open File → Page setup, select Pages, enter the four margin values, and click OK.",
+  "summary": "The Page setup dialog lets you set exact margins, such as the ones required for an assignment.",
+  "sections": [
+    {
+      "id": "when-only-one-paragraph-needs-to-move",
+      "heading": "When only one paragraph needs to move",
+      "body": "Use paragraph indents. Margins change the space around the page, while an indent moves the text inside it."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose Pages mode",
+      "detail": "Open Page setup from the File menu and select Pages."
+    },
+    {
+      "title": "Enter the margins",
+      "detail": "Fill in Top, Bottom, Left and Right. Check the units shown in your dialog before entering values from a template."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-margins-in-google-docs/cover.webp",
+      "alt": "Set page margins. File → Page setup → Pages → Top / bottom / left / right.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Change page settings in Google Docs",
+      "url": "https://support.google.com/docs/answer/10296604?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

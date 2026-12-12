@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-highlight-negative-numbers-in-google-sheets",
+  "directAnswer": "Select the amounts and add a conditional formatting rule for cells less than 0.",
+  "summary": "A color rule draws attention to negative balances while leaving the underlying values available for calculation.",
+  "sections": [
+    {
+      "id": "when-a-negative-value-doesn-t-change-color",
+      "heading": "When a negative value doesn't change color",
+      "body": "Check the rule's range and make sure the cell contains a number. Imported text that looks like a number may need conversion."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Create the rule",
+      "detail": "Select the amount range and choose Format → Conditional formatting."
+    },
+    {
+      "title": "Set the threshold and style",
+      "detail": "Choose Less than, enter 0, and choose a text or fill color. Click Done."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-highlight-negative-numbers-in-google-sheets/cover.webp",
+      "alt": "Highlight values below zero. Select the amounts → Format → Conditional formatting → Less than 0.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Use conditional formatting rules",
+      "url": "https://support.google.com/docs/answer/78413?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-create-a-dropdown-list-in-google-sheets",
+  "directAnswer": "Select the cells, choose Insert → Dropdown, enter your options, and click Done.",
+  "summary": "A dropdown keeps status labels consistent. For a task list, try To do, In progress, and Done.",
+  "sections": [
+    {
+      "id": "use-a-list-you-already-maintain",
+      "heading": "Use a list you already maintain",
+      "body": "Choose Dropdown from a range in the rule instead of typing each item. It can reuse a list such as department names kept on a separate sheet."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Create the rule",
+      "detail": "Highlight the cells that need the menu and choose Insert → Dropdown."
+    },
+    {
+      "title": "Enter the options",
+      "detail": "Add each choice in the rule panel and click Done. Test a cell to confirm the menu lists the right values."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-create-a-dropdown-list-in-google-sheets/cover.webp",
+      "alt": "Create a dropdown. Select the cells → Insert → Dropdown → Add the choices.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Create an in-cell dropdown list",
+      "url": "https://support.google.com/docs/answer/186103?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-swap-rows-and-columns-in-google-sheets",
+  "directAnswer": "Copy the range and use Edit → Paste special → Transposed in a clear destination area.",
+  "summary": "Transposing turns rows into columns. A three-row, two-column selection becomes two rows and three columns.",
+  "sections": [
+    {
+      "id": "keep-the-copy-linked-to-the-source",
+      "heading": "Keep the copy linked to the source",
+      "body": "Enter =TRANSPOSE(A1:B3) instead when you want a result that changes with the original. Leave the destination cells free for the formula output."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Copy the original range",
+      "detail": "Select the block of cells and copy it."
+    },
+    {
+      "title": "Paste into a clear area",
+      "detail": "Click the top-left cell of an empty block, then choose the Transposed option under Paste special."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-swap-rows-and-columns-in-google-sheets/cover.webp",
+      "alt": "Transpose a range. Copy the source range → Edit → Paste special → Transposed.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Copy and paste text and images",
+      "url": "https://support.google.com/docs/answer/161768?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

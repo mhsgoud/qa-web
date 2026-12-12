@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-show-the-document-outline-in-google-docs",
+  "directAnswer": "In Google Docs on a computer, choose View → Show outline, then select a heading in the sidebar to jump to it.",
+  "summary": "The outline gives you a map of the document while you work on long reports or notes.",
+  "sections": [
+    {
+      "id": "if-a-heading-is-missing",
+      "heading": "If a heading is missing",
+      "body": "Select the heading text in the document and give it a heading style such as Heading 1 or Heading 2. Bold text alone may not appear in the outline."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the outline",
+      "detail": "Use the View menu to show the outline and open the left sidebar if it is collapsed."
+    },
+    {
+      "title": "Jump to a section",
+      "detail": "Click a heading in the outline to move there without scrolling."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-show-the-document-outline-in-google-docs/cover.webp",
+      "alt": "Show the document outline. View → Show outline → Click a heading.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Document outlines, rulers and non-printing characters",
+      "url": "https://support.google.com/docs/answer/6367684?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

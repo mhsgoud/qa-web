@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-make-text-bigger-in-one-iphone-app",
+  "directAnswer": "Under Settings → Accessibility → Per-App Settings, add the app and adjust its Larger Text setting.",
+  "summary": "This is handy if Mail or Messages feels cramped and the rest of the phone already looks right.",
+  "sections": [
+    {
+      "id": "some-text-may-stay-the-same-size",
+      "heading": "Some text may stay the same size",
+      "body": "The app controls which parts of its interface follow iPhone text sizing. Text inside a photo or a fixed-layout PDF usually needs zoom instead."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Add the app",
+      "detail": "Open Accessibility, scroll to Per-App Settings, and tap Add App. Select the app you want to change."
+    },
+    {
+      "title": "Adjust Larger Text",
+      "detail": "Tap the app in the list, open Larger Text, and choose a larger size. Return to the app to check it."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-make-text-bigger-in-one-iphone-app/cover.webp",
+      "alt": "Text size for one app. Settings → Per-App Settings → Larger Text.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Customize accessibility settings for specific apps",
+      "url": "https://support.apple.com/en-gb/guide/iphone/iph1f48544ab/ios"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

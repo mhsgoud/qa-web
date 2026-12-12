@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-find-and-replace-text-in-google-docs",
+  "directAnswer": "Open Edit → Find and replace, enter the original and replacement text, then choose Replace or Replace all.",
+  "summary": "Use this for a repeated typo or an outdated name. Check individual matches when the same letters could occur in other words.",
+  "sections": [
+    {
+      "id": "undo-a-broad-replacement",
+      "heading": "Undo a broad replacement",
+      "body": "If Replace all catches extra text, undo it immediately and use more specific search text."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Enter the two strings",
+      "detail": "Put the original text in Find and the new text in Replace with. Turn on Match case when capital letters matter."
+    },
+    {
+      "title": "Review the first match",
+      "detail": "Use Next to step through matches. Click Replace for a single occurrence, or Replace all once you are satisfied with the matches."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-find-and-replace-text-in-google-docs/cover.webp",
+      "alt": "Find and replace text. Edit → Find and replace → Enter the old and new text → Replace or Replace all.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Use find and replace",
+      "url": "https://support.google.com/docs/answer/62754?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

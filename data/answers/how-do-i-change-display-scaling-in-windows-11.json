@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-display-scaling-in-windows-11",
+  "directAnswer": "In Settings → System → Display, select your monitor and choose a value under Scale.",
+  "summary": "Scaling enlarges text and interface elements while you keep the same screen resolution. Try 125% on a screen where 100% feels cramped.",
+  "sections": [
+    {
+      "id": "if-an-app-looks-unchanged-or-blurry",
+      "heading": "If an app looks unchanged or blurry",
+      "body": "Close and reopen it. The Recommended value is a good starting point, especially when you switch between a laptop and an external monitor."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select the screen",
+      "detail": "In Display settings, choose the monitor you want to adjust. Use Identify if you can't tell which one is selected."
+    },
+    {
+      "title": "Set the scale",
+      "detail": "Under Scale & layout, choose a percentage next to Scale and check a few apps."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-display-scaling-in-windows-11/cover.webp",
+      "alt": "Scale text and apps. Settings → System → Display → Scale.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Change the screen resolution and layout",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

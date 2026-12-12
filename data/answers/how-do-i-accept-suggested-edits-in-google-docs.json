@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-accept-suggested-edits-in-google-docs",
+  "directAnswer": "Open a suggestion and click its check mark to accept it.",
+  "summary": "A suggestion shows the proposed edit with its context so you can review it before changing the document.",
+  "sections": [
+    {
+      "id": "review-a-large-set-of-changes",
+      "heading": "Review a large set of changes",
+      "body": "Open Tools → Review suggested edits to preview suggestions and work through them in one place."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Read the suggestion",
+      "detail": "Click the suggested edit or its card to see what the author wants to change."
+    },
+    {
+      "title": "Accept or reject it",
+      "detail": "Use the check mark to accept, or the X to reject. You need permission to edit the document to resolve suggestions."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-accept-suggested-edits-in-google-docs/cover.webp",
+      "alt": "Accept suggested edits. Open the suggestion → Review the change → Click the check mark.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Suggest and review edits in Google Docs",
+      "url": "https://support.google.com/docs/answer/6033474?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

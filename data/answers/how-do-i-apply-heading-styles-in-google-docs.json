@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-apply-heading-styles-in-google-docs",
+  "directAnswer": "Click in a heading paragraph, open the Styles menu in the toolbar, and choose Heading 1, Heading 2, or another level.",
+  "summary": "Heading styles give the reader a structure and let Docs build an outline and table of contents.",
+  "sections": [
+    {
+      "id": "match-the-look-across-the-document",
+      "heading": "Match the look across the document",
+      "body": "Format a heading the way you want it, then use Format → Paragraph styles and the option to update that heading style to match."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select the heading paragraph",
+      "detail": "Click anywhere in the line you want to turn into a heading."
+    },
+    {
+      "title": "Choose its level",
+      "detail": "Use the menu that usually says Normal text. Pick Heading 1 for a major section and Heading 2 for a subsection."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-apply-heading-styles-in-google-docs/cover.webp",
+      "alt": "Apply heading styles. Select the paragraph → Styles menu → Heading 1 or Heading 2.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Add a heading or table of contents",
+      "url": "https://support.google.com/docs/answer/116338?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

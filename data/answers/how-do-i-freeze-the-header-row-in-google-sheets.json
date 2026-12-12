@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-freeze-the-header-row-in-google-sheets",
+  "directAnswer": "Choose View → Freeze → 1 row to keep the first row visible as you scroll.",
+  "summary": "Freezing the header keeps column names in view when you are hundreds of rows down.",
+  "sections": [
+    {
+      "id": "when-the-header-is-lower-down",
+      "heading": "When the header is lower down",
+      "body": "Select a cell on the header row and use the option to freeze up to that row. Sheets freezes all rows above it too."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Freeze row 1",
+      "detail": "Open the sheet in a browser and choose 1 row from View → Freeze."
+    },
+    {
+      "title": "Check it by scrolling",
+      "detail": "Scroll below the header. The top row should stay above the moving data."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-freeze-the-header-row-in-google-sheets/cover.webp",
+      "alt": "Freeze the header. View → Freeze → 1 row.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Freeze, group, hide or merge rows and columns",
+      "url": "https://support.google.com/docs/answer/9060449?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

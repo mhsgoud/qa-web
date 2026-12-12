@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-the-controls-on-the-iphone-lock-screen",
+  "directAnswer": "On iOS 18 or later, customize the Lock Screen and use the minus and plus buttons to replace its bottom controls.",
+  "summary": "You can clear a shortcut you trigger by accident or trade it for a control you use more often.",
+  "sections": [
+    {
+      "id": "each-lock-screen-has-its-own-controls",
+      "heading": "Each Lock Screen has its own controls",
+      "body": "If you use several wallpapers, repeat the change on the Lock Screens where you want it."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Edit the Lock Screen",
+      "detail": "Touch and hold the Lock Screen, unlock if prompted, and tap Customize. Select the Lock Screen."
+    },
+    {
+      "title": "Swap or remove a control",
+      "detail": "Tap minus on a bottom control. Use plus to choose a replacement or leave the slot empty. Tap Done."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-the-controls-on-the-iphone-lock-screen/cover.webp",
+      "alt": "Lock Screen controls. Hold the Lock Screen → Customize → Remove or add controls.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Create a custom iPhone Lock Screen",
+      "url": "https://support.apple.com/guide/iphone/create-a-custom-lock-screen-iph4d0e6c351/27/ios/27"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-make-text-bigger-in-supported-mac-apps",
+  "directAnswer": "Under System Settings → Accessibility → Display, open Text size and adjust the reading size.",
+  "summary": "This can enlarge text in supported apps and parts of macOS, such as Finder. It is useful when you'd like more legible text while keeping the same display resolution.",
+  "sections": [
+    {
+      "id": "if-an-app-doesn-t-follow-the-setting",
+      "heading": "If an app doesn't follow the setting",
+      "body": "Look for its own View or Zoom controls. Web browsers can usually zoom the current site from the keyboard."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Text size controls",
+      "detail": "In Accessibility, select Display and open Text size."
+    },
+    {
+      "title": "Set the reading size",
+      "detail": "Adjust the preferred size and check a supported app. Where individual app controls are offered, set only the app that needs a change."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-make-text-bigger-in-supported-mac-apps/cover.webp",
+      "alt": "Make app text bigger. System Settings → Accessibility → Display → Text size.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Increase the size of what's on the Mac screen",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchlbc4c53ca/mac"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

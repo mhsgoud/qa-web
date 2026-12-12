@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-turn-off-transparency-effects-in-windows-11",
+  "directAnswer": "Under Settings → Accessibility → Visual effects, turn off Transparency effects.",
+  "summary": "Menus and other affected surfaces become more opaque, which can make them easier to read against a busy wallpaper.",
+  "sections": [
+    {
+      "id": "if-you-re-also-trying-to-reduce-motion",
+      "heading": "If you're also trying to reduce motion",
+      "body": "Animation effects has its own switch on the same page. You can set each option independently."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Visual effects",
+      "detail": "Select Accessibility in Settings and then Visual effects."
+    },
+    {
+      "title": "Turn off the effect",
+      "detail": "Switch Transparency effects off and reopen Start to check the appearance."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-off-transparency-effects-in-windows-11/cover.webp",
+      "alt": "Turn off transparency. Settings → Accessibility → Visual effects → Transparency effects → Off.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Make Windows easier to see",
+      "url": "https://support.microsoft.com/en-us/accessibility/windows/make-windows-easier-to-see"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

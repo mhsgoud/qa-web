@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-group-rows-in-google-sheets",
+  "directAnswer": "Select adjacent row numbers, then choose View → Group and group those rows.",
+  "summary": "Grouping lets you collapse detail rows, such as individual transactions, and keep a summary row visible.",
+  "sections": [
+    {
+      "id": "if-you-need-to-remove-the-group",
+      "heading": "If you need to remove the group",
+      "body": "Choose Ungroup for the selected rows. Grouping and ungrouping preserve the cell contents."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select the detail rows",
+      "detail": "Drag across their row numbers and leave the summary row out of the selection."
+    },
+    {
+      "title": "Make and collapse the group",
+      "detail": "Choose Group in the View menu. Click the minus sign beside the row numbers to collapse the group, or the plus sign to open it again."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-group-rows-in-google-sheets/cover.webp",
+      "alt": "Group and collapse rows. Select row numbers → View → Group → Use minus to collapse.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Freeze, group, hide or merge rows and columns",
+      "url": "https://support.google.com/docs/answer/9060449?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

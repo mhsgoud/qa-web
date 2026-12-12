@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-make-a-hanging-indent-in-google-docs",
+  "directAnswer": "Select the paragraphs, go to Format → Align & indent → Indentation options, and choose Hanging.",
+  "summary": "A hanging indent keeps each entry's first line at the left margin and moves its following lines in. It is often used for references.",
+  "sections": [
+    {
+      "id": "keep-wrapped-lines-automatic",
+      "heading": "Keep wrapped lines automatic",
+      "body": "Let Docs wrap the citation naturally. Press Enter only between entries so each indent applies to the correct paragraph."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select all reference entries",
+      "detail": "Highlight the paragraphs you want to format. Each entry should be its own paragraph."
+    },
+    {
+      "title": "Set the hanging amount",
+      "detail": "In Indentation options, choose Hanging under Special indent, enter the required distance, and click Apply."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-make-a-hanging-indent-in-google-docs/cover.webp",
+      "alt": "Make a hanging indent. Format → Align & indent → Indentation options → Special indent → Hanging.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Create lists, checklists and hanging indents",
+      "url": "https://support.google.com/docs/answer/3300615?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-hide-the-search-box-in-the-windows-11-taskbar",
+  "directAnswer": "Under Taskbar settings → Taskbar items, set Search to Hide.",
+  "summary": "You can still search with Windows + S or by opening Start and typing.",
+  "sections": [
+    {
+      "id": "use-a-small-icon-instead",
+      "heading": "Use a small icon instead",
+      "body": "Choose Search icon only if you want to keep a clickable control and free up most of the space taken by the full box."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Taskbar settings",
+      "detail": "Right-click a blank part of the taskbar and choose Taskbar settings."
+    },
+    {
+      "title": "Choose Hide",
+      "detail": "Find Search under Taskbar items and pick Hide from its menu."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-hide-the-search-box-in-the-windows-11-taskbar/cover.webp",
+      "alt": "Hide taskbar search. Taskbar settings → Taskbar items → Search → Hide.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Customize the taskbar in Windows",
+      "url": "https://support.microsoft.com/en-us/windows/experience/personalization/customize-the-taskbar-in-windows"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

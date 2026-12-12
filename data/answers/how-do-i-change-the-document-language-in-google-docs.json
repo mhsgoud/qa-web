@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-the-document-language-in-google-docs",
+  "directAnswer": "Choose File → Language and select the language used in the document.",
+  "summary": "The document language helps spell-check use the right dictionary. The text you've written stays as it is.",
+  "sections": [
+    {
+      "id": "if-you-need-a-translation",
+      "heading": "If you need a translation",
+      "body": "Tools → Translate document creates a separate translated copy. Choosing a language under File only changes language settings."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Set the language",
+      "detail": "Open File → Language and choose the closest match, such as English (United Kingdom) for UK spelling."
+    },
+    {
+      "title": "Check a known word",
+      "detail": "Look at a spelling that differs between languages to confirm that the document uses the dictionary you expect."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-the-document-language-in-google-docs/cover.webp",
+      "alt": "Set the document language. File → Language → Choose the language.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Write in a different language",
+      "url": "https://support.google.com/docs/answer/187189?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

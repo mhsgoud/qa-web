@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-add-another-keyboard-language-on-iphone",
+  "directAnswer": "Open Settings → General → Keyboard → Keyboards, tap Add New Keyboard, and select the language.",
+  "summary": "Adding a keyboard lets you switch what you type in without switching the iPhone's interface language.",
+  "sections": [
+    {
+      "id": "jump-straight-to-a-language",
+      "heading": "Jump straight to a language",
+      "body": "Touch and hold the globe or emoji key to see the keyboard list. Pick the language directly if you use several layouts."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the keyboard list",
+      "detail": "Under General, choose Keyboard and then Keyboards. Tap Add New Keyboard."
+    },
+    {
+      "title": "Pick the language and try it",
+      "detail": "Choose a language and layout. Open an app with a text field and use the globe or emoji key to switch keyboards."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-add-another-keyboard-language-on-iphone/cover.webp",
+      "alt": "Add a keyboard language. Settings → General → Keyboard → Add New Keyboard.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Add or change keyboards on iPhone",
+      "url": "https://support.apple.com/guide/iphone/add-or-change-keyboards-iph73b71eb/27/ios/27"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

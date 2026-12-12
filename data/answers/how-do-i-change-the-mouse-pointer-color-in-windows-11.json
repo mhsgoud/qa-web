@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-the-mouse-pointer-color-in-windows-11",
+  "directAnswer": "Open Settings → Accessibility → Mouse pointer and touch, select the custom pointer style, and choose a color.",
+  "summary": "A bright pointer is easier to find on a large screen or during a presentation.",
+  "sections": [
+    {
+      "id": "check-both-light-and-dark-backgrounds",
+      "heading": "Check both light and dark backgrounds",
+      "body": "If a fixed color gets lost against some windows, try the inverted pointer style, which changes with the background."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the pointer controls",
+      "detail": "Under Accessibility, open Mouse pointer and touch."
+    },
+    {
+      "title": "Pick a color",
+      "detail": "Select the custom color style and choose a suggested or custom color. Increase Size on the same page if you still lose track of it."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-the-mouse-pointer-color-in-windows-11/cover.webp",
+      "alt": "Mouse pointer color. Settings → Accessibility → Mouse pointer and touch → Choose a style.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Make your mouse and keyboard easier to use",
+      "url": "https://support.microsoft.com/en-us/accessibility/windows/make-your-mouse-keyboard-and-other-input-devices-easier-to-use"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

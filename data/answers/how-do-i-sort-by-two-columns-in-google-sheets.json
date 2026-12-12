@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-sort-by-two-columns-in-google-sheets",
+  "directAnswer": "Select the table, open Data → Sort range → Advanced range sorting options, then add a second sort column.",
+  "summary": "For example, sort by Team first and Name second. The second sort orders the rows that tie on Team.",
+  "sections": [
+    {
+      "id": "for-a-shared-sheet",
+      "heading": "For a shared sheet",
+      "body": "Use a filter view when you need a personal sorted view. Sorting the range itself rearranges the underlying rows."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select the whole table",
+      "detail": "Include the columns that belong to each row. Open the advanced range sorting dialog."
+    },
+    {
+      "title": "Choose the sort order",
+      "detail": "Indicate whether the data includes a header row. Choose the first column and order, then add the second sorting column."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-sort-by-two-columns-in-google-sheets/cover.webp",
+      "alt": "Sort by two columns. Select the full table → Data → Sort range → Add another sort column.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Sort and filter your data",
+      "url": "https://support.google.com/docs/answer/3540681?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

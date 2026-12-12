@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-take-a-screenshot-with-back-tap-on-iphone",
+  "directAnswer": "Go to Settings → Accessibility → Touch → Back Tap and assign Screenshot to Double Tap or Triple Tap.",
+  "summary": "Back Tap lets you save a screenshot without pressing the side and volume buttons together.",
+  "sections": [
+    {
+      "id": "avoid-stray-screenshots",
+      "heading": "Avoid stray screenshots",
+      "body": "Try Triple Tap if Double Tap fires when you set your phone down. Apple supports Back Tap on iPhone 8 or later with iOS 14 or later."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Back Tap",
+      "detail": "In Accessibility, tap Touch, then scroll to Back Tap."
+    },
+    {
+      "title": "Assign the gesture",
+      "detail": "Choose Double Tap or Triple Tap and select Screenshot. Tap the back of the phone to test it."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-take-a-screenshot-with-back-tap-on-iphone/cover.webp",
+      "alt": "Screenshot with Back Tap. Settings → Accessibility → Touch → Back Tap → Double Tap → Screenshot.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Use Back Tap on your iPhone",
+      "url": "https://support.apple.com/en-gb/111772"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

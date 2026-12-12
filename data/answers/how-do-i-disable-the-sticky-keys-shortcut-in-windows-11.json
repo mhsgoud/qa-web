@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-disable-the-sticky-keys-shortcut-in-windows-11",
+  "directAnswer": "Go to Settings → Accessibility → Keyboard → Sticky Keys and turn off its keyboard shortcut.",
+  "summary": "This stops five quick presses of Shift from bringing up Sticky Keys, which can get in the way while gaming.",
+  "sections": [
+    {
+      "id": "if-a-different-keyboard-prompt-appears",
+      "heading": "If a different keyboard prompt appears",
+      "body": "Check the nearby Filter Keys and Toggle Keys sections. Those features have shortcuts of their own."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the Sticky Keys options",
+      "detail": "Select the Sticky Keys row in Keyboard settings to open the full set of controls."
+    },
+    {
+      "title": "Disable the shortcut",
+      "detail": "Turn off Keyboard shortcut for Sticky Keys. If Sticky Keys is already on and you want to turn it off too, use its separate main switch."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-disable-the-sticky-keys-shortcut-in-windows-11/cover.webp",
+      "alt": "Turn off the Sticky Keys shortcut. Settings → Accessibility → Keyboard → Sticky Keys → Keyboard shortcut → Off.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Make your mouse and keyboard easier to use",
+      "url": "https://support.microsoft.com/en-us/accessibility/windows/make-your-mouse-keyboard-and-other-input-devices-easier-to-use"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

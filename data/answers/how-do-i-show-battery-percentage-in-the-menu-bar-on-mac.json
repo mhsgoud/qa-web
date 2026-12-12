@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-show-battery-percentage-in-the-menu-bar-on-mac",
+  "directAnswer": "In recent macOS versions, open System Settings → Menu Bar → Battery Options and enable Show Percentage.",
+  "summary": "This puts the exact charge next to the battery icon on a Mac laptop.",
+  "sections": [
+    {
+      "id": "on-older-versions-of-macos",
+      "heading": "On older versions of macOS",
+      "body": "Look for Battery under System Settings → Control Center, then turn on Show Percentage there."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find Battery Options",
+      "detail": "In macOS versions with a Menu Bar settings pane, open it and find Battery Options under Controls."
+    },
+    {
+      "title": "Show the number",
+      "detail": "Make sure the battery icon is shown in the menu bar and turn on Show Percentage."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-show-battery-percentage-in-the-menu-bar-on-mac/cover.webp",
+      "alt": "Show battery percentage. System Settings → Menu Bar → Battery Options → Show Percentage.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Monitor your Mac laptop's battery",
+      "url": "https://support.apple.com/en-au/guide/mac-help/mchlp1115/mac"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

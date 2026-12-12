@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-show-the-word-count-while-typing-in-google-docs",
+  "directAnswer": "Open Tools → Word count and check Display word count while typing.",
+  "summary": "The live counter is useful when you are trying to stay under a word limit.",
+  "sections": [
+    {
+      "id": "count-just-a-passage",
+      "heading": "Count just a passage",
+      "body": "Select that text, then open Word count. The whole-document count excludes headers, footers, and footnotes."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Enable the counter",
+      "detail": "Open Word count from Tools, check the display option, and click OK."
+    },
+    {
+      "title": "Choose what it displays",
+      "detail": "Click the counter near the bottom of the window to see the available metrics."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-show-the-word-count-while-typing-in-google-docs/cover.webp",
+      "alt": "Show a live word count. Tools → Word count → Display word count while typing.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Count the words in a document",
+      "url": "https://support.google.com/docs/answer/39003?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

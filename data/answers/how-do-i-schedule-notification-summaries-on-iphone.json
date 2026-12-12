@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-schedule-notification-summaries-on-iphone",
+  "directAnswer": "Open Settings → Notifications → Scheduled Summary, turn it on, choose apps, and set delivery times.",
+  "summary": "Use a summary for apps whose updates can wait, such as a shopping app. Keep time-sensitive apps on their usual delivery schedule.",
+  "sections": [
+    {
+      "id": "if-an-app-needs-to-notify-you-sooner",
+      "heading": "If an app needs to notify you sooner",
+      "body": "Remove that app from Scheduled Summary. You can adjust its other options on the app's page under Notifications."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the apps",
+      "detail": "In Scheduled Summary, turn the feature on and add the apps you want gathered together."
+    },
+    {
+      "title": "Set the times",
+      "detail": "Pick when you want each summary delivered. Start with one time you are likely to check your phone."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-schedule-notification-summaries-on-iphone/cover.webp",
+      "alt": "Scheduled Summary. Settings → Notifications → Scheduled Summary.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Change notification settings on iPhone",
+      "url": "https://support.apple.com/en-euro/guide/iphone/iph7c3d96bab/ios"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

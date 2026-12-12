@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-use-snap-layouts-in-windows-11",
+  "directAnswer": "Select a window, press Windows + Z, then choose a layout and the slot where you want the window.",
+  "summary": "Snap Layouts are useful when you want a browser and a document side by side at a predictable size.",
+  "sections": [
+    {
+      "id": "if-the-picker-is-missing",
+      "heading": "If the picker is missing",
+      "body": "Open Settings → System → Multitasking and check that Snap windows is enabled. Some windows also have minimum sizes that limit where they can fit."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the layout picker",
+      "detail": "Press Windows + Z in a window, or hover over its maximize button."
+    },
+    {
+      "title": "Fill the other slots",
+      "detail": "Pick a zone for the active window. Select another open app from the thumbnails when Windows offers to fill the remaining space."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-use-snap-layouts-in-windows-11/cover.webp",
+      "alt": "Snap windows into a layout. Select a window → Windows + Z → Choose a slot.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Snap your windows",
+      "url": "https://support.microsoft.com/en-us/windows/experience/snap-your-windows"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

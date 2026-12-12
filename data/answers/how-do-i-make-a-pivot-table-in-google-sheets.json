@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-make-a-pivot-table-in-google-sheets",
+  "directAnswer": "Select the source table, choose Insert → Pivot table, then add a row field and a value field.",
+  "summary": "A pivot table can summarize a list of expenses by category without adding a formula to each group.",
+  "sections": [
+    {
+      "id": "if-new-rows-don-t-appear",
+      "heading": "If new rows don't appear",
+      "body": "Check the source range. A range ending at row 100 won't include new entries below row 100 until you expand it."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the source and destination",
+      "detail": "Select a range with a header for each column. Insert a pivot table and choose a new or existing sheet."
+    },
+    {
+      "title": "Build a basic summary",
+      "detail": "In the editor, add Category under Rows and Amount under Values, then choose SUM to total each category."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-make-a-pivot-table-in-google-sheets/cover.webp",
+      "alt": "Make a pivot table. Select a table with headers → Insert → Pivot table → Set Rows and Values.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Create and use pivot tables",
+      "url": "https://support.google.com/docs/answer/1272900?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

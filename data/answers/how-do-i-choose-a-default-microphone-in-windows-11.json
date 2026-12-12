@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-choose-a-default-microphone-in-windows-11",
+  "directAnswer": "Open Settings → System → Sound and choose your microphone under Input.",
+  "summary": "This selects the source Windows offers to apps. For a headset, check that you picked its microphone rather than the laptop's built-in input.",
+  "sections": [
+    {
+      "id": "check-the-setting-inside-your-meeting-app",
+      "heading": "Check the setting inside your meeting app",
+      "body": "Open its audio settings and select the same microphone, or choose its system-default option."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select the input",
+      "detail": "Plug in or pair the microphone, then choose it under Input in Sound settings."
+    },
+    {
+      "title": "Test the signal",
+      "detail": "Open the selected microphone's properties and use the microphone test, or speak and look for movement in its input meter."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-choose-a-default-microphone-in-windows-11/cover.webp",
+      "alt": "Choose your microphone. Settings → System → Sound → Input → Select a microphone.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Set up and test microphones",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/drivers/how-to-set-up-and-test-microphones-in-windows"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

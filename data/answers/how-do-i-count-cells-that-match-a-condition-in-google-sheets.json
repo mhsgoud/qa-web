@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-count-cells-that-match-a-condition-in-google-sheets",
+  "directAnswer": "Use =COUNTIF(A2:A20,\"Done\") to count entries that match Done in that range.",
+  "summary": "COUNTIF is useful for counting task statuses without sorting or changing the table.",
+  "sections": [
+    {
+      "id": "point-to-a-cell-for-a-reusable-count",
+      "heading": "Point to a cell for a reusable count",
+      "body": "If E2 contains the label to count, use =COUNTIF(A2:A20,E2) and change E2 whenever you want a different result."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Pick the status range",
+      "detail": "Use the actual range of task statuses in your sheet."
+    },
+    {
+      "title": "Supply the criterion",
+      "detail": "Enter the formula in another cell. Replace \"Done\" with your label, or use a comparison such as \">10\" to count values above 10."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-count-cells-that-match-a-condition-in-google-sheets/cover.webp",
+      "alt": "Count matching cells. Choose a range → =COUNTIF(A2:A20,\"Done\") → Change the criterion.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – COUNTIF function",
+      "url": "https://support.google.com/docs/answer/3093480?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

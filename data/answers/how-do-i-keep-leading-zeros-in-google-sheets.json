@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-keep-leading-zeros-in-google-sheets",
+  "directAnswer": "For IDs or postal codes, set the column to Format → Number → Plain text before you enter the values.",
+  "summary": "Plain text keeps a code like 00127 exactly as typed.",
+  "sections": [
+    {
+      "id": "if-the-zeros-are-already-gone",
+      "heading": "If the zeros are already gone",
+      "body": "Re-enter the original codes if their lengths vary. For a known five-digit numeric display, custom number format 00000 can show padding while keeping the underlying number unchanged."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Format the cells first",
+      "detail": "Select the target range and set it to Plain text."
+    },
+    {
+      "title": "Enter a test value",
+      "detail": "Type an ID that starts with zero and check that all characters remain."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-keep-leading-zeros-in-google-sheets/cover.webp",
+      "alt": "Keep leading zeros. Select an ID column → Format → Number → Plain text.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Format numbers in a spreadsheet",
+      "url": "https://support.google.com/docs/answer/56470?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

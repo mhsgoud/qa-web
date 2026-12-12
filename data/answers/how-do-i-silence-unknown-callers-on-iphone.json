@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-silence-unknown-callers-on-iphone",
+  "directAnswer": "Open Settings → Apps → Phone. Under Screen Unknown Callers, choose Silence, or enable Silence Unknown Callers on older versions.",
+  "summary": "The iPhone sends calls it treats as unknown to voicemail. You can check the call history afterward.",
+  "sections": [
+    {
+      "id": "expecting-a-call-from-a-new-number",
+      "heading": "Expecting a call from a new number?",
+      "body": "Save the number first when you know it. If you expect a call from a delivery driver or clinic whose number you don't have, consider switching to Never temporarily."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Phone settings",
+      "detail": "In Settings, tap Apps and then Phone. On older iOS releases, Phone is in the main Settings list."
+    },
+    {
+      "title": "Select Silence",
+      "detail": "Open Screen Unknown Callers and choose Silence. If you see a Silence Unknown Callers switch instead, turn it on."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-silence-unknown-callers-on-iphone/cover.webp",
+      "alt": "Silence unknown callers. Settings → Apps → Phone → Screen Unknown Callers.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Manage unknown callers on iPhone",
+      "url": "https://support.apple.com/en-us/111106"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

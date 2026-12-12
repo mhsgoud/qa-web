@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-filter-a-shared-google-sheet-without-changing-other-users-view",
+  "directAnswer": "Use Data → Create filter view and set the filters in that view.",
+  "summary": "A filter view is helpful when several people work in the same sheet and you need to see only your own tasks.",
+  "sections": [
+    {
+      "id": "share-the-same-view-intentionally",
+      "heading": "Share the same view intentionally",
+      "body": "Open the saved filter view and copy its link from the browser. People who open that link can see that view too."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open a filter view",
+      "detail": "Select the table and choose Create filter view under Data. Some layouts group this under filter view commands."
+    },
+    {
+      "title": "Filter the column",
+      "detail": "Open a header's filter button and choose the values you want. Close the view when finished."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-filter-a-shared-google-sheet-without-changing-other-users-view/cover.webp",
+      "alt": "Filter only your view. Data → Create filter view → Set the filters.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Sort and filter your data",
+      "url": "https://support.google.com/docs/answer/3540681?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

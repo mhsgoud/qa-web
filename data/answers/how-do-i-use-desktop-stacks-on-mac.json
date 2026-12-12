@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-use-desktop-stacks-on-mac",
+  "directAnswer": "Click the desktop and choose View → Use Stacks to group desktop files.",
+  "summary": "Stacks can group screenshots, PDFs, and other files without moving them into new folders.",
+  "sections": [
+    {
+      "id": "find-an-item-inside-a-stack",
+      "heading": "Find an item inside a stack",
+      "body": "Click the stack to expand it. Choosing View → Use Stacks again returns the desktop to individual icons."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Turn on Stacks",
+      "detail": "Click the desktop background, then choose Use Stacks from the View menu."
+    },
+    {
+      "title": "Change the grouping",
+      "detail": "Open View → Group Stacks By and choose a rule such as Kind or Date Modified."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-use-desktop-stacks-on-mac/cover.webp",
+      "alt": "Tidy the desktop with Stacks. Click the desktop → View → Use Stacks → Choose a grouping.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Use desktop stacks on Mac",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mh35846/mac"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

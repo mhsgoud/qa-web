@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-extend-the-desktop-to-a-second-monitor-in-windows-11",
+  "directAnswer": "Connect the second monitor, press Windows + P, and choose Extend.",
+  "summary": "Extend gives you extra workspace. You can drag a window from one screen to the other.",
+  "sections": [
+    {
+      "id": "if-the-pointer-crosses-at-the-wrong-edge",
+      "heading": "If the pointer crosses at the wrong edge",
+      "body": "Adjust the monitor tiles so their shared edges line up. This matters when one screen sits higher than the other."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose Extend",
+      "detail": "Connect and power on the monitor. Open the projection menu with Windows + P and select Extend."
+    },
+    {
+      "title": "Match the physical layout",
+      "detail": "Open Settings → System → Display. Use Identify to see monitor numbers, then drag their tiles to match how the screens are placed and apply the change."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-extend-the-desktop-to-a-second-monitor-in-windows-11/cover.webp",
+      "alt": "Extend to a second monitor. Connect the display → Windows + P → Extend.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Use multiple monitors in Windows",
+      "url": "https://support.microsoft.com/en-gb/windows/hardware/display-graphics/how-to-use-multiple-monitors-in-windows"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

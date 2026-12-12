@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-reduce-white-point-on-iphone",
+  "directAnswer": "Go to Settings → Accessibility → Display & Text Size, switch on Reduce White Point, and adjust its slider.",
+  "summary": "Use this when bright whites still feel harsh even after you turn down the regular brightness.",
+  "sections": [
+    {
+      "id": "if-the-phone-looks-too-dim-outdoors",
+      "heading": "If the phone looks too dim outdoors",
+      "body": "Lower the Reduce White Point percentage or switch it off before raising the brightness in Control Center."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the accessibility display settings",
+      "detail": "In Settings, tap Accessibility and then Display & Text Size."
+    },
+    {
+      "title": "Adjust the effect",
+      "detail": "Turn on Reduce White Point. Move its slider while looking at a screen with a white background to find a comfortable level."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-reduce-white-point-on-iphone/cover.webp",
+      "alt": "Reduce White Point. Settings → Display & Text Size → Reduce White Point.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Make text easier to read on iPhone",
+      "url": "https://support.apple.com/en-euro/guide/iphone/iph3c076905a/ios"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

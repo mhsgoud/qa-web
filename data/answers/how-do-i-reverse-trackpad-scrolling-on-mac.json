@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-reverse-trackpad-scrolling-on-mac",
+  "directAnswer": "Go to System Settings → Trackpad → Scroll & Zoom and toggle Natural scrolling.",
+  "summary": "With Natural scrolling on, the content moves in the direction your fingers move, as it does on a touchscreen.",
+  "sections": [
+    {
+      "id": "using-a-mouse-as-well",
+      "heading": "Using a mouse as well?",
+      "body": "Check Mouse settings after changing the trackpad. macOS can apply the scroll-direction choice to both devices."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Scroll & Zoom",
+      "detail": "Choose Trackpad in System Settings and open its Scroll & Zoom settings."
+    },
+    {
+      "title": "Switch the direction",
+      "detail": "Toggle Natural scrolling, then use two fingers to scroll a long page and see which direction you prefer."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-reverse-trackpad-scrolling-on-mac/cover.webp",
+      "alt": "Change scroll direction. System Settings → Trackpad → Scroll & Zoom → Natural scrolling.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Change Trackpad settings on Mac",
+      "url": "https://support.apple.com/en-mz/guide/mac-help/mchlp1226/mac"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

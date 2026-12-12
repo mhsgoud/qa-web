@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-schedule-dark-mode-on-iphone",
+  "directAnswer": "Turn on Automatic under Settings → Display & Brightness, then use Options to set the Dark Mode schedule.",
+  "summary": "A sunset schedule changes with the time of year. A custom schedule is useful if you want the same hours every day.",
+  "sections": [
+    {
+      "id": "an-app-still-looks-light",
+      "heading": "An app still looks light",
+      "body": "Some apps offer a separate theme setting. Look for an option such as System in that app if you want it to follow the iPhone schedule."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Turn on Automatic appearance",
+      "detail": "Under Appearance, enable Automatic."
+    },
+    {
+      "title": "Pick your schedule",
+      "detail": "Tap Options. Choose Sunset to Sunrise, or choose Custom Schedule and enter the times for Light and Dark appearance."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-schedule-dark-mode-on-iphone/cover.webp",
+      "alt": "Schedule Dark Mode. Settings → Display & Brightness → Automatic.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Use Dark Mode on iPhone and iPad",
+      "url": "https://support.apple.com/en-us/108350"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

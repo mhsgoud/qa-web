@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-show-the-path-bar-in-mac-finder",
+  "directAnswer": "In Finder, choose View → Show Path Bar, or press Option + Command + P.",
+  "summary": "The bar at the bottom of the window shows where the folder sits in the file hierarchy.",
+  "sections": [
+    {
+      "id": "useful-when-two-folders-have-the-same-name",
+      "heading": "Useful when two folders have the same name",
+      "body": "Select the folder in Finder and look at the names to its left in the path bar. This can distinguish a local Documents folder from one in cloud storage."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Show the path",
+      "detail": "Bring Finder to the front and select Show Path Bar in the View menu."
+    },
+    {
+      "title": "Go up a level",
+      "detail": "Double-click a folder name in the path bar to jump to that parent folder."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-show-the-path-bar-in-mac-finder/cover.webp",
+      "alt": "Show the Finder path bar. Finder → View → Show Path Bar.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Get file, folder, and disk information on Mac",
+      "url": "https://support.apple.com/en-qa/guide/mac-help/mchlp1774/mac"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

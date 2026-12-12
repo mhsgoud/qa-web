@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-turn-on-keyboard-haptics-on-iphone",
+  "directAnswer": "Open Settings → Sounds & Haptics → Keyboard Feedback and turn on Haptic.",
+  "summary": "Haptic feedback is the small tap you feel when pressing a key. The keyboard sound has its own switch.",
+  "sections": [
+    {
+      "id": "if-you-can-t-feel-anything",
+      "heading": "If you can't feel anything",
+      "body": "Check that Vibration is allowed under Settings → Accessibility → Touch. Start the test with Apple's keyboard if you also use a third-party one."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Keyboard Feedback",
+      "detail": "Find Sounds & Haptics in Settings and tap Keyboard Feedback."
+    },
+    {
+      "title": "Turn on Haptic",
+      "detail": "Switch Haptic on and type a few letters in Notes to check how it feels."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-on-keyboard-haptics-on-iphone/cover.webp",
+      "alt": "Keyboard haptics. Settings → Sounds & Haptics → Keyboard Feedback.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Change how your iPhone keyboard sounds or vibrates",
+      "url": "https://support.apple.com/en-us/102463"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

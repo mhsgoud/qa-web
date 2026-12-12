@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-allow-calls-from-specific-people-in-iphone-focus",
+  "directAnswer": "Open the Focus under Settings → Focus, choose People, and configure Allow Notifications From and the allowed callers.",
+  "summary": "This is useful if you want fewer interruptions during a meeting and still need to hear from someone at home.",
+  "sections": [
+    {
+      "id": "check-repeated-calls-separately",
+      "heading": "Check repeated calls separately",
+      "body": "The option for repeated calls can let a second call from the same person through within three minutes. Set it according to how you want the Focus to behave."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Pick the Focus that is active",
+      "detail": "Open Settings → Focus and select the profile you use during that time."
+    },
+    {
+      "title": "Check People and Calls From",
+      "detail": "Use Allow Notifications From and add the relevant contacts. In the calls options, check which group of callers is allowed."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-allow-calls-from-specific-people-in-iphone-focus/cover.webp",
+      "alt": "Allow calls in Focus. Settings → Focus → Pick a Focus → People / Calls From.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Allow or silence notifications for a Focus",
+      "url": "https://support.apple.com/en-mt/guide/iphone/iph21d43af5b/ios"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

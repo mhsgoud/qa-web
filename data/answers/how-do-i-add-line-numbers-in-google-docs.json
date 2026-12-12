@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-add-line-numbers-in-google-docs",
+  "directAnswer": "In Pages mode, choose Tools → Line numbers and enable Show line numbers in the sidebar.",
+  "summary": "Line numbers make it easier for a reviewer to refer to a specific place in a draft.",
+  "sections": [
+    {
+      "id": "keep-the-scope-narrow",
+      "heading": "Keep the scope narrow",
+      "body": "Use the section option if numbers should appear only in one part of a document, such as an appendix."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the line number sidebar",
+      "detail": "Switch to Pages in File → Page setup if needed. Then open Tools → Line numbers."
+    },
+    {
+      "title": "Set the numbering pattern",
+      "detail": "Enable Show line numbers and choose whether the count continues through the document or restarts on each page or section."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-add-line-numbers-in-google-docs/cover.webp",
+      "alt": "Add line numbers. Pages mode → Tools → Line numbers → Show line numbers.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Use line numbers in Google Docs",
+      "url": "https://support.google.com/docs/answer/13820512?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

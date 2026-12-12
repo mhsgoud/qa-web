@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-protect-a-range-in-google-sheets",
+  "directAnswer": "Select the range, open Data → Protect sheets and ranges, and set editing permissions.",
+  "summary": "Protect formula cells or headers when you want teammates to edit inputs elsewhere on the sheet.",
+  "sections": [
+    {
+      "id": "protection-controls-edits",
+      "heading": "Protection controls edits",
+      "body": "People who can see the file can still see the cells. Manage access to the file itself if some data should be private."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Confirm the range",
+      "detail": "Select the cells to protect and open the protection panel from Data. Check the range shown."
+    },
+    {
+      "title": "Choose the permission",
+      "detail": "Use Set permissions, then decide whether to show a warning or restrict editing to specified people."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-protect-a-range-in-google-sheets/cover.webp",
+      "alt": "Protect a range. Select the cells → Data → Protect sheets and ranges → Set permissions.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Protect, hide and edit sheets",
+      "url": "https://support.google.com/docs/answer/1218656?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

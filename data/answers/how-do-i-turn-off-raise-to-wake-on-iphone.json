@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-turn-off-raise-to-wake-on-iphone",
+  "directAnswer": "In Settings → Display & Brightness, turn off Raise to Wake.",
+  "summary": "This stops picking up the phone from waking the screen. It is useful when the Lock Screen lights up every time you move the phone on your desk.",
+  "sections": [
+    {
+      "id": "wake-it-when-you-need-it",
+      "heading": "Wake it when you need it",
+      "body": "Use the side button. On a supported model, tapping the screen can also wake it if Tap to Wake is enabled."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Change the wake setting",
+      "detail": "Open Display & Brightness and switch off Raise to Wake."
+    },
+    {
+      "title": "Check it with the phone locked",
+      "detail": "Press the side button to lock it. Set it down, then lift it again without tapping the display."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-off-raise-to-wake-on-iphone/cover.webp",
+      "alt": "Raise to Wake. Settings → Display & Brightness → Raise to Wake.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Wake, unlock, and lock iPhone",
+      "url": "https://support.apple.com/guide/iphone/wake-unlock-and-lock-iph5a0b5b9c5/27/ios/27"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

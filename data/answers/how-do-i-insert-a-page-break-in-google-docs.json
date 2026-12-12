@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-insert-a-page-break-in-google-docs",
+  "directAnswer": "Put your cursor before the content that should start on the next page, then choose Insert → Break → Page break.",
+  "summary": "A page break moves with surrounding edits, so a chapter can keep starting on its own page.",
+  "sections": [
+    {
+      "id": "remove-an-unwanted-break",
+      "heading": "Remove an unwanted break",
+      "body": "Place the cursor right after the break and press Backspace or Delete on a Mac. Check for extra empty paragraphs if a blank page stays behind."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the starting point",
+      "detail": "Click just before the first character or heading that should move."
+    },
+    {
+      "title": "Insert the break",
+      "detail": "Use Insert → Break → Page break. If you are in Pageless mode, switch the document to Pages first."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-insert-a-page-break-in-google-docs/cover.webp",
+      "alt": "Start on a new page. Place the cursor → Insert → Break → Page break.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Add page breaks and move margins",
+      "url": "https://support.google.com/docs/answer/11526892?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

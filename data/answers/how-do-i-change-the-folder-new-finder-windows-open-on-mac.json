@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-the-folder-new-finder-windows-open-on-mac",
+  "directAnswer": "In Finder → Settings → General, change New Finder windows show to the folder you want.",
+  "summary": "Set this to Downloads or a frequently used project folder to avoid opening the same location manually every time.",
+  "sections": [
+    {
+      "id": "this-applies-to-new-finder-windows",
+      "heading": "This applies to new Finder windows",
+      "body": "Opening a folder from a link or the sidebar still takes you straight to the location you selected."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open General settings",
+      "detail": "Bring Finder to the front and open Finder → Settings → General."
+    },
+    {
+      "title": "Pick your folder",
+      "detail": "Use the New Finder windows show menu. Choose Other if the folder you need isn't listed, then press Command + N to check."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-the-folder-new-finder-windows-open-on-mac/cover.webp",
+      "alt": "Default Finder folder. Finder → Settings → General → New Finder windows show.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Change Finder settings on Mac",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchlp2803/27/mac/27"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

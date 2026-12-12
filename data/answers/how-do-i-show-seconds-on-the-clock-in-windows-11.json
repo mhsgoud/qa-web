@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-show-seconds-on-the-clock-in-windows-11",
+  "directAnswer": "In Settings → Time & language → Date & time, expand the system tray time setting and enable Show seconds.",
+  "summary": "Once enabled, seconds tick in the taskbar clock without opening the calendar.",
+  "sections": [
+    {
+      "id": "why-the-switch-mentions-power",
+      "heading": "Why the switch mentions power",
+      "body": "Updating the clock every second can use more power. You can turn seconds off again if you only needed them temporarily."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the clock options",
+      "detail": "Open Date & time in Settings. Turn on Show time and date in the System tray if it is off, then expand it."
+    },
+    {
+      "title": "Enable seconds",
+      "detail": "Check Show seconds in system tray clock. If you have an older Windows 11 build, check Personalization → Taskbar → Taskbar behaviors for the same option."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-show-seconds-on-the-clock-in-windows-11/cover.webp",
+      "alt": "Show clock seconds. Settings → Date & time → System tray clock → Show seconds.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Customize time and date in the taskbar",
+      "url": "https://support.microsoft.com/en-us/windows/experience/personalization/customize-the-taskbar-in-windows"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

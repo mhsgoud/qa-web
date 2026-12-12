@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-show-file-extensions-on-mac",
+  "directAnswer": "Open Finder → Settings → Advanced and check Show all filename extensions.",
+  "summary": "This makes endings such as .pdf and .jpg visible in Finder, so you can tell similarly named files apart.",
+  "sections": [
+    {
+      "id": "show-an-extension-for-just-one-file",
+      "heading": "Show an extension for just one file",
+      "body": "With the global option off, select the file, press Command + I, and expand Name & Extension. Clear Hide extension for that file."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Finder settings",
+      "detail": "Click the Finder icon in the Dock, then choose Finder → Settings from the menu bar."
+    },
+    {
+      "title": "Make extensions visible",
+      "detail": "Open Advanced and check Show all filename extensions. Look at a folder with several file types to see the difference."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-show-file-extensions-on-mac/cover.webp",
+      "alt": "Show filename extensions. Finder → Settings → Advanced → Show all filename extensions.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Show or hide filename extensions on Mac",
+      "url": "https://support.apple.com/en-hk/guide/mac-help/mchlp2304/mac"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

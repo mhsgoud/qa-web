@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-double-space-text-in-google-docs",
+  "directAnswer": "Select the text and choose Format → Line & paragraph spacing → Double.",
+  "summary": "Double spacing sets the gap between lines. You can apply it to a whole document or only the paragraphs you select.",
+  "sections": [
+    {
+      "id": "if-the-gaps-between-paragraphs-still-look-large",
+      "heading": "If the gaps between paragraphs still look large",
+      "body": "Check the before- and after-paragraph spacing options in the same menu."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select the scope",
+      "detail": "Highlight a passage, or press Ctrl + A on Windows or Command + A on Mac to select the document text."
+    },
+    {
+      "title": "Apply Double",
+      "detail": "Open Format → Line & paragraph spacing and choose Double."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-double-space-text-in-google-docs/cover.webp",
+      "alt": "Double-space paragraphs. Select the text → Format → Line spacing → Double.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Change paragraph formatting and line spacing",
+      "url": "https://support.google.com/docs/answer/1663349?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

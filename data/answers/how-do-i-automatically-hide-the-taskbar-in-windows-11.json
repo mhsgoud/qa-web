@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-automatically-hide-the-taskbar-in-windows-11",
+  "directAnswer": "Open Taskbar settings → Taskbar behaviors and check Automatically hide the taskbar.",
+  "summary": "The taskbar slides away when you are working. Move the pointer to the bottom edge to bring it back.",
+  "sections": [
+    {
+      "id": "when-it-stays-visible",
+      "heading": "When it stays visible",
+      "body": "An app may be asking for your attention. Check for a flashing icon or open dialog before you change the setting again."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the taskbar controls",
+      "detail": "Right-click an empty area of the taskbar, choose Taskbar settings and expand Taskbar behaviors."
+    },
+    {
+      "title": "Enable auto-hide",
+      "detail": "Check Automatically hide the taskbar. Move your pointer away, then back to the bottom edge to test it."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-automatically-hide-the-taskbar-in-windows-11/cover.webp",
+      "alt": "Auto-hide the taskbar. Taskbar settings → Taskbar behaviors → Automatically hide.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Customize the taskbar in Windows",
+      "url": "https://support.microsoft.com/en-us/windows/experience/personalization/customize-the-taskbar-in-windows"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

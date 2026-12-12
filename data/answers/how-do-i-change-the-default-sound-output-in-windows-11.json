@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-the-default-sound-output-in-windows-11",
+  "directAnswer": "Open Settings → System → Sound and select your preferred device under Output.",
+  "summary": "This is useful after a monitor or dock takes over the audio when you plug it in.",
+  "sections": [
+    {
+      "id": "if-just-one-app-still-plays-elsewhere",
+      "heading": "If just one app still plays elsewhere",
+      "body": "Check Settings → System → Sound → Volume mixer and the app's own audio settings. A meeting app can keep its own speaker choice."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Connect the speakers or headphones",
+      "detail": "Make sure the device is plugged in or paired."
+    },
+    {
+      "title": "Select it under Output",
+      "detail": "Open Sound and choose the device you want Windows to use. Play something to confirm where the audio goes."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-the-default-sound-output-in-windows-11/cover.webp",
+      "alt": "Choose a sound output. Settings → System → Sound → Output → Choose a device.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Troubleshoot sound output and volume",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/audio/fix-low-or-quiet-sound-in-windows"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

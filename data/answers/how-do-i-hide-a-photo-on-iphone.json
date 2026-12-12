@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-hide-a-photo-on-iphone",
+  "directAnswer": "In Photos, touch and hold the photo thumbnail, choose Hide, and confirm.",
+  "summary": "The photo moves to Hidden. It no longer appears in the main library view.",
+  "sections": [
+    {
+      "id": "hide-the-album-from-view-too",
+      "heading": "Hide the album from view too",
+      "body": "In recent iOS versions, open Settings → Apps → Photos and turn off Show Hidden Album. Switch it back on when you need to find the hidden items."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Hide the item",
+      "detail": "Open Photos and touch and hold a thumbnail. Choose Hide and confirm."
+    },
+    {
+      "title": "Find it again",
+      "detail": "Look for Hidden under Utilities in Photos. On newer layouts, Utilities is under Collections. Unlock the album if prompted."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-hide-a-photo-on-iphone/cover.webp",
+      "alt": "Hide a photo. Photos → Hold the thumbnail → Hide.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Hide photos using the Hidden album",
+      "url": "https://support.apple.com/en-us/104987"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

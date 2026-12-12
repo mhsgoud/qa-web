@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-copy-the-full-path-of-a-file-on-mac",
+  "directAnswer": "Select the file in Finder and press Option + Command + C to copy its pathname.",
+  "summary": "This is useful for pasting the exact location into an app dialog or a support message.",
+  "sections": [
+    {
+      "id": "a-pathname-points-to-a-location",
+      "heading": "A pathname points to a location",
+      "body": "Someone on another Mac may have a different folder path. Share the file itself or a cloud link if another person needs to open it."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Copy the pathname",
+      "detail": "Select the file or folder in Finder and press Option + Command + C."
+    },
+    {
+      "title": "Paste it where you need it",
+      "detail": "Use Command + V in a text field. A full local path often starts with /Users or /Volumes."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-copy-the-full-path-of-a-file-on-mac/cover.webp",
+      "alt": "Copy a file's full path. Select a file in Finder → Option + Command + C → Paste the pathname.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Mac keyboard shortcuts",
+      "url": "https://support.apple.com/en-us/102650"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

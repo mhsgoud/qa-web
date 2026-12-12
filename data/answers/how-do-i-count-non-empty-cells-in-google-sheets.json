@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-count-non-empty-cells-in-google-sheets",
+  "directAnswer": "Use =COUNTA(A2:A20) to count filled cells in A2 through A20.",
+  "summary": "COUNTA counts text, numbers, and other values. Start at row 2 if row 1 is the header you want excluded.",
+  "sections": [
+    {
+      "id": "if-the-count-seems-too-high",
+      "heading": "If the count seems too high",
+      "body": "A cell with a space or a formula that returns an empty string can count as a value. Check apparently blank cells before assuming the result is wrong."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Pick the range",
+      "detail": "Identify the cells whose entries you want to count."
+    },
+    {
+      "title": "Enter the formula",
+      "detail": "In a different cell, enter =COUNTA(A2:A20), adjusting the range for your sheet."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-count-non-empty-cells-in-google-sheets/cover.webp",
+      "alt": "Count filled cells. Choose a data range → =COUNTA(A2:A20) → Exclude the header.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – COUNTA function",
+      "url": "https://support.google.com/docs/answer/3093991?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-make-a-checklist-in-google-docs",
+  "directAnswer": "Choose Format → Bullets & numbering → Checklist, then pick the style you want.",
+  "summary": "A checklist is useful for packing lists and review tasks where you want to tick each item as you go.",
+  "sections": [
+    {
+      "id": "go-back-to-regular-text",
+      "heading": "Go back to regular text",
+      "body": "Press Enter again on an empty checklist item to end the list."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select the items or start with a blank line",
+      "detail": "Put each item on its own paragraph. Select the list and open the Checklist submenu."
+    },
+    {
+      "title": "Choose the mark-off style",
+      "detail": "Pick whether checked items should be crossed out. Press Enter after an item to add another box."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-make-a-checklist-in-google-docs/cover.webp",
+      "alt": "Make a checklist. Select task paragraphs → Format → Bullets & numbering → Checklist.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Create lists, checklists and hanging indents",
+      "url": "https://support.google.com/docs/answer/3300615?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

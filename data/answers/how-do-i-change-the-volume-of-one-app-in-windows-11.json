@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-the-volume-of-one-app-in-windows-11",
+  "directAnswer": "Open Settings → System → Sound → Volume mixer and adjust that app's volume under Apps.",
+  "summary": "Use the per-app slider to quiet a game while keeping your browser or call at the same volume.",
+  "sections": [
+    {
+      "id": "if-you-can-t-find-the-app",
+      "heading": "If you can't find the app",
+      "body": "Make sure it is open and playing. Browsers may show up under their app name with one slider for audio from multiple tabs."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Start audio in the app",
+      "detail": "Play something in the app so an audio session is active."
+    },
+    {
+      "title": "Adjust the app's slider",
+      "detail": "In Volume mixer, find the app under Apps and move its slider. Check that the app itself is also unmuted."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-the-volume-of-one-app-in-windows-11/cover.webp",
+      "alt": "Volume for one app. Settings → Sound → Volume mixer → Apps → Volume.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Check volume and audio for individual apps",
+      "url": "https://support.microsoft.com/en-au/windows/hardware/audio/fix-app-audio-not-working-while-system-sounds-work-in-windows"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

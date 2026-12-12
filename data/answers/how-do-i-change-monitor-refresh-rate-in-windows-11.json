@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-monitor-refresh-rate-in-windows-11",
+  "directAnswer": "Open Settings → System → Display → Advanced display, choose your monitor, and select a refresh rate.",
+  "summary": "A higher rate can make motion and scrolling look smoother on a display that supports it.",
+  "sections": [
+    {
+      "id": "if-the-advertised-rate-is-missing",
+      "heading": "If the advertised rate is missing",
+      "body": "Check the current resolution and the monitor, port and cable specifications. A monitor can support different maximum rates over different inputs."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Pick the correct monitor",
+      "detail": "Open Advanced display and use the selector at the top if more than one screen is connected."
+    },
+    {
+      "title": "Choose a supported rate",
+      "detail": "Select a value under Choose a refresh rate. Confirm the new setting if Windows asks."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-monitor-refresh-rate-in-windows-11/cover.webp",
+      "alt": "Monitor refresh rate. Settings → Display → Advanced display → Choose a refresh rate.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Change your monitor refresh rate",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-the-refresh-rate-on-your-monitor-in-windows"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

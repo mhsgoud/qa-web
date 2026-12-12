@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-add-a-widget-to-the-iphone-lock-screen",
+  "directAnswer": "Touch and hold the Lock Screen, tap Customize, and choose widgets in the area below the clock.",
+  "summary": "The widget selection depends on the apps you have installed. A weather or calendar widget can give you a useful glance without unlocking.",
+  "sections": [
+    {
+      "id": "make-room-for-another-widget",
+      "heading": "Make room for another widget",
+      "body": "Use the minus button on an existing widget while editing. Some widgets are wider than others, so you may need to remove two small ones."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the Lock Screen editor",
+      "detail": "Unlock with Face ID or your passcode if prompted, then touch and hold the Lock Screen. Tap Customize and select the Lock Screen."
+    },
+    {
+      "title": "Choose a widget",
+      "detail": "Tap the widget area below the clock. Select a widget, close the picker, and tap Done."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-add-a-widget-to-the-iphone-lock-screen/cover.webp",
+      "alt": "Lock Screen widgets. Hold the Lock Screen → Customize → Tap the widget area.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Create a custom iPhone Lock Screen",
+      "url": "https://support.apple.com/guide/iphone/create-a-custom-lock-screen-iph4d0e6c351/27/ios/27"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

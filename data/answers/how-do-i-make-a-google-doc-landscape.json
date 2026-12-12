@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-make-a-google-doc-landscape",
+  "directAnswer": "Open File → Page setup, select Pages, choose Landscape, and click OK.",
+  "summary": "Landscape makes the page wider, which is useful for a large table or a chart you plan to print.",
+  "sections": [
+    {
+      "id": "rotate-just-part-of-the-document",
+      "heading": "Rotate just part of the document",
+      "body": "Select the content first and use the Selected content option if offered. You can also use section breaks to manage orientations in different sections."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Page setup",
+      "detail": "On a computer, go to File → Page setup and use the Pages tab."
+    },
+    {
+      "title": "Apply Landscape",
+      "detail": "Set the orientation to Landscape and check the scope under Apply to if it appears."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-make-a-google-doc-landscape/cover.webp",
+      "alt": "Switch to landscape. File → Page setup → Pages → Landscape.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Change page settings in Google Docs",
+      "url": "https://support.google.com/docs/answer/10296604?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

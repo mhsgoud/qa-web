@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-show-the-battery-percentage-on-iphone",
+  "directAnswer": "Open Settings → Battery and turn on Battery Percentage.",
+  "summary": "This puts the number in or beside the battery icon, depending on your iPhone model.",
+  "sections": [
+    {
+      "id": "check-it-without-changing-settings",
+      "heading": "Check it without changing Settings",
+      "body": "On a Face ID iPhone, swipe down from the top-right corner to see the percentage in Control Center. This is handy if you only want an occasional reading."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the Battery page",
+      "detail": "Open Settings and scroll to Battery."
+    },
+    {
+      "title": "Turn on the percentage",
+      "detail": "Switch on Battery Percentage and check the top of the screen."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-show-the-battery-percentage-on-iphone/cover.webp",
+      "alt": "Battery percentage. Settings → Battery → Battery Percentage.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Show the iPhone battery percentage",
+      "url": "https://support.apple.com/guide/iphone/iph4747a74a9/ios"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

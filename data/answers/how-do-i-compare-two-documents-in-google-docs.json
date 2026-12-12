@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-compare-two-documents-in-google-docs",
+  "directAnswer": "Open the first Google Doc, choose Tools → Compare documents, and select the other document.",
+  "summary": "Docs creates a separate comparison file with suggested edits. Both originals stay available.",
+  "sections": [
+    {
+      "id": "if-you-only-need-an-earlier-draft-of-the-same-file",
+      "heading": "If you only need an earlier draft of the same file",
+      "body": "Check File → Version history first. It may already show the revision you want to compare."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose the baseline",
+      "detail": "Open the document you want to treat as the starting version. In Tools, click Compare documents."
+    },
+    {
+      "title": "Select the comparison file",
+      "detail": "Pick the second document and enter the name to attribute the changes to if prompted. Run the comparison and open the result."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-compare-two-documents-in-google-docs/cover.webp",
+      "alt": "Compare two documents. Open the first document → Tools → Compare documents → Pick the second file.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Compare documents in Google Docs",
+      "url": "https://support.google.com/docs/answer/18512262?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

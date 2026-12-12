@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-skip-page-number-on-the-first-page-in-google-docs",
+  "directAnswer": "In Pages mode, use Insert → Page elements → Page number and pick a layout that skips the first page, or set it in More options.",
+  "summary": "This leaves a title page without a printed number. You can still add numbers to the following pages.",
+  "sections": [
+    {
+      "id": "if-the-second-page-must-show-1",
+      "heading": "If the second page must show 1",
+      "body": "Use a section break after the cover and set the next section's page numbering to start at 1. Check the first numbered page before exporting."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose a page number layout",
+      "detail": "Go to Insert → Page elements → Page number. Choose a preview that starts numbering after the first page."
+    },
+    {
+      "title": "Adjust the numbering if needed",
+      "detail": "Use More options and check the first-page and start-number controls."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-skip-page-number-on-the-first-page-in-google-docs/cover.webp",
+      "alt": "Skip the cover page number. Pages mode → Insert → Page elements → Page number.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Use page numbers and footnotes",
+      "url": "https://support.google.com/docs/answer/86629?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

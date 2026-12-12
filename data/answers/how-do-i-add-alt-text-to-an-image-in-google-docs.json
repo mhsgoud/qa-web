@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-add-alt-text-to-an-image-in-google-docs",
+  "directAnswer": "Select the image, open Image options → Alt text, and enter a short description of what the image communicates.",
+  "summary": "Good alt text gives a reader using a screen reader the information they need from the image.",
+  "sections": [
+    {
+      "id": "check-the-purpose-of-the-image",
+      "heading": "Check the purpose of the image",
+      "body": "A route diagram needs the important steps in text. A screenshot used simply to show where to click needs the control name and location."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the image controls",
+      "detail": "Click the image and open Image options. Select Alt text."
+    },
+    {
+      "title": "Write for the surrounding text",
+      "detail": "Briefly explain the relevant detail. For a graph, give the main pattern if it isn't already described in the document."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-add-alt-text-to-an-image-in-google-docs/cover.webp",
+      "alt": "Add image alt text. Select the image → Image options → Alt text.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Make a document more accessible",
+      "url": "https://support.google.com/docs/answer/6199477?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

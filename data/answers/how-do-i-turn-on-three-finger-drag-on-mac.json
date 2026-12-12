@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-turn-on-three-finger-drag-on-mac",
+  "directAnswer": "Open System Settings → Accessibility → Pointer Control → Trackpad Options and choose Three Finger Drag as the dragging style.",
+  "summary": "With three-finger drag, you can move a window by sliding three fingers along the trackpad without pressing down.",
+  "sections": [
+    {
+      "id": "try-it-on-a-window-title-bar",
+      "heading": "Try it on a window title bar",
+      "body": "Place the pointer over the title bar and move three fingers together. Some other trackpad gestures may switch to four fingers to avoid a conflict."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Trackpad Options",
+      "detail": "Under Accessibility, choose Pointer Control and click Trackpad Options."
+    },
+    {
+      "title": "Set the dragging style",
+      "detail": "Enable Use trackpad for dragging, select Three Finger Drag, and click OK."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-turn-on-three-finger-drag-on-mac/cover.webp",
+      "alt": "Three-finger drag. Accessibility → Pointer Control → Trackpad Options → Three Finger Drag.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Turn on three finger drag for your Mac trackpad",
+      "url": "https://support.apple.com/en-ae/102341"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

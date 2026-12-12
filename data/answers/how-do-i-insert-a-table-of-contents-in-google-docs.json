@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-insert-a-table-of-contents-in-google-docs",
+  "directAnswer": "Apply heading styles, then choose Insert → Page elements → Table of contents where you want the list.",
+  "summary": "Docs uses your headings to build the entries, so set the section levels before inserting the contents.",
+  "sections": [
+    {
+      "id": "update-it-after-editing-headings",
+      "heading": "Update it after editing headings",
+      "body": "Click the table and use Refresh after renaming or moving sections. Use Pages mode if you need page numbers."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Mark your sections",
+      "detail": "Give the main titles and subheadings Heading styles using the toolbar."
+    },
+    {
+      "title": "Insert the contents",
+      "detail": "Click where the list should go. In Insert → Page elements, choose Table of contents and pick a layout."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-insert-a-table-of-contents-in-google-docs/cover.webp",
+      "alt": "Insert a table of contents. Apply heading styles → Insert → Page elements → Table of contents.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Add a heading or table of contents",
+      "url": "https://support.google.com/docs/answer/116338?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

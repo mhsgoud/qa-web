@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-show-formulas-in-google-sheets",
+  "directAnswer": "Choose View → Show → Formulas to display formulas in the grid.",
+  "summary": "This makes it easier to spot a formula that refers to the wrong row without opening every cell individually.",
+  "sections": [
+    {
+      "id": "return-to-the-normal-view",
+      "heading": "Return to the normal view",
+      "body": "Toggle Formulas off from the same menu to see calculated values in the grid again."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Enable formula view",
+      "detail": "Open the View menu, expand Show, and select Formulas."
+    },
+    {
+      "title": "Inspect the references",
+      "detail": "Compare neighboring formulas to see where a range changes. You can also select a single cell and read its formula in the formula bar."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-show-formulas-in-google-sheets/cover.webp",
+      "alt": "Show formulas in the grid. View → Show → Formulas.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Keyboard shortcuts for Google Sheets",
+      "url": "https://support.google.com/docs/answer/181110?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

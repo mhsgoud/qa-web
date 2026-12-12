@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-enable-two-finger-right-click-on-mac",
+  "directAnswer": "Open System Settings → Trackpad → Point & Click and set Secondary click to click or tap with two fingers.",
+  "summary": "Secondary click opens the context menu for a file, link, or other item under the pointer.",
+  "sections": [
+    {
+      "id": "a-keyboard-alternative",
+      "heading": "A keyboard alternative",
+      "body": "Hold Control while clicking to open a context menu. This works even if you leave the two-finger gesture off."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find Secondary click",
+      "detail": "Open Trackpad in System Settings and choose Point & Click."
+    },
+    {
+      "title": "Choose the two-finger gesture",
+      "detail": "Set Secondary click to its two-finger option. Try it on a Finder file to check that the context menu opens."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-enable-two-finger-right-click-on-mac/cover.webp",
+      "alt": "Two-finger right-click. System Settings → Trackpad → Point & Click → Secondary click.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Change Trackpad settings on Mac",
+      "url": "https://support.apple.com/en-mz/guide/mac-help/mchlp1226/mac"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

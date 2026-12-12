@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-change-safaris-download-folder-on-mac",
+  "directAnswer": "Open Safari → Settings → General and change File download location.",
+  "summary": "This setting controls future Safari downloads, so you can send them straight to a dedicated folder.",
+  "sections": [
+    {
+      "id": "choose-a-location-each-time",
+      "heading": "Choose a location each time",
+      "body": "Select Ask for each download if you regularly save downloads into different project folders. Files you downloaded earlier stay in their previous folders."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Safari settings",
+      "detail": "In Safari, choose Safari → Settings and open General."
+    },
+    {
+      "title": "Choose a save location",
+      "detail": "Use File download location to pick a folder or select Other to browse for one. Download a small file to confirm."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-safaris-download-folder-on-mac/cover.webp",
+      "alt": "Safari download folder. Safari → Settings → General → File download location.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Change General settings in Safari",
+      "url": "https://support.apple.com/en-gb/guide/safari/ibrw1072/26.0/mac/26"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

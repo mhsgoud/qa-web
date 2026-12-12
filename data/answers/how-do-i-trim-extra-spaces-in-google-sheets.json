@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-trim-extra-spaces-in-google-sheets",
+  "directAnswer": "Select the cells and choose Data → Data cleanup → Trim whitespace.",
+  "summary": "This is useful after pasting names or categories with leading or trailing spaces that make matches fail.",
+  "sections": [
+    {
+      "id": "some-imported-spaces-remain",
+      "heading": "Some imported spaces remain",
+      "body": "Google notes that non-breaking spaces are left intact. If a cleaned value still won't match, check for that character before retyping the whole column."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select a text range",
+      "detail": "Highlight the cells to clean, such as a pasted column of team names."
+    },
+    {
+      "title": "Trim the spaces",
+      "detail": "Choose Trim whitespace. Review the result if any spacing inside the text is intentional."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-trim-extra-spaces-in-google-sheets/cover.webp",
+      "alt": "Trim excess whitespace. Select the pasted cells → Data → Data cleanup → Trim whitespace.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Split text, remove duplicates or trim whitespace",
+      "url": "https://support.google.com/docs/answer/6325535?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

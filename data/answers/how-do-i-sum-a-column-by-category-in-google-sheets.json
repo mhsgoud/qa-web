@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-sum-a-column-by-category-in-google-sheets",
+  "directAnswer": "Use =SUMIF(A2:A,\"Travel\",B2:B) when column A holds categories and column B holds amounts.",
+  "summary": "SUMIF checks each category and adds the amount from the matching row. This is useful for a quick expense subtotal.",
+  "sections": [
+    {
+      "id": "if-a-known-amount-is-missing",
+      "heading": "If a known amount is missing",
+      "body": "Check the category spelling and the amount's cell type. An amount copied as text may need to be converted to a number first."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Identify the two columns",
+      "detail": "Choose the category range and the amount range. They should start on corresponding rows."
+    },
+    {
+      "title": "Enter the SUMIF formula",
+      "detail": "Adjust the ranges and replace Travel with your category. Put the result outside the amount range."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-sum-a-column-by-category-in-google-sheets/cover.webp",
+      "alt": "Sum by category. Categories in A → Amounts in B → =SUMIF(A2:A,\"Travel\",B2:B).",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – SUMIF function",
+      "url": "https://support.google.com/docs/answer/3093583?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

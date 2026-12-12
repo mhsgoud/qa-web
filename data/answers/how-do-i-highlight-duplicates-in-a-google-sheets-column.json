@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-highlight-duplicates-in-a-google-sheets-column",
+  "directAnswer": "Apply a conditional formatting rule to A2:A100 with =AND(A2<>\"\",COUNTIF($A$2:$A$100,A2)>1).",
+  "summary": "This highlights every repeated non-empty value in the selected column so you can review it before cleanup.",
+  "sections": [
+    {
+      "id": "why-the-dollar-signs-matter",
+      "heading": "Why the dollar signs matter",
+      "body": "They keep the counting range fixed while the first A2 reference changes for each row in the rule."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Create a custom rule",
+      "detail": "Select A2:A100, open Format → Conditional formatting, then choose Custom formula is."
+    },
+    {
+      "title": "Enter the formula and color",
+      "detail": "Paste the formula and select a fill. Adapt the first-cell reference and the locked range if your data starts in a different place."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-highlight-duplicates-in-a-google-sheets-column/cover.webp",
+      "alt": "Mark duplicate values. Select A2:A100 → Conditional formatting → COUNTIF > 1.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Use conditional formatting rules",
+      "url": "https://support.google.com/docs/answer/78413?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

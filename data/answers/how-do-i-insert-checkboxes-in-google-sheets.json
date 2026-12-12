@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-insert-checkboxes-in-google-sheets",
+  "directAnswer": "Select the cells and choose Insert → Checkbox.",
+  "summary": "Checkboxes are useful for a packing or task list. The default checked and unchecked values are TRUE and FALSE.",
+  "sections": [
+    {
+      "id": "count-the-checked-boxes",
+      "heading": "Count the checked boxes",
+      "body": "If the boxes use default values, enter =COUNTIF(C2:C30,TRUE) in a different cell. The formula updates as you check items."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select a column for the boxes",
+      "detail": "Pick an empty range next to the list, such as C2:C30."
+    },
+    {
+      "title": "Insert and test",
+      "detail": "Choose Insert → Checkbox. Click a box to toggle it."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-insert-checkboxes-in-google-sheets/cover.webp",
+      "alt": "Insert checkboxes. Select a range → Insert → Checkbox.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Add and use checkboxes",
+      "url": "https://support.google.com/docs/answer/7684717?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

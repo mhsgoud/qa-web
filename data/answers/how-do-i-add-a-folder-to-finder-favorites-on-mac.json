@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-add-a-folder-to-finder-favorites-on-mac",
+  "directAnswer": "Drag the folder into the Favorites section of the Finder sidebar.",
+  "summary": "A favorite gives you one-click access to a folder, even when it is several levels deep.",
+  "sections": [
+    {
+      "id": "remove-the-shortcut-later",
+      "heading": "Remove the shortcut later",
+      "body": "Use Remove from Sidebar from its context menu. The folder and its files remain in their original location."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the sidebar visible",
+      "detail": "Open a Finder window. If the sidebar is hidden, choose View → Show Sidebar."
+    },
+    {
+      "title": "Add the folder",
+      "detail": "Drag the folder into Favorites. Wait for the insertion line between shortcuts before letting go."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-add-a-folder-to-finder-favorites-on-mac/cover.webp",
+      "alt": "Pin a Finder favorite. Find the folder → Drag it to Favorites → Drop between shortcuts.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Change Finder settings on Mac",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchlp2803/27/mac/27"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

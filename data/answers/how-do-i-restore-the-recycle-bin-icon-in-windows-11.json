@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-restore-the-recycle-bin-icon-in-windows-11",
+  "directAnswer": "Open Settings → Personalization → Themes → Desktop icon settings, check Recycle Bin, and apply.",
+  "summary": "This restores the desktop shortcut, so you can open the bin again from the desktop.",
+  "sections": [
+    {
+      "id": "if-every-desktop-icon-is-missing",
+      "heading": "If every desktop icon is missing",
+      "body": "Right-click an empty part of the desktop and check View → Show desktop icons. That switch can hide icons even if Recycle Bin is checked."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Desktop icon settings",
+      "detail": "In Themes, scroll to the related settings and choose Desktop icon settings."
+    },
+    {
+      "title": "Show the bin",
+      "detail": "Check Recycle Bin, then choose Apply or OK."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-restore-the-recycle-bin-icon-in-windows-11/cover.webp",
+      "alt": "Show the Recycle Bin icon. Settings → Personalization → Themes → Desktop icons → Check Recycle Bin.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Find the Recycle Bin in Windows",
+      "url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/find-the-recycle-bin-in-windows"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

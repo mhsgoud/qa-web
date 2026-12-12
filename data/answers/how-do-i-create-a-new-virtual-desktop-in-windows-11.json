@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-create-a-new-virtual-desktop-in-windows-11",
+  "directAnswer": "Open Task View with Windows + Tab and select New desktop. Windows + Ctrl + D creates one directly.",
+  "summary": "A second desktop gives you a separate set of open windows, for example to keep a meeting away from your project windows.",
+  "sections": [
+    {
+      "id": "move-an-open-window",
+      "heading": "Move an open window",
+      "body": "In Task View, drag its preview onto the other desktop's thumbnail. Your files, installed apps, and user account are shared across desktops."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Add a desktop",
+      "detail": "In Task View, click New desktop in the desktop strip. Select its thumbnail to go there."
+    },
+    {
+      "title": "Switch back",
+      "detail": "Use Windows + Ctrl + Left Arrow or Right Arrow to move between desktops."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-create-a-new-virtual-desktop-in-windows-11/cover.webp",
+      "alt": "Create a virtual desktop. Windows + Tab → New desktop → Select the desktop.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Configure multiple desktops",
+      "url": "https://support.microsoft.com/en-gb/windows/experience/configure-multiple-desktops-in-windows"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

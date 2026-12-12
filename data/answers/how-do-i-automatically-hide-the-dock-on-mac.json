@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-automatically-hide-the-dock-on-mac",
+  "directAnswer": "In System Settings → Desktop & Dock, turn on Automatically hide and show the Dock.",
+  "summary": "Hiding the Dock gives a window more space. Move your pointer against the screen edge to bring it back.",
+  "sections": [
+    {
+      "id": "check-the-correct-edge",
+      "heading": "Check the correct edge",
+      "body": "If your Dock is set to the left or right, move the pointer to that side. The position is listed on the same settings page."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Desktop & Dock",
+      "detail": "Choose Desktop & Dock in System Settings and find the Dock settings."
+    },
+    {
+      "title": "Enable hiding",
+      "detail": "Turn on Automatically hide and show the Dock and test it by moving the pointer to the Dock's edge."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-automatically-hide-the-dock-on-mac/cover.webp",
+      "alt": "Auto-hide the Dock. System Settings → Desktop & Dock → Automatically hide and show.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Change Desktop & Dock settings on Mac",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mchlp1119/27/mac/27"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

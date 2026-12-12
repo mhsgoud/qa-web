@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-stop-iphone-focus-syncing-across-devices",
+  "directAnswer": "Open Settings → Focus and switch off Share Across Devices.",
+  "summary": "This helps when you want Do Not Disturb on your iPhone while continuing to receive notifications on a Mac or iPad.",
+  "sections": [
+    {
+      "id": "a-second-device-may-already-be-in-focus",
+      "heading": "A second device may already be in Focus",
+      "body": "Check Control Center on that device and switch its active Focus off locally if needed. If it turns on again, check its own schedule."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Focus settings",
+      "detail": "Go to Settings → Focus and find Share Across Devices."
+    },
+    {
+      "title": "Switch sharing off",
+      "detail": "Disable it, then check the Focus indicators on the devices you use together."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-stop-iphone-focus-syncing-across-devices/cover.webp",
+      "alt": "Keep Focus on one device. Settings → Focus → Share Across Devices.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Set up a Focus on iPhone",
+      "url": "https://support.apple.com/en-lamr/guide/iphone/iphd6288a67f/ios"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

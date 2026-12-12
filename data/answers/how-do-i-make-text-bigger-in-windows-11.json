@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-make-text-bigger-in-windows-11",
+  "directAnswer": "Open Settings → Accessibility → Text size, adjust the slider, and select Apply.",
+  "summary": "Try this when menu labels are hard to read and the rest of the interface is already a comfortable size.",
+  "sections": [
+    {
+      "id": "if-buttons-and-icons-are-too-small-as-well",
+      "heading": "If buttons and icons are too small as well",
+      "body": "Use Settings → System → Display → Scale. It affects more of the interface than the text-size slider."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open Text size",
+      "detail": "Go to Accessibility in Settings and choose Text size."
+    },
+    {
+      "title": "Use the preview",
+      "detail": "Move the slider until the sample is legible, select Apply, and check the apps you use."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-make-text-bigger-in-windows-11/cover.webp",
+      "alt": "Make Windows text bigger. Settings → Accessibility → Text size → Adjust and apply.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support – Change the size of text in Windows",
+      "url": "https://support.microsoft.com/en-us/windows/experience/change-the-size-of-text-in-windows"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

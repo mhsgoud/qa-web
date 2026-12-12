@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-open-a-new-finder-tab-on-mac",
+  "directAnswer": "Bring Finder to the front and press Command + T to open a new tab.",
+  "summary": "Tabs keep two or more folders in one Finder window, which is helpful when you are comparing locations.",
+  "sections": [
+    {
+      "id": "open-a-folder-without-leaving-the-current-tab",
+      "heading": "Open a folder without leaving the current tab",
+      "body": "Command-click a folder where Finder supports it, or use the folder's context menu and choose Open in New Tab."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the tab",
+      "detail": "Press Command + T or choose File → New Tab in Finder."
+    },
+    {
+      "title": "Use the tab to open a different folder",
+      "detail": "Choose the second folder in the sidebar. Switch back by clicking the first tab."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-open-a-new-finder-tab-on-mac/cover.webp",
+      "alt": "Open a Finder tab. Finder → Command + T → Pick a folder.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Mac keyboard shortcuts",
+      "url": "https://support.apple.com/en-us/102650"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

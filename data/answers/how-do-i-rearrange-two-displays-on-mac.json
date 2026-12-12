@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-rearrange-two-displays-on-mac",
+  "directAnswer": "Open System Settings → Displays → Arrange and drag the display tiles to match how the screens are placed.",
+  "summary": "The arrangement determines where your pointer crosses from one screen to the other.",
+  "sections": [
+    {
+      "id": "if-both-displays-show-the-same-image",
+      "heading": "If both displays show the same image",
+      "body": "Check Use as in Displays and use an extended display for separate workspaces. Then rearrange the tiles."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open the arrangement view",
+      "detail": "With both screens connected, open Displays and select Arrange."
+    },
+    {
+      "title": "Match the desk layout",
+      "detail": "Drag one display's tile to the side where that monitor physically sits. Adjust the height of the tile if one screen sits above the other."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-rearrange-two-displays-on-mac/cover.webp",
+      "alt": "Arrange multiple displays. System Settings → Displays → Arrange → Drag the display tiles.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Displays settings on Mac",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mh40768/mac"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

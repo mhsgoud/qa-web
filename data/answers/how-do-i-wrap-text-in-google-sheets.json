@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-wrap-text-in-google-sheets",
+  "directAnswer": "Select the cells and choose Format → Wrapping → Wrap.",
+  "summary": "Wrapping keeps a long note inside the column and moves the rest onto additional lines.",
+  "sections": [
+    {
+      "id": "if-a-line-still-looks-clipped",
+      "heading": "If a line still looks clipped",
+      "body": "Check the row height. A manually fixed height may need to be increased or fitted to the data."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Select the notes cells",
+      "detail": "Highlight the range you want to format. Selecting an entire column will also apply the setting to new rows there."
+    },
+    {
+      "title": "Choose Wrap",
+      "detail": "Open Format → Wrapping and choose Wrap. The row can grow to fit the visible lines."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-wrap-text-in-google-sheets/cover.webp",
+      "alt": "Wrap text in a cell. Select the cells → Format → Wrapping → Wrap.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Docs Editors Help – Edit and format a spreadsheet",
+      "url": "https://support.google.com/docs/answer/46973?hl=en"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "how-do-i-reduce-interface-motion-on-mac",
+  "directAnswer": "Go to System Settings → Accessibility → Display and enable Reduce motion.",
+  "summary": "The setting reduces or replaces some macOS transitions, which can make switching spaces and opening panels more comfortable.",
+  "sections": [
+    {
+      "id": "if-motion-remains-in-one-app",
+      "heading": "If motion remains in one app",
+      "body": "Check the app's own options. System settings do not cover every animation in a website, video, or app."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find Reduce motion",
+      "detail": "Open Display under Accessibility in System Settings."
+    },
+    {
+      "title": "Turn it on",
+      "detail": "Enable Reduce motion, then try the gesture or action that was uncomfortable."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-reduce-interface-motion-on-mac/cover.webp",
+      "alt": "Reduce motion. System Settings → Accessibility → Display → Reduce motion.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Change display accessibility settings on Mac",
+      "url": "https://support.apple.com/en-lb/guide/mac-help/unac089/mac"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}
