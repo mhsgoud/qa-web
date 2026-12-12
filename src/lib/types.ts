@@ -36,6 +36,11 @@ export type AnswerImage = {
   attachTo?: string;
 };
 
+export type AnswerSource = {
+  label: string;
+  url: string;
+};
+
 export type AnswerContent = {
   slug: string;
   /** One-sentence featured answer — keep specific, not filler */
@@ -47,6 +52,7 @@ export type AnswerContent = {
   images?: AnswerImage[];
   caveats?: string[];
   relatedToolIdeas?: string[];
+  sources?: AnswerSource[];
   status: "draft" | "reviewed" | "published";
   updatedAt: string;
   /** Content language; omit for English */

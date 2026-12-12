@@ -1,0 +1,47 @@
+{
+  "slug": "how-do-i-check-my-macbook-battery-cycle-count",
+  "directAnswer": "Hold Option while opening the Apple menu, choose System Information, and look under Power for Cycle Count.",
+  "summary": "Cycle Count describes how much you have used the battery. It counts a full battery's worth of use, even if you spread it over several charges.",
+  "steps": [
+    {
+      "title": "Open System Information",
+      "detail": "Hold Option and click the Apple menu in the top-left corner. Choose System Information. You can also search for System Information in Spotlight."
+    },
+    {
+      "title": "Find the battery reading",
+      "detail": "Select Power under Hardware. In Battery Information, look for Cycle Count and note the Condition field next to it."
+    }
+  ],
+  "sections": [
+    {
+      "id": "understand-cycle-count",
+      "heading": "What the count means",
+      "body": "If you use 40% of the battery during a commute, recharge, and use another 60% later, that totals one cycle. The count alone doesn't tell you how many hours the MacBook will last today."
+    },
+    {
+      "id": "check-your-model",
+      "heading": "Compare it with the limit for your model",
+      "body": "Apple lists maximum cycle counts by MacBook model and year. If you're checking a used MacBook, note its exact model, the cycle count, and the battery condition. Also check Battery Health in System Settings if the Mac offers it."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-check-my-macbook-battery-cycle-count/cover.jpg",
+      "alt": "A silver laptop beside a battery symbol encircled by a metal ring.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Determine battery cycle count for Mac notebooks",
+      "url": "https://support.apple.com/en-us/102443"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}

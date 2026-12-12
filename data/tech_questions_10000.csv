@@ -10052,3 +10052,5 @@ id,category,question,intent,slug,suggested_content_type
 10051,Windows,How do I disable Fast Startup on Windows 11?,How-to,how-do-i-disable-fast-startup-on-windows-11,How-to guide
 10052,macOS,How do I stop my Mac from going to sleep?,How-to,how-do-i-stop-mac-from-sleeping,How-to guide
 10053,Networking,How do I clear the DNS cache on Windows?,How-to,how-do-i-clear-dns-cache-on-windows,How-to guide
+10054,macOS,How do I change where screenshots save on a Mac?,How-to,how-do-i-change-where-screenshots-save-on-a-mac,How-to guide
+10055,macOS,How do I check my MacBook battery cycle count?,How-to,how-do-i-check-my-macbook-battery-cycle-count,How-to guide

@@ -1,0 +1,46 @@
+{
+  "slug": "how-do-i-change-where-screenshots-save-on-a-mac",
+  "directAnswer": "Press Shift + Command + 5, open Options, and choose a folder under Save to.",
+  "summary": "You can move future screenshots off your Desktop by choosing a folder such as Pictures/Screenshots.",
+  "steps": [
+    {
+      "title": "Open the Screenshot toolbar",
+      "detail": "Press Shift + Command + 5, then click Options in the toolbar at the bottom of the screen."
+    },
+    {
+      "title": "Pick a destination",
+      "detail": "Choose a listed folder under Save to, or click Other Location to browse for a folder. You can create a Screenshots folder there if you need one."
+    },
+    {
+      "title": "Take a test screenshot",
+      "detail": "Press Shift + Command + 3 for a full-screen capture, then check your chosen folder in Finder once the floating thumbnail disappears."
+    }
+  ],
+  "sections": [
+    {
+      "id": "copy-once",
+      "heading": "Copy a screenshot without making a file",
+      "body": "Add Control to a screenshot shortcut when you only need to paste the image. For example, Control + Shift + Command + 4 lets you select an area and copies the result to your clipboard. Your usual save folder is kept for the next regular screenshot."
+    }
+  ],
+  "images": [
+    {
+      "id": "cover",
+      "src": "/answers/how-do-i-change-where-screenshots-save-on-a-mac/cover.jpg",
+      "alt": "An aluminum laptop and a blue folder holding a printed landscape image.",
+      "attachTo": "after-answer",
+      "dimensions": {
+        "width": 1440,
+        "height": 720
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support – Take screenshots on Mac",
+      "url": "https://support.apple.com/en-ie/102646"
+    }
+  ],
+  "status": "published",
+  "updatedAt": "2026-12-12"
+}
